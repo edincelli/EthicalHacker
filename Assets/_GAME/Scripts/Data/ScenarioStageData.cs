@@ -5,6 +5,8 @@ using UnityEngine;
 public abstract class ScenarioStageData 
 {
     public string id;
+    public string resourceId;
+    public string characterSpriteId;
     public string characterName;
     [TextArea] public string stageText;
     public abstract STAGE_TYPE stageType { get; }
@@ -16,6 +18,7 @@ public abstract class ScenarioStageData
         DECISION,
         QUESTION,
         UNLOCK_SKILL,
-        MAP_INTERACTION
+        MAP_INTERACTION,
+        HEADER
     }
 }

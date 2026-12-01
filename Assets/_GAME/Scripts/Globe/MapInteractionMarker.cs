@@ -19,6 +19,7 @@ public class MapInteractionMarker : MonoBehaviour
     [SerializeField] private Renderer[] colorTargets;
 
     private bool isRemoving;
+    private bool interactable = true;
     private bool pulseEnabled = true;
     private float typeScaleMultiplier = 1f;
 
@@ -36,6 +37,19 @@ public class MapInteractionMarker : MonoBehaviour
     public void SetRemoveOnClick(bool shouldRemove)
     {
         removeOnClick = shouldRemove;
+    }
+
+    public void SetStoryState(bool isActive, bool isCompleted)
+    {
+        removeOnClick = false;
+        interactable = isActive && !isCompleted;
+        typeScaleMultiplier = isActive ? 1f : 0.5f;
+        SetPulseEnabled(interactable);
+        transform.localScale = Vector3.one * typeScaleMultiplier;
+        SetColor(isCompleted ? new Color(0.35f, 0.8f, 0.55f)
+            : isActive ? Color.yellow : new Color(0.5f, 0.6f, 0.75f));
+        foreach (Collider markerCollider in GetComponentsInChildren<Collider>(true))
+            markerCollider.enabled = interactable;
     }
 
     public void SetPulseEnabled(bool shouldPulse)
@@ -96,7 +110,7 @@ public class MapInteractionMarker : MonoBehaviour
 
     public void ClickMe()
     {
-        if (isRemoving)
+        if (isRemoving || !interactable)
         {
             return;
         }

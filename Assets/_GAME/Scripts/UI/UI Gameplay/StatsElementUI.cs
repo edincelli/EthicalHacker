@@ -1,5 +1,3 @@
-using System;
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
@@ -9,22 +7,8 @@ public class StatsElementUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI honorLabel;
     [SerializeField] private TextMeshProUGUI legendLabel;
     [SerializeField] private TextMeshProUGUI progressLabel;
-    [SerializeField] private List<HonorDescriptorRange> honorDescriptors = new List<HonorDescriptorRange>
-    {
-        new HonorDescriptorRange { minInclusive = int.MinValue, maxInclusive = -50, label = "Outlaw" },
-        new HonorDescriptorRange { minInclusive = -49, maxInclusive = -10, label = "Rogue" },
-        new HonorDescriptorRange { minInclusive = -9, maxInclusive = 9, label = "Drifter" },
-        new HonorDescriptorRange { minInclusive = 10, maxInclusive = 49, label = "Citizen" },
-        new HonorDescriptorRange { minInclusive = 50, maxInclusive = int.MaxValue, label = "Paragon" }
-    };
-
-    [Serializable]
-    private class HonorDescriptorRange
-    {
-        public int minInclusive;
-        public int maxInclusive;
-        public string label;
-    }
+    [Tooltip("Display each label above its value instead of on the same line.")]
+    [SerializeField] private bool stackLabelsAndValues = false;
 
     private void OnEnable()
     {
@@ -51,35 +35,23 @@ public class StatsElementUI : MonoBehaviour
         int honor = saveInfo != null ? saveInfo.statHonor : 0;
         int legend = saveInfo != null ? saveInfo.statLegend : 0;
 
-        string honorDescriptor = ResolveHonorDescriptor(honor);
-
         if (moneyLabel != null)
-            moneyLabel.text = $"Money: <b>{money}</b>";
+            moneyLabel.text = FormatStat("Money", StatisticsPresentation.Money(money));
 
         if (honorLabel != null)
-            honorLabel.text = string.IsNullOrEmpty(honorDescriptor)
-                ? $"Honor: <b>{honor}</b>"
-                : $"Honor: <b>{honor}</b> (<b>{honorDescriptor}</b>)";
+            honorLabel.text = FormatStat("Alignment", StatisticsPresentation.Alignment(honor));
 
         if (legendLabel != null)
-            legendLabel.text = $"Legend: <b>{legend}</b>";
+            legendLabel.text = FormatStat("Score", StatisticsPresentation.Number(legend));
 
         if (progressLabel != null)
-            progressLabel.text = $"{saveInfo?.ProgressPercent ?? 0}%";
+            progressLabel.text = FormatStat("Progress", $"{saveInfo?.ProgressPercent ?? 0}%");
     }
 
-    private string ResolveHonorDescriptor(int honorValue)
+    private string FormatStat(string label, string value)
     {
-        if (honorDescriptors == null || honorDescriptors.Count == 0)
-            return string.Empty;
-
-        for (int i = 0; i < honorDescriptors.Count; i++)
-        {
-            HonorDescriptorRange range = honorDescriptors[i];
-            if (honorValue >= range.minInclusive && honorValue <= range.maxInclusive)
-                return range.label ?? string.Empty;
-        }
-
-        return string.Empty;
+        return stackLabelsAndValues
+            ? $"<size=85%><uppercase>{label}:</uppercase></size>\n<b>{value}</b>"
+            : $"{label}: <b>{value}</b>";
     }
 }

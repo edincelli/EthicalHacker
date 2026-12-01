@@ -177,6 +177,22 @@ public class ContentManager : MonoBehaviour
             return false;
         }
 
+        try
+        {
+            foreach (var scenario in contentPack.ScenarioDatas)
+                ScenarioResources.Validate(scenario);
+        }
+        catch (InvalidOperationException ex)
+        {
+            Debug.LogError(ex.Message);
+            if (UIManager.Instance != null && UIManager.Instance.GetScreen("ContentUI") != null)
+            {
+                ContentUI.SetupContentUI("Cannot save content", ex.Message);
+                ContentUI.AddButton("Back to editor").OnClick.AddListener(() => UIManager.Instance.ShowScreen("ScenarioUI"));
+            }
+            return false;
+        }
+
         contentPack.Manifest.scenarios = new List<ContentPackManifest.FileData>();
 
         for (int i = 0; i < contentPack.ScenarioDatas.Count; i++)

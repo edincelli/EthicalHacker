@@ -10,9 +10,9 @@ public class ScenarioUI : UIScreen
     [SerializeField] private TextMeshProUGUI infoTMP;
     [SerializeField] private RuntimeInspector runtimeInspector;
 
-    public void Back()
+    public override void Back()
     {
-        ContentManager.SaveContent(ContentEditorManager.CurrentContentPack);
+        if (!ContentManager.SaveContent(ContentEditorManager.CurrentContentPack)) return;
         UIManager.Instance.ShowScreen("ContentPackUI");
     }
 

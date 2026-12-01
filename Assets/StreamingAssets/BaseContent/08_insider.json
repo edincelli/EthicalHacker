@@ -2,388 +2,2300 @@
   "id": "08_insider",
   "contentPackId": "BaseContent",
   "name": "8. Insider Threats",
-  "description": "Investigate insider threats from a defensive and forensic perspective: recognize trust exploitation, uncover data theft hidden with steganography, detect physically implanted keyloggers and malware, control USB-based data exfiltration, and close access safely when employees leave, all within legal authorization.",
+  "description": "Investigate a fictional roster export at Alder Civic Services. Review access, monitoring and AI agent activity, verify reports of identity misuse and impersonation, and brief the incoming team on a new supplier case.",
   "stages": [
     {
+      "id": "U08_INTAKE_HEADER",
+      "stageType": "HEADER",
+      "stageText": "1. Evidence and Insider Risk"
+    },
+    {
+      "id": "U08_INTAKE_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "I lead internal response at Alder Civic Services. An overnight export of the appointment roster appeared in our review queue. The scheduling team needs that roster for the morning shift, and my supervisor wants a finding before the queue opens. Meet me at the Chicago intake desk to review the case file.",
+      "characterName": "Maya Chen",
       "characterSpriteId": "npc_f_01",
-      "id": "U08Q01_STAGE_01",
-      "characterName": "Mira",
-      "stageText": "A consulting firm asks you to review a suspected insider case. A long-trusted office manager has been requesting access far beyond their role, and colleagues approved everything because of personal trust. Your authorized task is to assess how that trust was exploited and turn it into a defensive finding, not to accuse anyone without evidence.",
-      "stageType": 0
+      "resourceId": "U08_RESOURCE_SCOPE"
     },
     {
-      "moneyReward": 100,
-      "legendReward": 15,
-      "correctAnswerIndex": 2,
-      "answers": [
-        "Insiders always warn the organization before they act, so a long-trusted employee never poses a real security risk.",
-        "Trust exploitation only ever happens through phishing emails from outsiders, never from someone who already works there.",
-        "Trusted insiders can bypass controls because colleagues grant exceptions based on relationships instead of policy.",
-        "Only brand-new hires can abuse trust, because long-serving staff have already proven they would never misuse their access."
-      ],
-      "incorrectAnswerText": "Look for the option that explains how personal trust lets an insider sidestep controls that would stop an outsider.",
-      "id": "U08Q01_STAGE_02",
-      "characterName": "Mira",
-      "stageText": "Why is trust exploitation by an insider so dangerous for an organization?",
-      "stageType": 2
-    },
-    {
-      "options": [
-        {
-          "optionText": "Publicly confront the office manager in front of the whole team to force an immediate confession before any evidence is gathered.",
-          "moneyReward": 40,
-          "honorReward": -15
-        },
-        {
-          "optionText": "Document the out-of-role access requests, verify them against the access policy, and recommend least-privilege reviews and approval workflows.",
-          "moneyReward": 120,
-          "honorReward": 25
-        }
-      ],
-      "id": "U08Q01_STAGE_03",
-      "characterName": "Mira",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 50.8503,
-      "longitude": 4.3517,
-      "locationId": "BRUSSELS_TRUST_AUDIT",
-      "iconId": "",
-      "id": "U08Q01_STAGE_04",
-      "characterName": "Mira",
-      "stageText": "Add this case location to the threat map so the report links the trust-exploitation finding to the affected office.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U08Q01_TRUST_EXPLOITATION_AWARENESS",
-      "id": "U08Q01_STAGE_05",
-      "characterName": "Mira",
-      "stageText": "Good work. You separated evidence from suspicion and turned a trust problem into a policy fix. Unlock Trust Exploitation Awareness before the next insider case.",
-      "stageType": 3
-    },
-    {
-      "characterSpriteId": "npc_m_01",
-      "id": "U08Q02_STAGE_01",
-      "characterName": "Jax",
-      "stageText": "A design studio noticed confidential product schematics leaking to a competitor, yet outbound email scans show nothing but holiday photos sent by one analyst. You are authorized to examine the suspect images forensically. The leak may be hidden inside the files themselves through steganography.",
-      "stageType": 0
-    },
-    {
-      "moneyReward": 100,
-      "legendReward": 15,
-      "correctAnswerIndex": 3,
-      "answers": [
-        "Steganography encrypts the entire hard drive, so it guarantees that no file of any kind can ever leave the corporate network.",
-        "Steganography is only a compression trick used to shrink images so that they upload and send through email far more quickly.",
-        "Steganography quietly deletes files from the sender's machine right after they are sent, leaving no copy for filters to inspect.",
-        "Steganography hides data inside ordinary-looking files, so content filters that only read the visible file can miss the theft."
-      ],
-      "incorrectAnswerText": "Look for the option that explains why hidden payloads inside innocent-looking files evade ordinary content inspection.",
-      "id": "U08Q02_STAGE_02",
-      "characterName": "Jax",
-      "stageText": "Why can steganography defeat standard data-loss monitoring?",
-      "stageType": 2
-    },
-    {
-      "options": [
-        {
-          "optionText": "Preserve the original images with hashes, run steganalysis on forensic copies, and document any extracted payload for the investigation.",
-          "moneyReward": 120,
-          "honorReward": 25
-        },
-        {
-          "optionText": "Open the images directly on the analyst's own workstation and overwrite them right away so the leak is stopped before anyone else looks.",
-          "moneyReward": 40,
-          "honorReward": -15
-        }
-      ],
-      "id": "U08Q02_STAGE_03",
-      "characterName": "Jax",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 48.2082,
-      "longitude": 16.3738,
-      "locationId": "VIENNA_STEGO_FORENSICS",
-      "iconId": "",
-      "id": "U08Q02_STAGE_04",
-      "characterName": "Jax",
-      "stageText": "Add this case location to the threat map so the report links the hidden-data finding to the affected studio.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U08Q02_STEGANALYSIS",
-      "id": "U08Q02_STAGE_05",
-      "characterName": "Jax",
-      "stageText": "Good work. You proved the leak without destroying the evidence trail. Unlock Steganalysis Forensics before the next insider case.",
-      "stageType": 3
-    },
-    {
-      "characterSpriteId": "npc_f_06",
-      "id": "U08Q03_STAGE_01",
-      "characterName": "Noor",
-      "stageText": "A law firm reports that credentials keep leaking even after every password reset. During an authorized sweep you must check whether someone with physical access planted a hardware keylogger or installed malware directly on office machines. Your job is detection and evidence handling, not retaliation.",
-      "stageType": 0
-    },
-    {
-      "moneyReward": 100,
-      "legendReward": 15,
-      "correctAnswerIndex": 0,
-      "answers": [
-        "An insider with physical access can attach keyloggers or install malware directly, bypassing network defenses entirely.",
-        "Hardware keyloggers can only ever be installed remotely by hackers over the internet, so physical access to the office is irrelevant.",
-        "Keyloggers automatically stop recording and erase themselves the moment any user on that machine changes their account password.",
-        "Antivirus software always detects a hardware device plugged in between the keyboard and the computer and blocks it before it records."
-      ],
-      "incorrectAnswerText": "Look for the option that explains why physical access lets an insider bypass network-focused defenses.",
-      "id": "U08Q03_STAGE_02",
-      "characterName": "Noor",
-      "stageText": "Why do physical implants like hardware keyloggers slip past typical security tooling?",
-      "stageType": 2
-    },
-    {
-      "options": [
-        {
-          "optionText": "Rip out every suspicious device the moment you find it and throw it all away so the leak stops today, before logging anything at all.",
-          "moneyReward": 40,
-          "honorReward": -15
-        },
-        {
-          "optionText": "Photograph and label any suspicious device in place, preserve it as evidence, check badge logs for who had access, and brief the incident team.",
-          "moneyReward": 120,
-          "honorReward": 25
-        }
-      ],
-      "id": "U08Q03_STAGE_03",
-      "characterName": "Noor",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 51.5074,
-      "longitude": -0.1278,
-      "locationId": "LONDON_IMPLANT_SWEEP",
-      "iconId": "",
-      "id": "U08Q03_STAGE_04",
-      "characterName": "Noor",
-      "stageText": "Add this case location to the threat map so the report links the physical implant finding to the affected office.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U08Q03_PHYSICAL_IMPLANT_DETECTION",
-      "id": "U08Q03_STAGE_05",
-      "characterName": "Noor",
-      "stageText": "Good work. You found the implant, kept the chain of custody intact, and tied it to access records. Unlock Physical Implant Detection before the next insider case.",
-      "stageType": 3
-    },
-    {
+      "id": "U08_INTAKE_CHICAGO",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Chicago intake desk on the Story map to receive the review mandate.",
+      "characterName": "Maya Chen",
       "characterSpriteId": "npc_f_01",
-      "id": "U08Q04_STAGE_01",
-      "characterName": "Mira",
-      "stageText": "A hospital's audit logs show a contractor's workstation copying large volumes of patient records to removable media after hours, a pattern known as pod slurping. You are authorized to investigate the USB activity, quantify what left the building, and recommend controls that stop the next attempt.",
-      "stageType": 0
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "locationId": "U08_CHICAGO_INTAKE_DESK",
+      "iconId": ""
     },
     {
-      "moneyReward": 100,
-      "legendReward": 15,
+      "id": "U08_INTAKE_SCOPE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The review mandate assigns a purpose, evidence sources and an audience. Read it before requesting anything from the scheduling team.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED REVIEW MANDATE | AL-08-01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Purpose:</noparse></color><noparse> Establish roster export authorization and delivery status.</noparse>\n<color=#F2C879><noparse>Permitted evidence:</noparse></color><noparse> Change tickets, roster audit rows and transfer status records for 06:00 to 07:00 UTC.</noparse>\n<color=#F2C879><noparse>Recipients:</noparse></color><noparse> Internal response lead and access owner.</noparse>\n<color=#F2C879><noparse>Additional collection:</noparse></color><noparse> Messages and personnel records require a separate request to the privacy coordinator.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_SCOPE"
+    },
+    {
+      "id": "U08_INTAKE_SCOPE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which request fits the current mandate?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_SCOPE",
+      "answers": [
+        "Ask the access owner for the account holder's shift evaluations.",
+        "Ask the transfer owner for the roster delivery status from 06:00 to 07:00 UTC.",
+        "Ask the scheduling team for a copy of its complete conversation archive.",
+        "Ask the duty supervisor to forward the case file to the entire shift."
+      ],
       "correctAnswerIndex": 1,
-      "answers": [
-        "USB drives transfer data far too slowly to ever move a meaningful amount of information before someone would notice and stop it.",
-        "Small personal devices can quietly copy huge amounts of data in minutes, so uncontrolled USB ports are a major exfiltration channel.",
-        "Only laptops issued directly by the company are physically capable of reading from or writing to any kind of USB storage device.",
-        "Data copied onto a USB device automatically expires and erases itself the instant the device is carried outside the building."
-      ],
-      "incorrectAnswerText": "Look for the option that explains why uncontrolled removable media makes mass data theft fast and quiet.",
-      "id": "U08Q04_STAGE_02",
-      "characterName": "Mira",
-      "stageText": "Why is pod slurping through USB devices such an effective insider exfiltration method?",
-      "stageType": 2
-    },
-    {
-      "options": [
-        {
-          "optionText": "Correlate the device logs with badge and file-access records, then recommend USB allow-listing, encryption, and endpoint device control.",
-          "moneyReward": 120,
-          "honorReward": 25
-        },
-        {
-          "optionText": "Glue every USB port shut across the entire hospital tonight on your own, without telling the incident team or checking the logs first.",
-          "moneyReward": 40,
-          "honorReward": -15
-        }
-      ],
-      "id": "U08Q04_STAGE_03",
-      "characterName": "Mira",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 40.4168,
-      "longitude": -3.7038,
-      "locationId": "MADRID_USB_EXFIL_CASE",
-      "iconId": "",
-      "id": "U08Q04_STAGE_04",
-      "characterName": "Mira",
-      "stageText": "Add this case location to the threat map so the report links the USB exfiltration finding to the affected hospital.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U08Q04_REMOVABLE_MEDIA_CONTROL",
-      "id": "U08Q04_STAGE_05",
-      "characterName": "Mira",
-      "stageText": "Good work. You measured the exposure and turned it into device-control policy instead of panic. Unlock Removable Media Control before the next insider case.",
-      "stageType": 3
-    },
-    {
-      "characterSpriteId": "npc_m_01",
-      "id": "U08Q05_STAGE_01",
-      "characterName": "Jax",
-      "stageText": "A software company is terminating a senior administrator who built half the infrastructure. Leadership fears hidden accounts, scheduled scripts, or remote access that could survive the departure. You are authorized to design the offboarding so no persistent access remains, while treating the employee fairly and lawfully.",
-      "stageType": 0
-    },
-    {
+      "incorrectAnswerText": "Match the request to the evidence list, review window and authorized recipients in AL-08-01.",
       "moneyReward": 100,
-      "legendReward": 15,
-      "correctAnswerIndex": 2,
-      "answers": [
-        "Once an employee has been escorted out of the building, it is impossible for them to affect any company system ever again.",
-        "Persistent access is only a genuine risk when the departing employee worked inside the IT department for more than ten years.",
-        "Departing insiders may retain credentials, tokens, backdoor accounts, or scheduled jobs, so access must be inventoried and revoked completely.",
-        "Deleting the departing employee's email account on their last day automatically removes every other form of access they held."
-      ],
-      "incorrectAnswerText": "Look for the option that recognizes how many forms of access can outlive the badge and the email account.",
-      "id": "U08Q05_STAGE_02",
-      "characterName": "Jax",
-      "stageText": "Why does employee termination create a persistent insider-threat risk?",
-      "stageType": 2
+      "legendReward": 15
     },
     {
+      "id": "U08_INTAKE_SCOPE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The delivery record is within the assigned scope. Route it to the response lead or access owner. The privacy coordinator handles requests to expand collection.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_SCOPE"
+    },
+    {
+      "id": "U08_INTAKE_ACCESS_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "A grant defines what an account can do. A work order defines what the owner authorized for a particular job. Here are both records.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ACCESS AND CHANGE RECORD | AL-08-02</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Account:</noparse></color><noparse> ROSTER-17</noparse>\n<color=#F2C879><noparse>Effective grant:</noparse></color><noparse> Read roster, prepare export</noparse>\n<color=#F2C879><noparse>Change ticket:</noparse></color><noparse> CH-218, verify the appointment count in the scheduling console.</noparse>\n<color=#F2C879><noparse>Ticket handling requirements:</noparse></color><noparse> Keep all roster rows in the scheduling console.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ATTRIBUTION"
+    },
+    {
+      "id": "U08_INTAKE_ACCESS_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which statement describes preparing a roster export under ticket CH-218?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ATTRIBUTION",
+      "answers": [
+        "The account has no capability to prepare the export.",
+        "The account can prepare the export and the work order requires it.",
+        "The account can prepare the export and the work order permits it after a count check.",
+        "The account can prepare the export but the work order covers only an in-console count check."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Read the grant and the ticket as separate records. Each answers a different question.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_INTAKE_ACCESS_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The grant includes export preparation. The ticket covers an in-console count check and keeps rows in the console. Even if an export is technically possible, it falls outside this ticket.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ATTRIBUTION"
+    },
+    {
+      "id": "U08_INTAKE_ATTRIBUTION_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "A completed event can establish an action by an account. Session and delegation evidence are needed to establish who controlled the action.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED AUDIT EXTRACT | AL-08-03</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>06:34 UTC:</noparse></color><noparse> ROSTER-17 | READ_ROSTER | completed</noparse>\n<color=#F2C879><noparse>06:36 UTC:</noparse></color><noparse> ROSTER-17 | PREPARE_EXPORT EX-71 | completed</noparse>\n<color=#F2C879><noparse>Interactive session reference:</noparse></color><noparse> Absent</noparse>\n<color=#F2C879><noparse>Delegated job reference:</noparse></color><noparse> Absent</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ATTRIBUTION"
+    },
+    {
+      "id": "U08_INTAKE_ATTRIBUTION_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What can you attribute from this extract?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ATTRIBUTION",
+      "answers": [
+        "Export preparation completed under ROSTER-17. The operator remains unverified.",
+        "The assigned employee manually prepared the export.",
+        "A delegated job prepared the export using its own identity.",
+        "The export was delivered to a recipient at 06:36 UTC."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Check the recorded operation and account. Look for evidence that identifies the controller or the delivery outcome.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_INTAKE_ATTRIBUTION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The audit row establishes completed preparation under ROSTER-17. The available extract leaves the controller unresolved. Hold conclusions about intent until corroborating evidence arrives.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ATTRIBUTION"
+    },
+    {
+      "id": "U08_INTAKE_DELIVERY_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "An export can be prepared, submitted and delivered in separate steps. A gateway can report on its own path. Check the coverage of each record before closing the exposure question.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED TRANSFER STATUS | AL-08-04</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>06:40 UTC:</noparse></color><noparse> EX-71 | partner gateway | blocked before delivery</noparse>\n<color=#F2C879><noparse>06:42 UTC:</noparse></color><noparse> EX-71 | overnight courier queue | accepted for processing</noparse>\n<color=#F2C879><noparse>Courier receipt search:</noparse></color><noparse> Receipt feed unavailable after 06:41 UTC.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_OUTCOMES"
+    },
+    {
+      "id": "U08_INTAKE_DELIVERY_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which conclusion belongs in the current case record?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_OUTCOMES",
+      "answers": [
+        "Both routes delivered EX-71 because export preparation completed.",
+        "The partner route delivered EX-71. The courier route blocked it.",
+        "The partner route blocked EX-71. Delivery through the courier route is unverified.",
+        "Both routes blocked EX-71 because there is no courier delivery receipt."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Separate the status of each route and account for the missing portion of the receipt feed.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_INTAKE_DELIVERY_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The gateway confirms the block for its route. Queue acceptance establishes that the courier received a job. A receipt from the courier owner could resolve delivery after the feed cutoff.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_OUTCOMES"
+    },
+    {
+      "id": "U08_INTAKE_HANDOFF_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The access owner has five minutes before the next shift. The response supervisor is preparing a briefing now. Both can receive the current case summary. We have time to send one update before opening the second request.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_SCOPE"
+    },
+    {
+      "id": "U08_INTAKE_HANDOFF_DECISION",
+      "stageType": "DECISION",
+      "stageText": "Which action goes first? The first contact gets the time-sensitive update. The second contact follows immediately.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_OUTCOMES",
       "options": [
         {
-          "optionText": "Skip the inventory entirely and simply trust that the departing administrator will quietly hand over every account and key on their last day.",
-          "moneyReward": 40,
-          "honorReward": -15
+          "optionText": "Brief the supervisor on the confirmed block and open courier question.",
+          "moneyReward": 120,
+          "honorReward": 10
         },
         {
-          "optionText": "Inventory every account, key, token, and scheduled task tied to the admin, revoke them in a coordinated window, and monitor for unexpected logins afterwards.",
+          "optionText": "Ask the access owner first to coordinate retrieval of the courier receipt.",
           "moneyReward": 120,
-          "honorReward": 25
+          "honorReward": 10
         }
+      ]
+    },
+    {
+      "id": "U08_INTAKE_HANDOFF_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Keep both actions in the case file. The supervisor needs the confirmed gateway block and the limits of the courier evidence. The access owner needs the export reference and receipt window. Record the order you chose so the next reviewer can pick up the outstanding request.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_OUTCOMES"
+    },
+    {
+      "id": "U08_INTAKE_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Close the intake review with the Evidence Triage skill. You used the mandate, the access record and two transfer routes to document what happened and what still needs verification.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ATTRIBUTION",
+      "skillId": "U08_SKILL_EVIDENCE_TRIAGE"
+    },
+    {
+      "id": "U08_INTAKE_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "Intake is complete. The case file records export preparation under ROSTER-17, a blocked partner transfer and an open courier receipt check. The next reviewer will need independent evidence about who or what controlled the account.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_OUTCOMES"
+    },
+    {
+      "id": "U08_INTENT_HEADER",
+      "stageType": "HEADER",
+      "stageText": "2. Insider Types and Intent"
+    },
+    {
+      "id": "U08_INTENT_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Intake established that ROSTER-17 prepared the export. Dublin has four reviewed records that show how different causes can look similar in the queue. Use them to decide what you can say about the live case.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_CATEGORIES"
+    },
+    {
+      "id": "U08_INTENT_MAP",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Dublin case review desk on the Story map to open the next packet.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "latitude": 53.35,
+      "longitude": -6.26,
+      "locationId": "U08_INTENT_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U08_INTENT_CONTEXT_1",
+      "stageType": "DIALOGUE",
+      "stageText": "Use the categories as working explanations. Similar job titles, employment changes and reported disputes give you context. The evidence attached to an action determines how confidently you can characterize it.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_CATEGORIES"
+    },
+    {
+      "id": "U08_INTENT_SHORTCUT_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Two scheduling teams caused similar operational delays. Their own case reviews establish the workflow each followed.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PROCESS REVIEW | AL-08-05</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Desk A:</noparse></color><noparse> Selected the adjacent appointment date in the approved form and corrected it during review.</noparse>\n<color=#F2C879><noparse>Desk B:</noparse></color><noparse> Acknowledged the required review, recorded a decision to skip it to clear the queue and sent the draft.</noparse>\n<color=#F2C879><noparse>Scope:</noparse></color><noparse> Neither review recorded an intent to disclose or damage data.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_CATEGORIES"
+    },
+    {
+      "id": "U08_INTENT_SHORTCUT_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which classification best fits the documented actions?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_CATEGORIES",
+      "answers": [
+        "Both desks made the same accidental input error.",
+        "Desk A made an input error. Desk B consciously bypassed a known control.",
+        "Desk A intentionally disclosed a draft. Desk B followed the approved process.",
+        "Both desks demonstrated a commercial motive."
       ],
-      "id": "U08Q05_STAGE_03",
-      "characterName": "Jax",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Compare the relationship of each action to the approved procedure.",
+      "moneyReward": 100,
+      "legendReward": 15
     },
     {
-      "latitude": 52.52,
-      "longitude": 13.405,
-      "locationId": "BERLIN_OFFBOARDING_REVIEW",
-      "iconId": "",
-      "id": "U08Q05_STAGE_04",
-      "characterName": "Jax",
-      "stageText": "Add this case location to the threat map so the report links the offboarding review to the affected company.",
-      "stageType": 4
+      "id": "U08_INTENT_SHORTCUT_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Desk A made an input error during the approved process. Desk B documented a conscious shortcut. The evidence supports a process violation for Desk B.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_CATEGORIES"
     },
     {
-      "skillId": "SKILL_U08Q05_SECURE_OFFBOARDING",
-      "id": "U08Q05_STAGE_05",
-      "characterName": "Jax",
-      "stageText": "Good work. You closed every door the departure could have left open and kept the process fair and documented. Unlock Secure Offboarding to complete the unit.",
-      "stageType": 3
+      "id": "U08_INTENT_GAIN_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "A deliberate commercial motive requires evidence linking the payment to the specific disclosure. A past case came with three separately verified records.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED CLOSED CASE REVIEW | AL-08-06</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Owner record:</noparse></color><noparse> Export EX-62 was restricted to the appointment team. External release was denied.</noparse>\n<color=#F2C879><noparse>Verified agreement:</noparse></color><noparse> The operator accepted a payment contingent on providing EX-62 to an outside broker.</noparse>\n<color=#F2C879><noparse>Receipt:</noparse></color><noparse> The broker confirmed receipt of EX-62 and payment. The case reviewer matched the identifiers.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INTENT"
+    },
+    {
+      "id": "U08_INTENT_GAIN_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which finding is best supported?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INTENT",
+      "answers": [
+        "An accidental selection in an approved transfer.",
+        "An approved release accompanied by an unrelated payment.",
+        "A shortcut to clear the appointment backlog.",
+        "A deliberate unauthorized release for financial gain."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Join the owner decision, agreement and matched receipt for EX-62.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_INTENT_GAIN_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The denied release establishes the authorization boundary. The agreement and matched receipt connect the intentional disclosure to a financial incentive.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INTENT"
+    },
+    {
+      "id": "U08_INTENT_DELEGATE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "A named account can point to more than one actor. Check whether the current record names a valid delegation before deciding whose action it was.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED SESSION REVIEW | AL-08-07</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Account holder statement:</noparse></color><noparse> I did not start the 06:36 UTC export.</noparse>\n<color=#F2C879><noparse>Directory:</noparse></color><noparse> ROSTER-17 has one approved delegation to the count-check job.</noparse>\n<color=#F2C879><noparse>Session review:</noparse></color><noparse> The 06:36 event came from a separate session confirmed as unauthorized.</noparse>\n<color=#F2C879><noparse>Job log:</noparse></color><noparse> The approved count-check job was idle.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_COMPROMISED"
+    },
+    {
+      "id": "U08_INTENT_DELEGATE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which explanation is supported by this review?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_COMPROMISED",
+      "answers": [
+        "The 06:36 action used a compromised account session.",
+        "The account holder confirmed initiating the export.",
+        "The approved count-check job prepared the export.",
+        "The account directory rules out unauthorized sessions."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Compare the session finding with the allowed delegation and job log.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_INTENT_DELEGATE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The session review confirms unauthorized control of the account session. The approved job was idle, and the account name alone gives no evidence that the employee started the export.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_COMPROMISED"
+    },
+    {
+      "id": "U08_INTENT_TIMELINE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "A dispute was cited as the reason for the roster export. A time comparison can rule out the specific explanation even when the rest of the case is open.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED MOTIVE REVIEW | AL-08-08</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Allegation:</noparse></color><noparse> The operator started EX-71 in response to receiving a schedule-change notice.</noparse>\n<color=#F2C879><noparse>Audit:</noparse></color><noparse> EX-71 preparation began at 06:36 UTC.</noparse>\n<color=#F2C879><noparse>Notification record:</noparse></color><noparse> The notice first reached the operator at 07:18 UTC.</noparse>\n<color=#F2C879><noparse>Interviews:</noparse></color><noparse> No earlier notice was established.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INTENT"
+    },
+    {
+      "id": "U08_INTENT_TIMELINE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What should the case review say about the alleged trigger?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INTENT",
+      "answers": [
+        "The notice proves the operator intended to expose the roster.",
+        "The allegation identifies the person responsible for delivery.",
+        "The documented notice came after the action. The alleged trigger is unsupported.",
+        "The timestamp proves the export was part of the normal roster job."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Put the two timestamps in order and limit the conclusion to the allegation tested.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_INTENT_TIMELINE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The documented notice arrived 42 minutes after preparation began. Keep the trigger allegation unsupported and leave the wider cause and delivery questions open.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INTENT"
+    },
+    {
+      "id": "U08_INTENT_DECISION",
+      "stageType": "DECISION",
+      "stageText": "Dublin can request both an independent timeline and the supervisor record. Which request should go first before shift change?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_COMPROMISED",
+      "options": [
+        {
+          "optionText": "Ask for the independently collected timeline first.",
+          "moneyReward": 120,
+          "honorReward": 10
+        },
+        {
+          "optionText": "Ask for the supervisor record while its owner is still on shift.",
+          "moneyReward": 120,
+          "honorReward": 10
+        }
+      ]
+    },
+    {
+      "id": "U08_INTENT_DECISION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The timeline checks the sequence of events and the supervisor record checks what work was assigned. Track both requests with their owners. Neither request resolves the current courier question.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_COMPROMISED"
+    },
+    {
+      "id": "U08_INTENT_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Buy Evidence-Based Attribution to record your ability to test explanations against records.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_CATEGORIES",
+      "skillId": "U08_SKILL_INTENT"
+    },
+    {
+      "id": "U08_INTENT_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "Dublin will keep the attribution and motive findings separate. Rowan Blake has the next packet in Johannesburg. It covers the role grants that allowed export preparation and the controls we can review now.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_COMPROMISED"
+    },
+    {
+      "id": "U08_ACCESS_HEADER",
+      "stageType": "HEADER",
+      "stageText": "3. Access Controls and Offboarding"
+    },
+    {
+      "id": "U08_ACCESS_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Dublin has enough evidence to keep the attribution review open. At the access desk we can remove permissions that the scheduling work no longer needs. Keep the morning count running while you review the grants.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_LEAST_PRIVILEGE"
+    },
+    {
+      "id": "U08_ACCESS_MAP",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Johannesburg access desk on the Story map to open the next packet.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "latitude": -26.2,
+      "longitude": 28.05,
+      "locationId": "U08_ACCESS_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U08_ACCESS_CONTEXT_1",
+      "stageType": "DIALOGUE",
+      "stageText": "Use the service owner's duty list as your baseline. The permissions screen includes direct and inherited access, so complete the review against effective access.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_LEAST_PRIVILEGE"
+    },
+    {
+      "id": "U08_ACCESS_ROLE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Start with the current job and compare it with effective access. The cloud console exposes both normal duties and inherited rights in the role summary.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ROLE INVENTORY | AL-08-09</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Job:</noparse></color><noparse> Read appointment counts in the scheduling console.</noparse>\n<color=#F2C879><noparse>Effective grant:</noparse></color><noparse> View counts, prepare raw export, modify lifecycle retention.</noparse>\n<color=#F2C879><noparse>Policy:</noparse></color><noparse> Raw export is assigned to the records role. Retention updates are assigned to the recovery owner.</noparse></color></line-height>",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_LEAST_PRIVILEGE"
+    },
+    {
+      "id": "U08_ACCESS_ROLE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What is the appropriate grant for the scheduling role?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_LEAST_PRIVILEGE",
+      "answers": [
+        "Keep all current grants for shift flexibility.",
+        "Keep counts and raw export preparation.",
+        "Keep only count visibility and verify the count check still works.",
+        "Remove count visibility and keep retention updates."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Keep the capabilities explicitly required by the current job.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_ACCESS_ROLE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Count visibility supports the assigned task. Raw export and retention management belong to the named owners. Verify the count check once the role is narrowed.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_LEAST_PRIVILEGE"
+    },
+    {
+      "id": "U08_ACCESS_DEPARTURE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The departure ticket shows what was closed. The grant summary shows what the account can still reach.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED OFFBOARDING REVIEW | AL-08-10</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>End of contract:</noparse></color><noparse> Monday 18:00 UTC.</noparse>\n<color=#F2C879><noparse>Closure ticket:</noparse></color><noparse> Dashboard group removed.</noparse>\n<color=#F2C879><noparse>Effective access on Tuesday:</noparse></color><noparse> Direct export review grant active for contractor account CT-41.</noparse>\n<color=#F2C879><noparse>Direct grant owner:</noparse></color><noparse> Records Access.</noparse></color></line-height>",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_OFFBOARDING"
+    },
+    {
+      "id": "U08_ACCESS_DEPARTURE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What is the next action in the offboarding record?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_OFFBOARDING",
+      "answers": [
+        "Have Records Access revoke the direct grant and verify the account has no remaining access to the export review.",
+        "Repeat removal of the dashboard group and close the ticket.",
+        "Ask the shift lead to remove personal access from their own account.",
+        "Leave the grant active because group removal was complete."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Identify the active grant and its authority from the record.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_ACCESS_DEPARTURE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The remaining grant is direct and falls under Records Access. Record the revocation and verify effective access after the change.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_OFFBOARDING"
+    },
+    {
+      "id": "U08_ACCESS_APPROVAL_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The roster control is meant to require two accountable people. Review the current workflow for an approval gap.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED APPROVAL WORKFLOW | AL-08-11</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Preparation role:</noparse></color><noparse> Records operator drafts the export.</noparse>\n<color=#F2C879><noparse>Approval role:</noparse></color><noparse> The same records operator can approve the draft.</noparse>\n<color=#F2C879><noparse>Release rule:</noparse></color><noparse> Release requires an approved draft.</noparse>\n<color=#F2C879><noparse>Reviewer roster:</noparse></color><noparse> Duty privacy reviewer is available every shift.</noparse></color></line-height>",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION"
+    },
+    {
+      "id": "U08_ACCESS_APPROVAL_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which design change provides the intended check?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION",
+      "answers": [
+        "Assign a second label to the records operator account.",
+        "Require the records operator to prepare the draft twice.",
+        "Move the approved draft to a larger archive.",
+        "Require approval from the distinct duty reviewer before release."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Find the control that prevents the same operator from completing both steps.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_ACCESS_APPROVAL_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "An independent reviewer must approve release. Distinct role labels or additional draft steps provide no separation if the same operator controls the approval.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION"
+    },
+    {
+      "id": "U08_ACCESS_RECOVER_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Containment limits further loss. A separate recovery control may be needed to restore records already removed.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED SERVICE RECOVERY RECORD | AL-08-12</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Event:</noparse></color><noparse> Authorized cleanup job deleted an active roster version by mistake.</noparse>\n<color=#F2C879><noparse>Available recovery copy:</noparse></color><noparse> Immutable snapshot taken before the job.</noparse>\n<color=#F2C879><noparse>Restore authority:</noparse></color><noparse> Recovery owner.</noparse>\n<color=#F2C879><noparse>Exposure evidence:</noparse></color><noparse> No transfer event in the case record.</noparse></color></line-height>",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION"
+    },
+    {
+      "id": "U08_ACCESS_RECOVER_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What should the response lead request to restore the lost roster?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION",
+      "answers": [
+        "Ask the privacy reviewer to approve another raw export.",
+        "Ask the recovery owner to restore the prior snapshot and verify the restored roster.",
+        "Ask the cleanup job to repeat the deletion against the archive.",
+        "Ask the access team to give every operator retention control."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Match the objective of restoring the roster to the available copy and owner.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_ACCESS_RECOVER_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The immutable snapshot predates the deletion. The recovery owner can restore it through the approved process and verify the result with the service owner.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION"
+    },
+    {
+      "id": "U08_ACCESS_DECISION",
+      "stageType": "DECISION",
+      "stageText": "The count check must stay available. You can restrict the export grant today or apply the permanent role change at the scheduled handover with Rowan present. Which authorized change window do you prefer?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION",
+      "options": [
+        {
+          "optionText": "Apply the temporary export restriction and test count visibility now.",
+          "moneyReward": 120,
+          "honorReward": 10
+        },
+        {
+          "optionText": "Use the scheduled permanent role change with Rowan available for verification.",
+          "moneyReward": 120,
+          "honorReward": 10
+        }
+      ]
+    },
+    {
+      "id": "U08_ACCESS_DECISION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "For either change window, preserve count visibility, record who owns the grant and verify the approved workflow after the change. The contractor revocation has its own access ticket.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION"
+    },
+    {
+      "id": "U08_ACCESS_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Buy Access Control Review to record your role and offboarding review skills.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_LEAST_PRIVILEGE",
+      "skillId": "U08_SKILL_ACCESS"
+    },
+    {
+      "id": "U08_ACCESS_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "We have a grant correction, an offboarding ticket and an independent approval path. Singapore has the audit records for the time window we still need to explain.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_SEPARATION"
+    },
+    {
+      "id": "U08_MONITOR_HEADER",
+      "stageType": "HEADER",
+      "stageText": "4. Monitoring and Investigation"
+    },
+    {
+      "id": "U08_MONITOR_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Johannesburg is correcting the grants. Singapore can now check whether the flagged operations match approved work and retrieve the missing courier receipt. Compare the source and coverage of each alert before updating the case.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ACTIVITY"
+    },
+    {
+      "id": "U08_MONITOR_MAP",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Singapore operations desk on the Story map to open the next packet.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "latitude": 1.35,
+      "longitude": 103.82,
+      "locationId": "U08_MONITOR_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U08_MONITOR_BASELINE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The anomaly detector compares weekday access with the last 30 ordinary shifts. A support window can explain the timing of a spike when the authorized purpose and action match.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ALERT AND CHANGE CALENDAR | AL-08-13</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Alert:</noparse></color><noparse> Reports workspace read count above baseline at 02:14 UTC.</noparse>\n<color=#F2C879><noparse>Approved window:</noparse></color><noparse> 02:00 to 02:30 UTC. Read-only report reconciliation.</noparse>\n<color=#F2C879><noparse>Audit sample:</noparse></color><noparse> Service REPORT-CHECK read report indexes at 02:14 UTC.</noparse>\n<color=#F2C879><noparse>Coverage:</noparse></color><noparse> The sample covers the reported workspace and window.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ACTIVITY"
+    },
+    {
+      "id": "U08_MONITOR_BASELINE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which conclusion should the analyst record?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ACTIVITY",
+      "answers": [
+        "The deviation establishes a deliberate data release.",
+        "The observed reads fit the approved window and scope. The deviation still belongs in the case record.",
+        "Read volume proves the change owner modified the records.",
+        "The window makes the recorded activity disappear from the audit."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Match the timestamp, principal and action to the permitted maintenance work.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_MONITOR_BASELINE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The sampled read activity matches the maintenance timing and scope. Document that context with the alert. The baseline deviation alone supplies no evidence of a write or delivery.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ACTIVITY"
+    },
+    {
+      "id": "U08_MONITOR_RECEIPT_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The courier owner responded to Intake. Compare its receipt with the previously confirmed partner gateway block.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED TRANSFER CORROBORATION | AL-08-14</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Partner gateway:</noparse></color><noparse> EX-71 blocked at 06:40 UTC.</noparse>\n<color=#F2C879><noparse>Courier job:</noparse></color><noparse> JOB-381 for EX-71.</noparse>\n<color=#F2C879><noparse>Courier receipt:</noparse></color><noparse> JOB-381 canceled before dispatch. Delivery count 0. Owner verified receipt.</noparse>\n<color=#F2C879><noparse>Scope:</noparse></color><noparse> These are the two routes under review.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_TRANSFERS"
+    },
+    {
+      "id": "U08_MONITOR_RECEIPT_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "How should the pending delivery finding be updated?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_TRANSFERS",
+      "answers": [
+        "Both routes delivered because the courier accepted a job.",
+        "Only the partner gateway delivered.",
+        "The courier outcome remains unknown because its first receipt feed failed.",
+        "The partner gateway blocked its route and the courier canceled its job before dispatch."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Use the route identifiers and the new verified receipt to update only the covered routes.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_MONITOR_RECEIPT_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The two records resolve both reviewed paths. The partner gateway blocked the transfer, and the courier owner confirmed cancellation before dispatch. Keep the outcome scoped to those routes.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_TRANSFERS"
+    },
+    {
+      "id": "U08_MONITOR_PRINCIPAL_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Privileged monitoring identifies an effective principal and may also record who requested a job. Compare the privileged record with the ticket metadata.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PRIVILEGED AUDIT | AL-08-15</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Effective principal:</noparse></color><noparse> SVC-ARCHIVE-WRITER</noparse>\n<color=#F2C879><noparse>Operation:</noparse></color><noparse> Restore roster snapshot R-30</noparse>\n<color=#F2C879><noparse>Ticket:</noparse></color><noparse> REC-19 owned by the recovery team.</noparse>\n<color=#F2C879><noparse>Requester field:</noparse></color><noparse> Unavailable in this extract.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_PRIVILEGED"
+    },
+    {
+      "id": "U08_MONITOR_PRINCIPAL_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which attribution is justified?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_PRIVILEGED",
+      "answers": [
+        "SVC-ARCHIVE-WRITER performed the restore. The requester is unresolved.",
+        "Every member of the recovery team performed the restore.",
+        "The scheduling operator performed the restore from their own account.",
+        "REC-19 identifies the individual who clicked Restore."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Separate the principal in the audit from the team responsible for the ticket.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_MONITOR_PRINCIPAL_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The privileged audit attributes the restore to the service identity. The ticket identifies a responsible team. Ask that team for a separate requester record if the mandate requires it.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_PRIVILEGED"
+    },
+    {
+      "id": "U08_MONITOR_PRESERVE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The current dashboard redraws as retention rolls forward. The incident lead needs a stable record for the authorized event window.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED EVIDENCE REQUEST | AL-08-16</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Required window:</noparse></color><noparse> 06:00 to 07:00 UTC for roster records.</noparse>\n<color=#F2C879><noparse>Available actions:</noparse></color><noparse> Approved source export with range and audit reference. Dashboard screenshot. Full shared log download.</noparse>\n<color=#F2C879><noparse>Case storage:</noparse></color><noparse> Restricted review folder with custody record.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING"
+    },
+    {
+      "id": "U08_MONITOR_PRESERVE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which action best satisfies the request?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING",
+      "answers": [
+        "Copy the complete shared log to a personal folder.",
+        "Capture a chart screenshot and discard the source reference.",
+        "Save the scoped source export with its reference and record the custody in approved storage.",
+        "Wait for the dashboard view to expire before creating the evidence copy."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Match the evidence window, source traceability and authorized storage.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_MONITOR_PRESERVE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The scoped source export preserves event details and a traceable source reference. Record custody in the case folder so another reviewer can verify what was collected.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING"
+    },
+    {
+      "id": "U08_MONITOR_MINIMIZE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Review policy identifies what can circulate in the incident queue. The original packet contains personal data the recipients do not need.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED MONITORING REVIEW POLICY | AL-08-17</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Review purpose:</noparse></color><noparse> Resolve roster operation and delivery status.</noparse>\n<color=#F2C879><noparse>Approved case-summary fields:</noparse></color><noparse> Case ID, record IDs, event times, action and disposition.</noparse>\n<color=#F2C879><noparse>Restricted fields:</noparse></color><noparse> Employee contact details and personal statements.</noparse>\n<color=#F2C879><noparse>Recipients:</noparse></color><noparse> Response lead and access owner.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING"
+    },
+    {
+      "id": "U08_MONITOR_MINIMIZE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What should be shared in the case queue?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING",
+      "answers": [
+        "All source records including employee contact details.",
+        "A summary containing approved case fields with pointers to restricted originals for authorized reviewers.",
+        "A copy of employee statements with event IDs removed.",
+        "A summary sent to the entire department across all shifts."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Match the contents and the audience to the written policy.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_MONITOR_MINIMIZE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The approved fields support the investigation purpose. Keep original records in their restricted location and share the minimized summary with its authorized recipients.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING"
+    },
+    {
+      "id": "U08_MONITOR_DECISION",
+      "stageType": "DECISION",
+      "stageText": "The reviewed paths are resolved. The service owner also wants to establish why the preparation job was triggered. Which next action do you schedule first?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING",
+      "options": [
+        {
+          "optionText": "Deliver the minimized route findings now and open a separate trigger review.",
+          "moneyReward": 120,
+          "honorReward": 10
+        },
+        {
+          "optionText": "Ask the privacy coordinator to approve a scoped trigger review before consolidating the findings.",
+          "moneyReward": 120,
+          "honorReward": 10
+        }
+      ]
+    },
+    {
+      "id": "U08_MONITOR_DECISION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Keep the resolved transfer result available to its authorized audience. Treat a wider collection as a separate request with a defined purpose and time window.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING"
+    },
+    {
+      "id": "U08_MONITOR_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Buy Monitoring Evidence Review after recording the outcome for both reviewed paths.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_ACTIVITY",
+      "skillId": "U08_SKILL_MONITOR"
+    },
+    {
+      "id": "U08_MONITOR_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "The transfer records are closed for both reviewed routes. The automation desk has a service inventory update that may explain why the roster preparation job appeared at all.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_HANDLING"
+    },
+    {
+      "id": "U08_AGENTS_HEADER",
+      "stageType": "HEADER",
+      "stageText": "5. AI Agents and Oversight"
+    },
+    {
+      "id": "U08_AGENTS_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The reviewed transfer routes did not deliver the roster. Helsinki has new automation audit records for export preparation. We need to identify the automation owner and confirm which capabilities the scheduling workflow actually requires.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_INVENTORY"
+    },
+    {
+      "id": "U08_AGENTS_MAP",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Helsinki automation desk on the Story map to open the next packet.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "latitude": 60.17,
+      "longitude": 24.94,
+      "locationId": "U08_AGENTS_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U08_AGENTS_CONTEXT_1",
+      "stageType": "DIALOGUE",
+      "stageText": "An automated identity can exercise delegated access just as a person can. Start with the unique requester ID so you can find the right owner.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_INVENTORY"
+    },
+    {
+      "id": "U08_AGENTS_CONTEXT_2",
+      "stageType": "DIALOGUE",
+      "stageText": "AG-218 appears in the new audit. Its requester identity and the effective account are separate fields. The inventory can connect one of them to the team responsible for the automation.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_INVENTORY"
+    },
+    {
+      "id": "U08_AGENTS_OWNER_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The inventory ties an accountable owner to a unique service identity. The audit also shows the effective account used for the job.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED AGENT INVENTORY JOIN | AL-08-18</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Audit event:</noparse></color><noparse> EX-71 preparation requested by agent AG-218 using ROSTER-17.</noparse>\n<color=#F2C879><noparse>Registration AG-218:</noparse></color><noparse> Schedule Summary, owner Scheduling Automation.</noparse>\n<color=#F2C879><noparse>Registration AG-281:</noparse></color><noparse> Calendar Help, owner Service Desk.</noparse>\n<color=#F2C879><noparse>Event outcome:</noparse></color><noparse> Export preparation completed.</noparse></color></line-height>",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_INVENTORY"
+    },
+    {
+      "id": "U08_AGENTS_OWNER_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which owner can review the automation configuration involved in EX-71?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_INVENTORY",
+      "answers": [
+        "Service Desk, because AG-281 is an automation identity.",
+        "Scheduling Automation, because the audited requester is AG-218.",
+        "The employee assigned to ROSTER-17, because service owners are irrelevant.",
+        "The courier owner, because preparation is a delivery event."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Join the audited agent identifier to its own registration.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_AGENTS_OWNER_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The request came from AG-218 and used ROSTER-17. The registry maps AG-218 to Scheduling Automation. The effective account alone does not name the requester.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_INVENTORY"
+    },
+    {
+      "id": "U08_AGENTS_GRANT_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The automation team confirmed the agent was deployed for daily counts. Its current effective role extends beyond the deployment review.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED AGENT CAPABILITY REVIEW | AL-08-19</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Approved capability:</noparse></color><noparse> Read appointment counts.</noparse>\n<color=#F2C879><noparse>Effective grant:</noparse></color><noparse> Read appointment counts, prepare raw roster export.</noparse>\n<color=#F2C879><noparse>Daily dependency:</noparse></color><noparse> Counts must remain available.</noparse>\n<color=#F2C879><noparse>Exception register:</noparse></color><noparse> No raw export exception for AG-218.</noparse></color></line-height>",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_PERMISSIONS"
+    },
+    {
+      "id": "U08_AGENTS_GRANT_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What should the owner change?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_PERMISSIONS",
+      "answers": [
+        "Approve all effective grants as a scheduling dependency.",
+        "Suspend the count reader and retain raw export preparation.",
+        "Give raw export permissions to the courier instead.",
+        "Remove raw export preparation from AG-218 and verify that count reading still works."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Compare the current grant with the approved capability and daily dependency.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_AGENTS_GRANT_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The raw export grant has no matching duty or exception. Keep count reading available and verify its behavior after revoking the extra capability.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_PERMISSIONS"
+    },
+    {
+      "id": "U08_AGENTS_INPUT_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "An approved summary audit describes a separate case in which an agent attempted an unapproved operation after reading supplied content. The record labels the content source and the enforcement outcome.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED AGENT POLICY EVENT | AL-08-20</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Input classification:</noparse></color><noparse> Untrusted external document.</noparse>\n<color=#F2C879><noparse>Proposed action:</noparse></color><noparse> Release full report outside the approved review channel.</noparse>\n<color=#F2C879><noparse>Approval:</noparse></color><noparse> Absent.</noparse>\n<color=#F2C879><noparse>Enforcement:</noparse></color><noparse> Denied before execution.</noparse>\n<color=#F2C879><noparse>Delivery audit:</noparse></color><noparse> No delivery event for this request.</noparse></color></line-height>",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_AUDIT"
+    },
+    {
+      "id": "U08_AGENTS_INPUT_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What does this record establish?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_AUDIT",
+      "answers": [
+        "The untrusted input preceded a proposed release that was denied before execution.",
+        "The external document owner received the full report.",
+        "The document authorized the agent to release the report.",
+        "The reviewer approved the release but the receipt is missing."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Read the proposal, approval and enforcement fields separately.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_AGENTS_INPUT_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The audit supports an attempted action followed by a denial. Record the source classification and the denial. The evidence shows neither authorization nor delivery for this request.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_AUDIT"
+    },
+    {
+      "id": "U08_AGENTS_DELEGATE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Two agents may exchange an internal request. The agent that executes a sensitive action still needs to enforce the approval rule.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED CROSS-AGENT CONTROL REVIEW | AL-08-21</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Source agent:</noparse></color><noparse> AG-218 submitted a request for an external release.</noparse>\n<color=#F2C879><noparse>Receiving agent:</noparse></color><noparse> AG-402 can release reports.</noparse>\n<color=#F2C879><noparse>Handoff check:</noparse></color><noparse> AG-402 verified the source identity only.</noparse>\n<color=#F2C879><noparse>Policy requirement:</noparse></color><noparse> Human approval for external release. The simulated request remained held for review.</noparse></color></line-height>",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_PERMISSIONS"
+    },
+    {
+      "id": "U08_AGENTS_DELEGATE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which change addresses the gap at the point of release?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_PERMISSIONS",
+      "answers": [
+        "Have the source agent self-approve all requests it starts.",
+        "Use the source identity check as approval for every requested action.",
+        "Require AG-402 to validate human approval for the specific release before execution.",
+        "Remove the separate approval record once AG-402 receives the request."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Separate recognition of the source agent from approval of the requested action.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_AGENTS_DELEGATE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "AG-402 can identify the sender while leaving approval unresolved. Verify an authorized human approval tied to the specific action at AG-402 before releasing records.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_PERMISSIONS"
+    },
+    {
+      "id": "U08_AGENTS_DECISION",
+      "stageType": "DECISION",
+      "stageText": "The export grant is now restricted. While the automation owners review the remaining inventory, which approved containment posture will you take for AG-218?",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_AUDIT",
+      "options": [
+        {
+          "optionText": "Pause AG-218 during a brief window and have staff prepare the approved count.",
+          "moneyReward": 120,
+          "honorReward": 10
+        },
+        {
+          "optionText": "Keep AG-218 active for counts only under monitored read access.",
+          "moneyReward": 120,
+          "honorReward": 10
+        }
+      ]
+    },
+    {
+      "id": "U08_AGENTS_DECISION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "In both postures, keep export preparation unavailable and assign Scheduling Automation to verify the effective grant. Record who will provide the next count and when the restriction will be checked.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_AUDIT"
+    },
+    {
+      "id": "U08_AGENTS_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Buy Agent Access Review after connecting the requester, effective account and owner.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_INVENTORY",
+      "skillId": "U08_SKILL_AGENTS"
+    },
+    {
+      "id": "U08_AGENTS_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "Scheduling Automation owns the grant review. Sydney has an independently filed identity report. We will keep that report separate from the resolved roster routes unless evidence links the two.",
+      "characterName": "Rowan Blake",
+      "characterSpriteId": "npc_m_02",
+      "resourceId": "U08_RESOURCE_AGENT_AUDIT"
+    },
+    {
+      "id": "U08_IDENTITY_HEADER",
+      "stageType": "HEADER",
+      "stageText": "6. Personal Data and Identity Misuse"
+    },
+    {
+      "id": "U08_IDENTITY_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The agent review answered how export preparation started. This packet covers a separate report of identity misuse. Check what was exposed, what was independently verified and which details the response team needs.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PERSONAL_DATA"
+    },
+    {
+      "id": "U08_IDENTITY_MAP",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Sydney privacy desk on the Story map to open the next packet.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "latitude": -33.87,
+      "longitude": 151.21,
+      "locationId": "U08_IDENTITY_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U08_IDENTITY_CONTEXT_1",
+      "stageType": "DIALOGUE",
+      "stageText": "Compare record references and timestamps so one resident's report does not become evidence in another person's case.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PERSONAL_DATA"
+    },
+    {
+      "id": "U08_IDENTITY_CONTEXT_2",
+      "stageType": "DIALOGUE",
+      "stageText": "A privacy finding describes the covered evidence. Keep the cause of the reported misuse open until there is a record connecting it to an exposure.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PERSONAL_DATA"
+    },
+    {
+      "id": "U08_IDENTITY_MINIMIZE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The response lead needs to compare records without circulating a resident's personal details. Start from the approved case fields.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED CASE FIELD INVENTORY | AL-08-22</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Purpose:</noparse></color><noparse> Compare report times and status across desks.</noparse>\n<color=#F2C879><noparse>Restricted details:</noparse></color><noparse> Resident name, date of birth and account identifier.</noparse>\n<color=#F2C879><noparse>Available case fields:</noparse></color><noparse> Reference ID, report time, service category and verification status.</noparse>\n<color=#F2C879><noparse>Recipient:</noparse></color><noparse> Internal response lead.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PERSONAL_DATA"
+    },
+    {
+      "id": "U08_IDENTITY_MINIMIZE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which fields should be in the shared comparison?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PERSONAL_DATA",
+      "answers": [
+        "Resident name, date of birth and account identifier.",
+        "Date of birth and service category only.",
+        "Reference ID, report time, service category and verification status.",
+        "A copy of each resident statement with the timestamp removed."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Select the fields that support the stated purpose within the sharing rules.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_IDENTITY_MINIMIZE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The approved case fields allow comparison by time, service and status. Keep identifying details in the restricted file for the owner who verifies them.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PERSONAL_DATA"
+    },
+    {
+      "id": "U08_IDENTITY_EXPOSURE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "An exposure can make identity misuse possible. An independent service record can show whether a reported use actually occurred.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED EXPOSURE CROSS-CHECK | AL-08-23</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Document review:</noparse></color><noparse> An outdated form was briefly visible to an unauthorized group. It contained a resident contact field.</noparse>\n<color=#F2C879><noparse>Resident report:</noparse></color><noparse> An unfamiliar service activation appeared in a message.</noparse>\n<color=#F2C879><noparse>Service owner search:</noparse></color><noparse> No activation under the incident reference.</noparse>\n<color=#F2C879><noparse>Coverage:</noparse></color><noparse> Other providers were outside the search.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_INDICATORS"
+    },
+    {
+      "id": "U08_IDENTITY_EXPOSURE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What can the privacy desk record at this point?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_INDICATORS",
+      "answers": [
+        "Exposure of the form is established. The reported misuse is unverified.",
+        "All identity misuse is ruled out for the resident.",
+        "The message proves the exposed form caused the activation.",
+        "The form visibility proves that a particular group member activated a service."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Compare the visibility finding with the limited coverage of the independent search.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_IDENTITY_EXPOSURE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The form visibility is established. The owner search supplies no matching activation in its own service. Keep the misuse report open and avoid linking it to the form without evidence.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_INDICATORS"
+    },
+    {
+      "id": "U08_IDENTITY_STATUS_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Two reported warnings look similar in the queue. One owner has verified an event through an independent channel.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED SERVICE VERIFICATION | AL-08-24</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Report S-17:</noparse></color><noparse> A resident did not recognize a charge.</noparse>\n<color=#F2C879><noparse>Verified financial record:</noparse></color><noparse> The issuer confirmed it was a delayed charge the resident had authorized.</noparse>\n<color=#F2C879><noparse>Report S-22:</noparse></color><noparse> Another resident received a service activation notice.</noparse>\n<color=#F2C879><noparse>Verified service record:</noparse></color><noparse> The provider confirmed activation in the resident's name without their approval.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_INDICATORS"
+    },
+    {
+      "id": "U08_IDENTITY_STATUS_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which report supports a finding of unauthorized identity use?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_INDICATORS",
+      "answers": [
+        "S-17 only because a charge is always a confirmed misuse indicator.",
+        "Both reports because both residents contacted intake.",
+        "Neither report because confirmations from independent owners have no place in the review.",
+        "S-22 only because the provider verified an unauthorized activation."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "A reported warning and an independently verified outcome have different evidentiary weight.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_IDENTITY_STATUS_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The issuer corroborates a legitimate charge in S-17. The service provider confirms an unauthorized activation in S-22. Neither record identifies where the activation details came from.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_INDICATORS"
+    },
+    {
+      "id": "U08_IDENTITY_PROMPT_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The desk received an authentication report from a resident with a known sign-in earlier the same morning. Check which prompt belongs to that event.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED AUTHENTICATION REPORT | AL-08-25</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>08:05 UTC:</noparse></color><noparse> Resident initiated a sign-in from the appointment portal and approved its expected prompt.</noparse>\n<color=#F2C879><noparse>08:28 UTC:</noparse></color><noparse> A second prompt arrived while the resident was offline. The resident did not approve it.</noparse>\n<color=#F2C879><noparse>Review status:</noparse></color><noparse> No verification of the second attempt is recorded.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_AUTHENTICATION"
+    },
+    {
+      "id": "U08_IDENTITY_PROMPT_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "How should the second event be handled?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_AUTHENTICATION",
+      "answers": [
+        "Treat both prompts as expected because the first was legitimate.",
+        "Keep the unexpected prompt unapproved and ask the trusted help desk to verify the second event.",
+        "Record a confirmed takeover because the prompt was received.",
+        "Approve the second prompt before checking which service produced it."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Compare initiation and approval at each time, then choose a verification path.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_IDENTITY_PROMPT_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The first prompt matches a resident-initiated event. The second has a separate time and no resident initiation or approval. Refer that record for verification through the trusted help desk.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_AUTHENTICATION"
+    },
+    {
+      "id": "U08_IDENTITY_DECISION",
+      "stageType": "DECISION",
+      "stageText": "One service activation is confirmed. An unrelated authentication report is under review. Both can be tracked internally. Which action goes first?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_AUTHENTICATION",
+      "options": [
+        {
+          "optionText": "Send a minimized update about the verified activation to the response lead now.",
+          "moneyReward": 120,
+          "honorReward": 10
+        },
+        {
+          "optionText": "Confirm the service owner and next checkpoint before sending the combined update.",
+          "moneyReward": 120,
+          "honorReward": 10
+        }
+      ]
+    },
+    {
+      "id": "U08_IDENTITY_DECISION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Record the verified activation and its owner. Preserve the authentication event as a separate pending report with its own verification path.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_AUTHENTICATION"
+    },
+    {
+      "id": "U08_IDENTITY_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Buy Identity Evidence Review once the verified and pending findings are in separate case entries.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PERSONAL_DATA",
+      "skillId": "U08_SKILL_IDENTITY"
+    },
+    {
+      "id": "U08_IDENTITY_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "The response desk can act on the verified activation and use an independent channel to review the second event. Take the two reference IDs to Buenos Aires.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_AUTHENTICATION"
+    },
+    {
+      "id": "U08_PROTECT_HEADER",
+      "stageType": "HEADER",
+      "stageText": "7. Identity Protection and Response"
+    },
+    {
+      "id": "U08_PROTECT_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Sydney verified one unauthorized service activation. Buenos Aires will coordinate a protective change and keep the required records under review. Begin with the source of the next contact.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_VERIFY"
+    },
+    {
+      "id": "U08_PROTECT_MAP",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Buenos Aires response desk on the Story map to open the next packet.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "latitude": -34.6,
+      "longitude": -58.38,
+      "locationId": "U08_PROTECT_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U08_PROTECT_CHANNEL_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "An inbound activation notice includes a callback number. The response packet also lists a separately maintained service directory.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED CONTACT OPTIONS | AL-08-26</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Inbound notice:</noparse></color><noparse> Use the callback number listed in this notice.</noparse>\n<color=#F2C879><noparse>Directory entry:</noparse></color><noparse> Verified service recovery desk, maintained by service ownership.</noparse>\n<color=#F2C879><noparse>Case reference:</noparse></color><noparse> S-22. Verification may use the case reference only.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_VERIFY"
+    },
+    {
+      "id": "U08_PROTECT_CHANNEL_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which action meets the verification requirement?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_VERIFY",
+      "answers": [
+        "Use the callback number in the notice and supply the resident details.",
+        "Use the verified directory contact and cite S-22.",
+        "Reply to the notice and ask it to confirm its own legitimacy.",
+        "Forward the whole resident record to a general mailbox."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Choose the contact whose origin is independent of the message under review.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_PROTECT_CHANNEL_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The directory is maintained separately from the notice. Its recovery desk can verify S-22 without receiving the full resident record.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_VERIFY"
+    },
+    {
+      "id": "U08_PROTECT_PROTECT_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The service owner verified S-22 and gave the affected operation a separate control from normal appointments.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PROTECTION OPTIONS | AL-08-27</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Verified event:</noparse></color><noparse> Unapproved service activation under reference S-22.</noparse>\n<color=#F2C879><noparse>Owner control:</noparse></color><noparse> Pause disputed activation while the owner reviews it.</noparse>\n<color=#F2C879><noparse>Dependency:</noparse></color><noparse> Existing appointment access must remain available.</noparse>\n<color=#F2C879><noparse>Other accounts:</noparse></color><noparse> No evidence of changes in this packet.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS"
+    },
+    {
+      "id": "U08_PROTECT_PROTECT_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which response limits the verified problem while preserving the required service?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS",
+      "answers": [
+        "Pause all appointment accounts until every report is closed.",
+        "Leave the activation running and wait for a second complaint.",
+        "Suspend the resident's existing appointment access only.",
+        "Ask the service owner to pause the disputed activation and confirm existing access still works."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Match the available owner control to the verified event and affected dependency.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_PROTECT_PROTECT_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Pause the disputed activation under S-22 and verify that ordinary appointment access remains available. Other accounts remain outside this record.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS"
+    },
+    {
+      "id": "U08_PROTECT_COPIES_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "A temporary case attachment was copied to a shared working area while the review was routed. The evidence owner has now issued a retention instruction.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED RETENTION INSTRUCTION | AL-08-28</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Source evidence:</noparse></color><noparse> Preserve the restricted original and custody reference until the hold ends.</noparse>\n<color=#F2C879><noparse>Working copy:</noparse></color><noparse> A duplicate in the general project folder is outside the evidence hold.</noparse>\n<color=#F2C879><noparse>Authorized action:</noparse></color><noparse> Remove the duplicate through the approved cleanup process and log completion.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PROTECT_RECORDS"
+    },
+    {
+      "id": "U08_PROTECT_COPIES_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "How should the coordinator handle the copies?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PROTECT_RECORDS",
+      "answers": [
+        "Preserve the restricted original and arrange logged removal of the unnecessary duplicate.",
+        "Delete the restricted original and leave the duplicate in the general folder.",
+        "Keep both copies in the general folder for easier access.",
+        "Delete both copies and rely on the original intake title."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Follow the instruction for each copy separately.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_PROTECT_COPIES_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The restricted original and custody record support the case hold. The logged removal of the duplicate reduces unnecessary exposure while preserving evidence.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PROTECT_RECORDS"
+    },
+    {
+      "id": "U08_PROTECT_OWNERS_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The response lead wants a checkpoint that can be verified after handover. The case still has one protection task and one authentication review.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED RESPONSE OWNER RECORD | AL-08-29</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Service Recovery:</noparse></color><noparse> Owns the disputed activation pause. Confirmation expected at 14:00 UTC.</noparse>\n<color=#F2C879><noparse>Account Help Desk:</noparse></color><noparse> Owns verification of the unsolicited prompt. Update expected at 14:30 UTC.</noparse>\n<color=#F2C879><noparse>Privacy desk:</noparse></color><noparse> Owns the restricted evidence file and receives status results.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS"
+    },
+    {
+      "id": "U08_PROTECT_OWNERS_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What should the handoff specify?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS",
+      "answers": [
+        "Ask Privacy to complete both technical tasks before noon.",
+        "Assign both events to Service Recovery and close the prompt report.",
+        "Track the pause with Service Recovery at 14:00 and prompt verification with Account Help Desk at 14:30.",
+        "Ask Account Help Desk to pause the activation and mark both tasked actions complete."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Match each pending action to its distinct owner and checkpoint.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_PROTECT_OWNERS_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "These reports have different operational owners. Record the 14:00 pause check and 14:30 prompt-verification check, with Privacy receiving the status of both.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS"
+    },
+    {
+      "id": "U08_PROTECT_DECISION",
+      "stageType": "DECISION",
+      "stageText": "Both follow-ups fit the response window. Which sequence will you use to coordinate work with the two owners?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS",
+      "options": [
+        {
+          "optionText": "Send the two scoped tasks in parallel and reconcile replies at the checkpoint.",
+          "moneyReward": 120,
+          "honorReward": 10
+        },
+        {
+          "optionText": "Confirm the activation pause first and then review the authentication result with its owner.",
+          "moneyReward": 120,
+          "honorReward": 10
+        }
+      ]
+    },
+    {
+      "id": "U08_PROTECT_DECISION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Retain both deadlines and keep progress for each operation separate. Escalate a missed checkpoint to the response lead with its own case reference.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS"
+    },
+    {
+      "id": "U08_PROTECT_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Buy Identity Response Coordination after recording the two verification checkpoints.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_VERIFY",
+      "skillId": "U08_SKILL_PROTECT"
+    },
+    {
+      "id": "U08_PROTECT_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "An internal communications report now points to a disputed employee group. Use the same independent verification principle to distinguish a familiar profile from one the organization recognizes.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_RECOVERY_HANDOFFS"
+    },
+    {
+      "id": "U08_PROFILES_HEADER",
+      "stageType": "HEADER",
+      "stageText": "8. Social Profile Impersonation"
+    },
+    {
+      "id": "U08_PROFILES_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Service Recovery is handling the disputed activation. Communications received a separate report about a staff profile and an employee group. Work from the supplied captures and verify each claim against a maintained directory.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_CLONING"
+    },
+    {
+      "id": "U08_PROFILES_MAP",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Seoul communications desk on the Story map to open the next packet.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "latitude": 37.57,
+      "longitude": 126.98,
+      "locationId": "U08_PROFILES_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U08_PROFILES_SAME_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Two profiles on the same platform use a familiar name and picture. The owner verified one stable profile reference.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PROFILE COMPARISON | AL-08-30</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Platform:</noparse></color><noparse> Staff Forum.</noparse>\n<color=#F2C879><noparse>Capture A:</noparse></color><noparse> Display name Alder Scheduling. Profile ref SF-421.</noparse>\n<color=#F2C879><noparse>Capture B:</noparse></color><noparse> Display name Alder Scheduling. Profile ref SF-812.</noparse>\n<color=#F2C879><noparse>Owner directory:</noparse></color><noparse> Alder Scheduling uses SF-421 on Staff Forum.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_CLONING"
+    },
+    {
+      "id": "U08_PROFILES_SAME_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What finding can the reviewer enter?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_CLONING",
+      "answers": [
+        "Both profiles are verified because both use the same name.",
+        "SF-812 is the verified profile because its number is higher.",
+        "SF-421 matches the verified reference. SF-812 remains unverified.",
+        "Neither profile can be compared against an internal directory."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Compare stable profile references on the same platform.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_PROFILES_SAME_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The platform and stable reference for SF-421 match the owner directory. The matching display name gives no independent verification for SF-812.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_CLONING"
+    },
+    {
+      "id": "U08_PROFILES_CROSS_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "A profile on another service claims it is the same team. Check whether the current directory links that platform and reference to the team.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED CROSS-PLATFORM CAPTURE | AL-08-31</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Verified site:</noparse></color><noparse> Staff Forum, reference SF-421.</noparse>\n<color=#F2C879><noparse>New capture:</noparse></color><noparse> City Social, reference CS-166, with the same name and image.</noparse>\n<color=#F2C879><noparse>Directory coverage:</noparse></color><noparse> No City Social entry for Alder Scheduling.</noparse>\n<color=#F2C879><noparse>Owner response:</noparse></color><noparse> Verification pending.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_CLONING"
+    },
+    {
+      "id": "U08_PROFILES_CROSS_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "How should the City Social claim be recorded?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_CLONING",
+      "answers": [
+        "Unverified affiliation pending independent owner confirmation.",
+        "Verified affiliation based on the reused image.",
+        "Confirmed identity theft against a named employee.",
+        "Verified affiliation because the portal account has a matching name."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Treat each platform and its stable account reference as a separate identity claim.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_PROFILES_CROSS_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Matching visuals support a resemblance finding. The verified directory covers Staff Forum, and City Social requires its own owner confirmation.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_CLONING"
+    },
+    {
+      "id": "U08_PROFILES_GROUP_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "An invitation describes a group as an official staff channel. The organization keeps a register of approved groups.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED GROUP OWNERSHIP CHECK | AL-08-32</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Invitation:</noparse></color><noparse> Employees of Alder Scheduling, group GR-82.</noparse>\n<color=#F2C879><noparse>Approved staff channel:</noparse></color><noparse> Alder Staff Notices, group GR-21.</noparse>\n<color=#F2C879><noparse>Register owner:</noparse></color><noparse> Internal Communications.</noparse>\n<color=#F2C879><noparse>GR-82 status:</noparse></color><noparse> No approval entry.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_GROUPS"
+    },
+    {
+      "id": "U08_PROFILES_GROUP_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which employee guidance follows from the register?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_GROUPS",
+      "answers": [
+        "Treat GR-82 as official because its name mentions employees.",
+        "Use GR-82 unless GR-21 reports it first.",
+        "Ask group members to send their staff details to confirm affiliation.",
+        "Use registered GR-21 for staff notices and refer GR-82 to Internal Communications for verification."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Choose the known approved channel and the owner of the register.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_PROFILES_GROUP_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "GR-21 is the approved channel in the register. Refer the separate GR-82 invitation to Internal Communications and leave its affiliation unresolved.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_GROUPS"
+    },
+    {
+      "id": "U08_PROFILES_REPORT_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Communications can review a report without receiving private resident details. The report policy lists the fields needed to reproduce the comparison.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED REPORTING INTAKE | AL-08-33</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Allowed fields:</noparse></color><noparse> Platform, profile or group reference, capture time and verified directory reference.</noparse>\n<color=#F2C879><noparse>Restricted fields:</noparse></color><noparse> Private resident and employee details.</noparse>\n<color=#F2C879><noparse>Recipient:</noparse></color><noparse> Internal Communications through the incident portal.</noparse>\n<color=#F2C879><noparse>Original captures:</noparse></color><noparse> Preserved in restricted case storage.</noparse></color></line-height>",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PROFILE_REPORTING"
+    },
+    {
+      "id": "U08_PROFILES_REPORT_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which handoff complies with the reporting policy?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PROFILE_REPORTING",
+      "answers": [
+        "Send full captures and employee contact details to an unverified platform profile.",
+        "Submit the references and capture time to Internal Communications through the incident portal.",
+        "Post the case in GR-82 and ask members to settle the dispute.",
+        "Send only the display name to the resident mailing list."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Match the approved recipient and minimum reproduction fields.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_PROFILES_REPORT_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Communications can review the comparison from the references and capture time. Restricted source captures remain available to authorized reviewers in case storage.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PROFILE_REPORTING"
+    },
+    {
+      "id": "U08_PROFILES_DECISION",
+      "stageType": "DECISION",
+      "stageText": "Communications can file the platform report and issue a short staff notice before the next group briefing. Which response should it start first?",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PROFILE_REPORTING",
+      "options": [
+        {
+          "optionText": "Send the platform report first so the review can start within the support window.",
+          "moneyReward": 120,
+          "honorReward": 10
+        },
+        {
+          "optionText": "Tell staff which verified channel to use first and then file the report.",
+          "moneyReward": 120,
+          "honorReward": 10
+        }
+      ]
+    },
+    {
+      "id": "U08_PROFILES_DECISION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Both actions can use the same verified directory reference. Preserve the original capture separately, and keep the bulletin limited to approved staff guidance.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_PROFILE_REPORTING"
+    },
+    {
+      "id": "U08_PROFILES_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Buy Impersonation Triage to conclude Seoul's review. Vancouver has a new supplier case that combines several of these signals.",
+      "characterName": "Imani Cole",
+      "characterSpriteId": "npc_f_02",
+      "resourceId": "U08_RESOURCE_CLONING",
+      "skillId": "U08_SKILL_PROFILES"
+    },
+    {
+      "id": "U08_FINAL_HEADER",
+      "stageType": "HEADER",
+      "stageText": "9. Final Case and Incident Handoff"
+    },
+    {
+      "id": "U08_FINAL_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The Vancouver duty desk has a new case from Harbor Appointment Service, a supplier working with a separate schedule. Its shift ends in fifteen minutes. Review the six evidence packets, enter a supported finding for each and leave the next team a usable handoff.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_MAP",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Select the Vancouver duty desk on the Story map to open the next packet.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "latitude": 49.28,
+      "longitude": -123.12,
+      "locationId": "U08_FINAL_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U08_FINAL_SCOPE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Harbor has provided the engagement record and the work order attached to an export alert. Establish which records can be reviewed and what the job was allowed to do.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED HARBOR CASE MANDATE | HA-08-01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Mandate:</noparse></color><noparse> Review status audit, transfer receipts, verified provider status and directory capture references from 10:00 to 11:00 UTC.</noparse>\n<color=#F2C879><noparse>Work order HW-33:</noparse></color><noparse> Send appointment totals to the approved dashboard. Keep roster rows in the scheduling console.</noparse>\n<color=#F2C879><noparse>Alert:</noparse></color><noparse> Raw roster package EX-H12 was prepared.</noparse>\n<color=#F2C879><noparse>Review limits:</noparse></color><noparse> Personal messages require separate authorization.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_SCOPE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which initial finding fits this packet?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "answers": [
+        "Raw export preparation was authorized by the order for totals.",
+        "The alert gives permission to collect personal messages.",
+        "Send the raw roster to the dashboard to reproduce the order.",
+        "Review the approved audit and receipts. Raw export preparation was outside HW-33."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Read the investigation mandate and the scheduling work order as separate authorizations.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_FINAL_SCOPE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The review mandate permits the recorded audit and receipts. HW-33 authorizes totals for the dashboard and keeps raw rows in the console. Record preparation as an out-of-scope operation.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_PRINCIPAL_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Identify the party who can confirm or remove the scheduling automation grant. The event and inventory appear in separate rows in the evidence packet.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED HARBOR AGENT AUDIT | HA-08-02</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>10:22 UTC request:</noparse></color><noparse> Agent AG-H42 requested raw roster preparation for EX-H12.</noparse>\n<color=#F2C879><noparse>Effective identity:</noparse></color><noparse> SVC-HARBOR-DIGEST</noparse>\n<color=#F2C879><noparse>Inventory AG-H42:</noparse></color><noparse> Daily Digest, owner Harbor Automation.</noparse>\n<color=#F2C879><noparse>Other inventory item:</noparse></color><noparse> AG-H67, Case Reminder, owner Harbor Intake.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_PRINCIPAL_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What attribution and owner should go into the handoff?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "answers": [
+        "AG-H42 requested the preparation through SVC-HARBOR-DIGEST. Harbor Automation owns the configuration check.",
+        "AG-H67 requested the preparation. Harbor Intake owns the configuration check.",
+        "Every service desk employee requested preparation because the service identity is shared.",
+        "The agent owner can be assigned only after both transfer routes deliver."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Join the requester identity to the inventory and keep the effective identity in the findings.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_FINAL_PRINCIPAL_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "AG-H42 is the audited requester and SVC-HARBOR-DIGEST is the effective identity. Harbor Automation owns the requester configuration and can verify the grant under the change process.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_ROUTES_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The current packet contains a gateway result and an owner-confirmed destination receipt. Match the route and export reference before stating a delivery outcome.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED HARBOR TRANSFER RECORDS | HA-08-03</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>10:24 UTC gateway:</noparse></color><noparse> EX-H12 blocked on the supplier exchange route.</noparse>\n<color=#F2C879><noparse>10:27 UTC receipt:</noparse></color><noparse> EX-H12 delivered to the internal staging inbox. Receipt verified by Harbor Messaging.</noparse>\n<color=#F2C879><noparse>Recipient coverage:</noparse></color><noparse> The staging receipt confirms inbox delivery. Reader activity was not included.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_ROUTES_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What does the transfer packet establish?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "answers": [
+        "Every route blocked delivery of EX-H12.",
+        "Both routes delivered EX-H12 to an external recipient.",
+        "The supplier exchange blocked its transfer. The staging inbox received EX-H12 and reader activity remains unverified.",
+        "Delivery to the staging inbox proves a specific employee opened EX-H12."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Read both route dispositions and check what the receipt covers.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_FINAL_ROUTES_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The exchange record confirms its block. Harbor Messaging confirms delivery to the staging inbox. The receipt leaves reader activity open and supplies no confirmation of external delivery.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_MISUSE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "Harbor Privacy supplied redacted service evidence from a report filed during the same shift. Determine what the provider established and whether this packet links it to the roster.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED HARBOR IDENTITY REVIEW | HA-08-04</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Provider record:</noparse></color><noparse> Service activation SR-H44 was confirmed unauthorized by the service owner.</noparse>\n<color=#F2C879><noparse>Scheduling reference:</noparse></color><noparse> No shared case or resident reference between SR-H44 and EX-H12 is present in the packet.</noparse>\n<color=#F2C879><noparse>Verified contact:</noparse></color><noparse> Harbor Privacy can coordinate the provider follow-up.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_MISUSE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "How should SR-H44 appear in the handoff?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "answers": [
+        "As confirmed harm caused by the roster export.",
+        "As a separately verified unauthorized activation with no established connection to EX-H12.",
+        "As resolved because an exchange route blocked EX-H12.",
+        "As ordinary authorized use because the provider found the event."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Separate verification of the activation from evidence about its source.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_FINAL_MISUSE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The provider verifies an unauthorized activation and Privacy can coordinate follow-up. The records supply no shared reference linking the activation to EX-H12.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_PROFILE_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "A support profile invokes the Harbor name. The communications team supplied a dated capture and an owner-verified record for the same service.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED HARBOR PROFILE CHECK | HA-08-05</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Capture:</noparse></color><noparse> Help Schedule, profile HS-882, uses the Harbor name and image.</noparse>\n<color=#F2C879><noparse>Verified directory:</noparse></color><noparse> Help Schedule, official Harbor profile HS-118.</noparse>\n<color=#F2C879><noparse>Ownership review:</noparse></color><noparse> HS-882 review pending with Harbor Communications.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_PROFILE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which action and finding are appropriate?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "answers": [
+        "Treat HS-882 as official because it uses the Harbor name.",
+        "Assume the profile caused the unauthorized activation.",
+        "Share the resident report with HS-882 for verification.",
+        "Record HS-882 as unverified, cite HS-118 as the approved profile and refer the capture reference to Harbor Communications."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Match the stable profile records and choose the independently established reviewer.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_FINAL_PROFILE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The directory verifies HS-118. HS-882 remains an unverified profile with similar presentation. Harbor Communications can review the capture reference without receiving resident records.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_HANDOFF_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "The duty lead can protect the inbox, verify readers and route both separate identity findings. Use the case ownership and response window to choose the supported summary.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED HARBOR RESPONSE ASSIGNMENTS | HA-08-06</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Harbor Automation:</noparse></color><noparse> Review AG-H42 export preparation grant by 11:15 UTC.</noparse>\n<color=#F2C879><noparse>Harbor Messaging:</noparse></color><noparse> Restrict staging inbox access now and verify reader activity by 11:20 UTC.</noparse>\n<color=#F2C879><noparse>Harbor Privacy:</noparse></color><noparse> Track SR-H44 with the provider as a separate case.</noparse>\n<color=#F2C879><noparse>Harbor Communications:</noparse></color><noparse> Review profile HS-882 through the directory process.</noparse></color></line-height>",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_HANDOFF_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which briefing accurately reflects the evidence and next ownership?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "answers": [
+        "EX-H12 reached staging. Messaging limits access and checks readers. Automation reviews the grant. Privacy and Communications keep separate cases.",
+        "EX-H12 was blocked everywhere. Close the delivery review and merge both identity reports.",
+        "EX-H12 reached the external exchange. Assign the entire case to Harbor Communications.",
+        "Reader activity and profile ownership are confirmed. Ask Privacy to close those findings."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Use the known route outcome, each open verification and its assigned owner.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U08_FINAL_HANDOFF_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The staging delivery is confirmed. Messaging owns access and reader verification. Automation owns the grant review. Privacy and Communications retain separate case references until evidence supports a link.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_DECISION",
+      "stageType": "DECISION",
+      "stageText": "Messaging can restrict the staging inbox immediately. You have time to start the other checks in parallel or take five minutes to confirm the restriction and then send the other requests. Which sequence will you brief?",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "options": [
+        {
+          "optionText": "Confirm the staging restriction first, then release the other requests within their response windows.",
+          "moneyReward": 120,
+          "honorReward": 10
+        },
+        {
+          "optionText": "Start the limited inbox restriction and send the owner requests in parallel.",
+          "moneyReward": 120,
+          "honorReward": 10
+        }
+      ]
+    },
+    {
+      "id": "U08_FINAL_DECISION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Record the time the inbox restriction is confirmed, who checks reader activity and who reviews the grant. Carry the verified activation and the unverified profile as separate findings in the shift handoff.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
+    },
+    {
+      "id": "U08_FINAL_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Buy Incident Handoff to finish the duty desk report.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "skillId": "U08_SKILL_FINAL"
+    },
+    {
+      "id": "U08_FINAL_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "The incoming lead has the report. It identifies who requested the export, where it arrived and which checks are still open. The report also gives the activation and profile cases their own owners. Your duty shift is complete.",
+      "characterName": "Maya Chen",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U08_RESOURCE_INCIDENT_HANDOFF"
     }
   ],
   "skills": [
     {
-      "id": "SKILL_U08Q01_TRUST_EXPLOITATION_AWARENESS",
-      "name": "Trust Exploitation Awareness",
-      "description": "Recognize when personal trust is used to bypass access policy and convert the finding into least-privilege and approval-workflow fixes.",
-      "cost": 0
+      "id": "U08_SKILL_EVIDENCE_TRIAGE",
+      "name": "Evidence Triage",
+      "description": "Apply a review mandate and separate permission, recorded activity and confirmed outcomes.",
+      "cost": 100
     },
     {
-      "id": "SKILL_U08Q02_STEGANALYSIS",
-      "name": "Steganalysis Forensics",
-      "description": "Detect data hidden inside ordinary-looking files and document the extraction forensically without destroying the evidence trail.",
-      "cost": 0
+      "id": "U08_SKILL_INTENT",
+      "name": "Evidence-Based Attribution",
+      "description": "Assess insider-risk explanations using corroborating records and report the limits of attribution.",
+      "cost": 100
     },
     {
-      "id": "SKILL_U08Q03_PHYSICAL_IMPLANT_DETECTION",
-      "name": "Physical Implant Detection",
-      "description": "Sweep workspaces for hardware keyloggers and locally installed malware while preserving devices as evidence with a clean chain of custody.",
-      "cost": 0
+      "id": "U08_SKILL_ACCESS",
+      "name": "Access Control Review",
+      "description": "Match current duties to effective grants and assign owners for change verification.",
+      "cost": 100
     },
     {
-      "id": "SKILL_U08Q04_REMOVABLE_MEDIA_CONTROL",
-      "name": "Removable Media Control",
-      "description": "Quantify USB-based exfiltration from device and access logs and design allow-listing, encryption, and endpoint device controls.",
-      "cost": 0
+      "id": "U08_SKILL_MONITOR",
+      "name": "Monitoring Evidence Review",
+      "description": "Interpret monitoring signals with operational context and preserve a scoped evidence trail.",
+      "cost": 100
     },
     {
-      "id": "SKILL_U08Q05_SECURE_OFFBOARDING",
-      "name": "Secure Offboarding",
-      "description": "Inventory and revoke every credential, token, and scheduled job tied to a departing employee and monitor for residual access afterwards.",
-      "cost": 0
+      "id": "U08_SKILL_AGENTS",
+      "name": "Agent Access Review",
+      "description": "Trace an agent request to its owner and verify scoped permissions and release approvals.",
+      "cost": 100
+    },
+    {
+      "id": "U08_SKILL_IDENTITY",
+      "name": "Identity Evidence Review",
+      "description": "Distinguish exposure, reported identity indicators and independently verified misuse.",
+      "cost": 100
+    },
+    {
+      "id": "U08_SKILL_PROTECT",
+      "name": "Identity Response Coordination",
+      "description": "Route a protective action and its verification without widening access to personal records.",
+      "cost": 100
+    },
+    {
+      "id": "U08_SKILL_PROFILES",
+      "name": "Impersonation Triage",
+      "description": "Verify profile and group affiliation and prepare a minimized report.",
+      "cost": 100
+    },
+    {
+      "id": "U08_SKILL_FINAL",
+      "name": "Incident Handoff",
+      "description": "Deliver an evidence-based case summary with supported findings and clear ownership.",
+      "cost": 100
     }
   ],
   "pointsOfInterest": [
     {
-      "id": "POI_U08_SEPARATION_OF_DUTIES",
-      "title": "Separation of Duties Workshop",
-      "description": "A bank in Copenhagen redesigns its approval chains so no single trusted employee can request, approve, and execute sensitive access on their own.",
-      "latitude": 55.6761,
-      "longitude": 12.5683,
-      "showAtProgressPercent": 15,
-      "moneyReward": 80,
-      "honorReward": 15,
+      "id": "U08_POI_QUITO_ARCHIVE",
+      "title": "Quito Archive Note",
+      "latitude": -0.1807,
+      "longitude": -78.4678,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ARCHIVE AUDIT NOTE | AL-08-P1</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Operation:</noparse></color><noparse> VIEW_INDEX</noparse>\n<color=#F2C879><noparse>Result:</noparse></color><noparse> Completed</noparse>\n<color=#F2C879><noparse>Linked object events:</noparse></color><noparse> Detail logging unavailable.</noparse></color></line-height>\n\nThe index view is established by the completed event. A separate object event would be needed to identify which records were read.",
+      "showAtProgressPercent": 5,
+      "moneyReward": 25,
+      "honorReward": 0,
       "legendReward": 5,
-      "decisions": [
-        {
-          "optionText": "Capture the separation-of-duties model as a defensive recommendation for the client's access policy.",
-          "moneyReward": 60,
-          "honorReward": 15,
-          "legendReward": 5
-        }
-      ]
+      "decisions": []
     },
     {
-      "id": "POI_U08_CLEAN_DESK_SWEEP",
-      "title": "Clean Desk and Port Sweep",
-      "description": "A government office in Ottawa adds a monthly physical sweep that checks desks, cabling, and exposed ports for unauthorized devices alongside the usual software scans.",
-      "latitude": 45.4215,
-      "longitude": -75.6972,
-      "showAtProgressPercent": 50,
-      "moneyReward": 80,
-      "honorReward": 15,
+      "id": "U08_POI_INTENT",
+      "title": "Nuuk Reviewer Note",
+      "latitude": 64.18,
+      "longitude": -51.69,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED REVIEW NOTE | AL-08-P2</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Shift note:</noparse></color><noparse> An operator described a slow approval handoff.</noparse>\n<color=#F2C879><noparse>Audit result:</noparse></color><noparse> The export was left in draft. No submission event is present.</noparse></color></line-height>\n\nThe shift note gives context for the delay. The draft status gives the observed action. Together they leave the operator's motive for drafting unresolved.",
+      "showAtProgressPercent": 16,
+      "moneyReward": 25,
+      "honorReward": 0,
       "legendReward": 5,
-      "decisions": [
-        {
-          "optionText": "Capture the physical sweep routine as a defensive checklist for the client's facilities team.",
-          "moneyReward": 60,
-          "honorReward": 15,
-          "legendReward": 5
-        }
-      ]
+      "decisions": []
     },
     {
-      "id": "POI_U08_LEAVER_CHECKLIST",
-      "title": "Leaver Access Checklist",
-      "description": "A telecom in Tokyo publishes a joint HR-and-IT leaver checklist so account revocation, token recovery, and log review happen the same day employment ends.",
-      "latitude": 35.6762,
-      "longitude": 139.6503,
+      "id": "U08_POI_ACCESS",
+      "title": "Dubai Access Review",
+      "latitude": 25.2,
+      "longitude": 55.27,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED INHERITED GRANT NOTE | AL-08-P3</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Role:</noparse></color><noparse> Calendar viewer.</noparse>\n<color=#F2C879><noparse>Direct grant:</noparse></color><noparse> View counts.</noparse>\n<color=#F2C879><noparse>Inherited grant:</noparse></color><noparse> Roster export approval via a retired reporting group.</noparse></color></line-height>\n\nAn effective access review includes direct and inherited permissions. The owner of the retired reporting group can confirm whether to remove its approval grant.",
+      "showAtProgressPercent": 26,
+      "moneyReward": 25,
+      "honorReward": 0,
+      "legendReward": 5,
+      "decisions": []
+    },
+    {
+      "id": "U08_POI_MONITOR",
+      "title": "Chennai Baseline Note",
+      "latitude": 13.08,
+      "longitude": 80.27,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BASELINE COVERAGE NOTE | AL-08-P4</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Observation:</noparse></color><noparse> Friday evening observed reads were twice the comparison rate.</noparse>\n<color=#F2C879><noparse>Baseline coverage:</noparse></color><noparse> Previous Friday evening records are missing.</noparse></color></line-height>\n\nThe current count is observable. The comparison omits prior Friday evenings, so ask for a representative window before treating the deviation as abnormal for that shift.",
+      "showAtProgressPercent": 37,
+      "moneyReward": 25,
+      "honorReward": 0,
+      "legendReward": 5,
+      "decisions": []
+    },
+    {
+      "id": "U08_POI_AGENTS",
+      "title": "Astana Inventory Note",
+      "latitude": 51.17,
+      "longitude": 71.43,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED AGENT REGISTRY EXCEPTION | AL-08-P5</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Observed identity:</noparse></color><noparse> AG-913</noparse>\n<color=#F2C879><noparse>Registry owner:</noparse></color><noparse> Unassigned</noparse>\n<color=#F2C879><noparse>Observed capability:</noparse></color><noparse> Read scheduling summary</noparse></color></line-height>\n\nRecord the identity and observed capability. Ask the automation registry owner to reconcile the entry and assign an accountable owner before approving expanded use.",
+      "showAtProgressPercent": 49,
+      "moneyReward": 25,
+      "honorReward": 0,
+      "legendReward": 5,
+      "decisions": []
+    },
+    {
+      "id": "U08_POI_IDENTITY",
+      "title": "Wellington Account Note",
+      "latitude": -41.29,
+      "longitude": 174.78,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ACCOUNT CHANGE REPORT | AL-08-P6</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Report:</noparse></color><noparse> A resident received a notice of a changed contact preference.</noparse>\n<color=#F2C879><noparse>Directory status:</noparse></color><noparse> Service owner review pending.</noparse></color></line-height>\n\nTreat the notice as a report. An independently reached service owner can confirm whether the contact preference actually changed and who approved it.",
+      "showAtProgressPercent": 60,
+      "moneyReward": 25,
+      "honorReward": 0,
+      "legendReward": 5,
+      "decisions": []
+    },
+    {
+      "id": "U08_POI_PROTECT",
+      "title": "Dakar Referral Note",
+      "latitude": 14.72,
+      "longitude": -17.47,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED REFERRAL REQUEST | AL-08-P7</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Minimum referral:</noparse></color><noparse> Case reference and type of verification requested.</noparse>\n<color=#F2C879><noparse>Attachment:</noparse></color><noparse> Full service record already retained by Privacy.</noparse></color></line-height>\n\nA reference and task description let the service owner start the check. Keep the full record in the restricted file unless the owner receives separate permission to review it.",
+      "showAtProgressPercent": 72,
+      "moneyReward": 25,
+      "honorReward": 0,
+      "legendReward": 5,
+      "decisions": []
+    },
+    {
+      "id": "U08_POI_PROFILES",
+      "title": "Guam Group Note",
+      "latitude": 13.44,
+      "longitude": 144.79,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED GROUP CLAIM | AL-08-P8</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Public description:</noparse></color><noparse> Official help desk group.</noparse>\n<color=#F2C879><noparse>Owner directory:</noparse></color><noparse> No entry for this group reference.</noparse></color></line-height>\n\nRefer the group reference to the maintained directory owner. A claim of ownership in a description still needs independent verification.",
       "showAtProgressPercent": 82,
-      "moneyReward": 80,
-      "honorReward": 15,
+      "moneyReward": 25,
+      "honorReward": 0,
       "legendReward": 5,
-      "decisions": [
-        {
-          "optionText": "Capture the leaver checklist as a defensive standard for the client's offboarding process.",
-          "moneyReward": 60,
-          "honorReward": 15,
-          "legendReward": 5
-        }
-      ]
+      "decisions": []
+    },
+    {
+      "id": "U08_POI_FINAL",
+      "title": "Honolulu Shift Handoff",
+      "latitude": 21.31,
+      "longitude": -157.8581,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED SHIFT NOTE | HA-08-P9</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Report:</noparse></color><noparse> A restricted export was delivered to staging.</noparse>\n<color=#F2C879><noparse>Next action:</noparse></color><noparse> Messaging has a reader-log checkpoint at 11:20 UTC.</noparse>\n<color=#F2C879><noparse>Outstanding item:</noparse></color><noparse> No owner acknowledgment recorded yet.</noparse></color></line-height>\n\nKeep the delivery result and the reader question separate. Confirm Messaging accepted the checkpoint before the incoming shift treats the task as assigned.",
+      "showAtProgressPercent": 91,
+      "moneyReward": 25,
+      "honorReward": 0,
+      "legendReward": 5,
+      "decisions": []
+    }
+  ],
+  "resources": [
+    {
+      "id": "U08_RESOURCE_SCOPE",
+      "title": "Review Scope",
+      "text": "A review mandate records the purpose, time window, permitted evidence sources and authorized recipients. Limit requests to the fields needed for that purpose. Keep original references in the case file and route any scope expansion to the owner named in the mandate."
+    },
+    {
+      "id": "U08_RESOURCE_ATTRIBUTION",
+      "title": "Access and Attribution",
+      "text": "Access grants describe capabilities. Work orders define the approved task. Audit records can connect an observed action to an account and an object. Establishing the controller requires independent session or delegation evidence. Keep interpretations of motive separate from observed facts."
+    },
+    {
+      "id": "U08_RESOURCE_OUTCOMES",
+      "title": "Transfer Outcomes",
+      "text": "Record the export reference, route, last observed operation and observation time. Preparation, queue acceptance, blocking and delivery refer to different events. Check the coverage of each record source. If a route stops reporting, identify the owner and a specific record that can resolve the gap."
+    },
+    {
+      "id": "U08_RESOURCE_CATEGORIES",
+      "title": "Insider Categories",
+      "text": "An error can occur inside an approved workflow. A conscious shortcut bypasses a known requirement. Deliberate misuse requires evidence of a harmful or unauthorized purpose. Document the observed behavior and update the conclusion when an independent record arrives."
+    },
+    {
+      "id": "U08_RESOURCE_INTENT",
+      "title": "Evidence of Intent",
+      "text": "Compare contemporaneous records of the act, the approval and any stated purpose. Employment status or an interpersonal dispute can suggest a line of inquiry. Conclusions about intent need corroboration connected to the specific activity."
+    },
+    {
+      "id": "U08_RESOURCE_COMPROMISED",
+      "title": "Compromised Accounts",
+      "text": "An account used by someone else can produce an audit trail under the legitimate account name. Check account-holder reports, session evidence and authorized delegates to distinguish misuse of the identity from approved use."
+    },
+    {
+      "id": "U08_RESOURCE_LEAST_PRIVILEGE",
+      "title": "Least Privilege",
+      "text": "Give each role the access its current work requires. Review inherited grants and identify the service or role owner before changing permissions. Verify that the required work still succeeds after a change."
+    },
+    {
+      "id": "U08_RESOURCE_OFFBOARDING",
+      "title": "Offboarding",
+      "text": "Offboarding covers each grant, including direct permissions and group membership. Check the end date, effective access and the owner assigned to remove residual grants. Keep a record of the change and the verification."
+    },
+    {
+      "id": "U08_RESOURCE_SEPARATION",
+      "title": "Separation and Recovery",
+      "text": "Separate preparation from approval where one role could otherwise complete a sensitive operation alone. Versioned recovery copies address loss or deletion. Assign an independent restore owner and periodically verify that the copy can be restored."
+    },
+    {
+      "id": "U08_RESOURCE_ACTIVITY",
+      "title": "Activity and Behavior Monitoring",
+      "text": "Activity logs are records of observed operations. Behavioral analytics compare activity against a baseline. Scheduled maintenance, duty changes and incomplete collection can affect that comparison. Corroborate a deviation before assigning intent."
+    },
+    {
+      "id": "U08_RESOURCE_TRANSFERS",
+      "title": "Transfer Alerts",
+      "text": "Data loss prevention records can show a policy match and the action taken at one control point. Check route, timestamp and disposition. A destination receipt can resolve delivery for a path outside that control point."
+    },
+    {
+      "id": "U08_RESOURCE_PRIVILEGED",
+      "title": "Privileged Activity",
+      "text": "Privileged monitoring tracks the identity and operation used for elevated actions. Compare the authenticated principal, ticket scope and associated owner. Record the evidence needed to attribute a request to an individual or service."
+    },
+    {
+      "id": "U08_RESOURCE_HANDLING",
+      "title": "Evidence Handling",
+      "text": "Preserve evidence through approved exports with an event range, source and recorded custody. Share the fields appropriate to the review purpose. Follow the case rules for expanded access, retention and authorized recipients."
+    },
+    {
+      "id": "U08_RESOURCE_AGENT_INVENTORY",
+      "title": "Agent Inventory",
+      "text": "Track each agent by a unique identity, purpose, accountable owner and lifecycle status. An observed identity missing from the registry warrants owner verification and a scoped response under the approved process."
+    },
+    {
+      "id": "U08_RESOURCE_AGENT_PERMISSIONS",
+      "title": "Permissions and Approvals",
+      "text": "Limit agent capabilities to its assigned work. Review both registered and effective grants. Require approval at the point where a sensitive operation would occur, including when a request is passed between services."
+    },
+    {
+      "id": "U08_RESOURCE_AGENT_AUDIT",
+      "title": "Agent Audit Trails",
+      "text": "Audit records can connect an input source, a proposed action, the acting service and the enforcement outcome. Trace each event through its own status. Restrict source content to approved reviewers."
+    },
+    {
+      "id": "U08_RESOURCE_PERSONAL_DATA",
+      "title": "Personal Data",
+      "text": "Personal identifiers can identify someone directly or in combination. Use a case reference where it serves the review. Keep names, contact information and sensitive identifiers in restricted records when they are needed for verification."
+    },
+    {
+      "id": "U08_RESOURCE_INDICATORS",
+      "title": "Identity Theft Indicators",
+      "text": "Unexpected charges, missing statements and unfamiliar services are signals to verify. A known source can confirm whether an event occurred. Keep exposure, use and the source of any identifiers as separate findings."
+    },
+    {
+      "id": "U08_RESOURCE_AUTHENTICATION",
+      "title": "Authentication Reports",
+      "text": "An unexpected approval prompt may be evidence of an unrequested sign-in. Time, service and whether the user initiated the request help distinguish it from an expected prompt. Confirm suspicious events through the trusted service desk."
+    },
+    {
+      "id": "U08_RESOURCE_VERIFY",
+      "title": "Trusted Verification",
+      "text": "Use a previously verified directory, established portal or independently confirmed contact detail to resolve an unexpected request. Record the reference and verification result."
+    },
+    {
+      "id": "U08_RESOURCE_PROTECT_RECORDS",
+      "title": "Protecting Personal Records",
+      "text": "Collect the fields needed for the task and store evidence in its approved location. Case retention rules govern the evidence copy. Extra working copies can be retired through the approved process after the owner confirms they are outside the hold."
+    },
+    {
+      "id": "U08_RESOURCE_RECOVERY_HANDOFFS",
+      "title": "Recovery Handoffs",
+      "text": "Name the action owner, covered account and checkpoint. Keep protective measures and investigation status separate. Confirm whether the owner completed the agreed action and record residual risk."
+    },
+    {
+      "id": "U08_RESOURCE_CLONING",
+      "title": "Profile Cloning",
+      "text": "Same-site clones may resemble a verified profile on the same service. Cross-site clones may reuse names or artwork across platforms. Compare the platform and stable account reference with independently verified records."
+    },
+    {
+      "id": "U08_RESOURCE_GROUPS",
+      "title": "Employee Groups",
+      "text": "Group names and member counts are weak signs of affiliation. Use an internal directory or established owner to check the group identifier before treating it as official."
+    },
+    {
+      "id": "U08_RESOURCE_PROFILE_REPORTING",
+      "title": "Reporting Impersonation",
+      "text": "A useful report identifies the platform, profile or group reference, capture time and verified owner reference. Send it through the approved reporting route and keep personal details restricted."
+    },
+    {
+      "id": "U08_RESOURCE_INCIDENT_HANDOFF",
+      "title": "Incident Handoff Checklist",
+      "text": "Record the mandate, observed action, principal, route and disposition. Give each unresolved item an owner and checkpoint. Preserve verified outcomes even when the underlying cause remains open. Keep identity and impersonation records separately attributed until a source establishes a link."
     }
   ]
 }

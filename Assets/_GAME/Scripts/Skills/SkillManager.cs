@@ -19,7 +19,7 @@ public class SkillManager : MonoBehaviour
         if (Instance.ActivatedSkills.Contains(skillId))
             return SkillStatus.Active;
 
-        if(ScenarioManager.CurrentStage.stageType == ScenarioStageData.STAGE_TYPE.UNLOCK_SKILL)
+        if(ScenarioManager.CurrentStage != null && ScenarioManager.CurrentStage.stageType == ScenarioStageData.STAGE_TYPE.UNLOCK_SKILL)
         {
             var unlockStage = ScenarioManager.CurrentStage as ScenarioStageUnlockSkillData;
 

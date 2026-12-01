@@ -2,452 +2,1066 @@
   "id": "07_darkweb",
   "contentPackId": "BaseContent",
   "name": "7. Dark Web Threat Intelligence",
-  "description": "Investigate dark web exposure from a defensive and threat-intelligence perspective: map leaked footprints, monitor for compromised credentials, recognize illicit marketplaces, source intelligence responsibly, trace cryptocurrency flows, and watch forums for early warning, all within legal authorization.",
+  "description": "Investigate fictional dark web alerts for North Quay Logistics. Trace sources, match public identifiers to approved records, assess advisory applicability and brief the incoming duty analyst.",
   "stages": [
     {
+      "id": "U07_INTAKE_HEADER",
+      "stageType": "HEADER",
+      "stageText": "1. Scope, Claims and Source Availability"
+    },
+    {
+      "id": "U07_INTAKE_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "North Quay Logistics has a late shift starting in an hour. Our monitoring provider relayed an anonymous claim about dispatch support access. Operations wants to know if this changes the handover. Meet me at the Rotterdam intake desk and we will review what the provider actually sent.",
+      "characterName": "Elena Park",
       "characterSpriteId": "npc_f_01",
-      "id": "U07Q01_STAGE_01",
-      "characterName": "Mira",
-      "stageText": "A logistics client wants to know what an outside observer can already learn about them from leaked and indexed sources before attackers do. Map the organization's exposed footprint, stay inside the authorized intelligence brief, and turn the observation into a defensive finding.",
-      "stageType": 0
+      "resourceId": "U07_RESOURCE_REVIEW_BOUNDARIES"
     },
     {
-      "moneyReward": 100,
-      "legendReward": 15,
-      "correctAnswerIndex": 3,
+      "id": "U07_INTAKE_ROTTERDAM",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Open the Rotterdam intake desk on the map to receive the work order.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "latitude": 51.9225,
+      "longitude": 4.4792,
+      "locationId": "U07_ROTTERDAM_INTAKE_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U07_INTAKE_WORK_ORDER",
+      "stageType": "DIALOGUE",
+      "stageText": "This work order defines which evidence you can use. Treat any request outside it as a separate authorization decision.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED WORK ORDER | NQ-07-01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Permitted:</noparse></color><noparse> Review provider records, approved inventory and owner statements.</noparse>\n<color=#F2C879><noparse>Excluded:</noparse></color><noparse> Seller contact, attachment retrieval and service testing.</noparse>\n<color=#F2C879><noparse>Assignment:</noparse></color><noparse> Identify what the report supports and name the next owner.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_REVIEW_BOUNDARIES"
+    },
+    {
+      "id": "U07_INTAKE_SCOPE_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "The supervisor wants one action before briefings begin. Which action can you take on the current work order?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_REVIEW_BOUNDARIES",
       "answers": [
-        "It proves the company is actively being attacked right now and that an intrusion is already underway in real time.",
-        "It is only ever useful for marketing analytics and brand sentiment, with no real bearing on the company's security.",
-        "It guarantees that the corporate network has already been breached and that attackers are inside the perimeter now.",
-        "It shows what employee, infrastructure, and document details are already exposed and could seed targeted attacks."
+        "Send the seller a clarification request through the provider.",
+        "Ask the service owner for the latest approved inventory record.",
+        "Ask the provider to retrieve the seller attachment for the case.",
+        "Run an access check against the dispatch support service."
       ],
-      "incorrectAnswerText": "Look for the option that connects exposed information to realistic attacker advantage and a defensive response.",
-      "id": "U07Q01_STAGE_02",
-      "characterName": "Mira",
-      "stageText": "Why does dark web footprinting matter for defenders?",
-      "stageType": 2
-    },
-    {
-      "options": [
-        {
-          "optionText": "Contact the leak sources directly and try to quietly buy the exposed data back yourself so the report looks thorough.",
-          "moneyReward": 40,
-          "honorReward": -15
-        },
-        {
-          "optionText": "Catalogue exposed identifiers, link them to owners, and flag the riskiest leaks for remediation under the agreed brief.",
-          "moneyReward": 120,
-          "honorReward": 25
-        }
-      ],
-      "id": "U07Q01_STAGE_03",
-      "characterName": "Mira",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 52.3676,
-      "longitude": 4.9041,
-      "locationId": "AMSTERDAM_FOOTPRINT_REVIEW",
-      "iconId": "",
-      "id": "U07Q01_STAGE_04",
-      "characterName": "Mira",
-      "stageText": "Add this case location to the threat map so the report links the exposed footprint to the affected business.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U07Q01_DARKWEB_FOOTPRINTING",
-      "id": "U07Q01_STAGE_05",
-      "characterName": "Mira",
-      "stageText": "Good work. You turned scattered leaks into a scoped exposure picture and a defensive action. Unlock Exposure Footprinting before the next intelligence case.",
-      "stageType": 3
-    },
-    {
-      "characterSpriteId": "npc_m_01",
-      "id": "U07Q02_STAGE_01",
-      "characterName": "Jax",
-      "stageText": "A retail client suspects staff passwords appear in old breach collections circulating on hidden sites. Your authorized task is to confirm exposure so accounts can be protected, not to reuse any credential. Stay inside the brief and turn the observation into a defensive finding.",
-      "stageType": 0
-    },
-    {
-      "moneyReward": 100,
-      "legendReward": 15,
       "correctAnswerIndex": 1,
-      "answers": [
-        "To log in as those employees yourself and personally verify that each leaked password still works.",
-        "To identify which accounts are exposed so they can be reset and protected before misuse.",
-        "To publish the full password list publicly as undeniable proof that the finding is genuinely real.",
-        "To quietly sell the verified credentials on to the highest bidder for a comfortable personal profit."
-      ],
-      "incorrectAnswerText": "Look for the option that keeps the goal defensive: protect the exposed accounts, never use them.",
-      "id": "U07Q02_STAGE_02",
-      "characterName": "Jax",
-      "stageText": "What is the legitimate purpose of monitoring for leaked credentials?",
-      "stageType": 2
-    },
-    {
-      "options": [
-        {
-          "optionText": "Match exposed credentials to current accounts, trigger forced resets, and recommend MFA for affected logins.",
-          "moneyReward": 120,
-          "honorReward": 25
-        },
-        {
-          "optionText": "Try the leaked passwords against live production accounts yourself to see how many of them still happen to work.",
-          "moneyReward": 40,
-          "honorReward": -15
-        }
-      ],
-      "id": "U07Q02_STAGE_03",
-      "characterName": "Jax",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 53.3498,
-      "longitude": -6.2603,
-      "locationId": "DUBLIN_CREDENTIAL_MONITOR",
-      "iconId": "",
-      "id": "U07Q02_STAGE_04",
-      "characterName": "Jax",
-      "stageText": "Add this case location to the threat map so the report links the credential exposure to the affected accounts.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U07Q02_CREDENTIAL_MONITORING",
-      "id": "U07Q02_STAGE_05",
-      "characterName": "Jax",
-      "stageText": "Good work. You confirmed exposure and routed it into resets and MFA instead of misuse. Unlock Credential Exposure Monitoring before the next intelligence case.",
-      "stageType": 3
-    },
-    {
-      "characterSpriteId": "npc_f_06",
-      "id": "U07Q03_STAGE_01",
-      "characterName": "Noor",
-      "stageText": "A brand-protection client reports counterfeit goods and stolen account bundles being advertised on hidden marketplaces. You are authorized to identify and document these listings for takedown and law-enforcement referral, not to transact. Stay inside the brief and turn the observation into a defensive finding.",
-      "stageType": 0
-    },
-    {
+      "incorrectAnswerText": "Compare each action with the permitted evidence sources and the excluded activities in NQ-07-01.",
       "moneyReward": 100,
-      "legendReward": 15,
-      "correctAnswerIndex": 0,
-      "answers": [
-        "To recognize where the client's data or brand is being traded so abuse can be reported and disrupted.",
-        "To conveniently shop for discounted stolen goods and pick up cheap data for the investigator's own use.",
-        "To prove once and for all that every hidden service running on the network is inherently illegal.",
-        "To quietly advertise the investigator's own paid services to potential new clients who gather there."
-      ],
-      "incorrectAnswerText": "Look for the option that frames marketplace identification as reporting and disruption, not participation.",
-      "id": "U07Q03_STAGE_02",
-      "characterName": "Noor",
-      "stageText": "Why does a defender identify illicit marketplaces?",
-      "stageType": 2
+      "legendReward": 15
     },
     {
-      "options": [
-        {
-          "optionText": "Make a test purchase using the client's own funds just to confirm for yourself that the seller is genuinely real.",
-          "moneyReward": 40,
-          "honorReward": -15
-        },
-        {
-          "optionText": "Document listing details, capture verifiable evidence, and route it to takedown and law-enforcement channels.",
-          "moneyReward": 120,
-          "honorReward": 25
-        }
-      ],
-      "id": "U07Q03_STAGE_03",
-      "characterName": "Noor",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 45.4642,
-      "longitude": 9.19,
-      "locationId": "MILAN_MARKETPLACE_WATCH",
-      "iconId": "",
-      "id": "U07Q03_STAGE_04",
-      "characterName": "Noor",
-      "stageText": "Add this case location to the threat map so the report links the marketplace activity to the affected brand.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U07Q03_MARKETPLACE_IDENTIFICATION",
-      "id": "U07Q03_STAGE_05",
-      "characterName": "Noor",
-      "stageText": "Good work. You documented illicit listings for disruption instead of engaging with them. Unlock Marketplace Identification before the next intelligence case.",
-      "stageType": 3
-    },
-    {
+      "id": "U07_INTAKE_SCOPE_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The owner can supply a record the brief already permits. Record the inventory revision when it arrives. Seller contact, attachment retrieval and service testing would require a separate decision by the scope owner.",
+      "characterName": "Elena Park",
       "characterSpriteId": "npc_f_01",
-      "id": "U07Q04_STAGE_01",
-      "characterName": "Mira",
-      "stageText": "An energy-sector client wants early warning about threats aimed at their industry, drawn from chatter across hidden sites. The value is only as good as the sourcing. Stay inside the brief and turn raw chatter into reliable, defensible intelligence.",
-      "stageType": 0
+      "resourceId": "U07_RESOURCE_REVIEW_BOUNDARIES"
     },
     {
-      "moneyReward": 100,
-      "legendReward": 15,
-      "correctAnswerIndex": 2,
+      "id": "U07_INTAKE_RELAY",
+      "stageType": "DIALOGUE",
+      "stageText": "Keep the author of a claim separate from the person who captured it. Here is the approved record I received.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PROVIDER RELAY | NQ-07-02</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Captured:</noparse></color><noparse> 16:10 UTC</noparse>\n<color=#F2C879><noparse>Origin:</noparse></color><noparse> Anonymous advertisement</noparse>\n<color=#F2C879><noparse>Quoted claim:</noparse></color><noparse> Dispatch support access available for sale.</noparse>\n<color=#F2C879><noparse>Provider observation:</noparse></color><noparse> The advertisement was visible at capture. No account identifier was recorded.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_STATUS"
+    },
+    {
+      "id": "U07_INTAKE_CLAIM_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which statement can you put in the observation field of the intake record?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_STATUS",
       "answers": [
-        "It treats every post that it finds as confirmed fact to save time and skip any tedious verification.",
-        "It keeps only the most alarming screenshots and quietly discards anything that looks calm or unremarkable.",
-        "It records the source, date, reliability, and context so claims can be assessed instead of assumed true.",
-        "It deliberately hides where the information originally came from in order to protect the final report."
+        "The provider verified access to North Quay dispatch support.",
+        "The provider verified ownership of a North Quay account.",
+        "The provider identified a seller with dispatch support access.",
+        "The provider captured an advertisement claiming dispatch support access."
       ],
-      "incorrectAnswerText": "Look for the option that makes intelligence verifiable: sourcing, dating, and reliability over raw alarm.",
-      "id": "U07Q04_STAGE_02",
-      "characterName": "Mira",
-      "stageText": "What separates usable threat intelligence from rumor?",
-      "stageType": 2
-    },
-    {
-      "options": [
-        {
-          "optionText": "Tag each item with source, timestamp, and a reliability rating, then correlate before alerting the client.",
-          "moneyReward": 120,
-          "honorReward": 25
-        },
-        {
-          "optionText": "Forward every single unverified threat claim straight to the client as an urgent emergency without checking it.",
-          "moneyReward": 40,
-          "honorReward": -15
-        }
-      ],
-      "id": "U07Q04_STAGE_03",
-      "characterName": "Mira",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 59.3293,
-      "longitude": 18.0686,
-      "locationId": "STOCKHOLM_INTEL_DESK",
-      "iconId": "",
-      "id": "U07Q04_STAGE_04",
-      "characterName": "Mira",
-      "stageText": "Add this case location to the threat map so the report links the intelligence to the affected sector.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U07Q04_THREAT_INTEL_SOURCING",
-      "id": "U07Q04_STAGE_05",
-      "characterName": "Mira",
-      "stageText": "Good work. You turned noise into sourced, rated intelligence the client can act on. Unlock Threat Intelligence Sourcing before the next intelligence case.",
-      "stageType": 3
-    },
-    {
-      "characterSpriteId": "npc_m_01",
-      "id": "U07Q05_STAGE_01",
-      "characterName": "Jax",
-      "stageText": "A finance client paid an extortion demand and wants to understand where the cryptocurrency went, working with law enforcement. You are authorized to analyze public blockchain records, not to interact with any wallet. Stay inside the brief and turn the flow into a defensive finding.",
-      "stageType": 0
-    },
-    {
-      "moneyReward": 100,
-      "legendReward": 15,
       "correctAnswerIndex": 3,
-      "answers": [
-        "Cryptocurrency is completely anonymous by design, so tracing any transaction back to a person is impossible.",
-        "Investigators must first seize and control the wallets themselves before they can read anything on the ledger.",
-        "Only the originating exchange is ever able to see that a transaction took place anywhere on the network.",
-        "Public ledgers let investigators trace transaction flows and cluster related addresses for attribution."
-      ],
-      "incorrectAnswerText": "Look for the option that reflects how public blockchains enable tracing rather than guaranteeing anonymity.",
-      "id": "U07Q05_STAGE_02",
-      "characterName": "Jax",
-      "stageText": "What makes cryptocurrency tracing possible for investigators?",
-      "stageType": 2
-    },
-    {
-      "options": [
-        {
-          "optionText": "Send a small test payment to the attacker's own wallet yourself to see which exchange the funds eventually reach.",
-          "moneyReward": 40,
-          "honorReward": -15
-        },
-        {
-          "optionText": "Trace the public transaction path, cluster related addresses, and hand the analysis to law enforcement and the exchange.",
-          "moneyReward": 120,
-          "honorReward": 25
-        }
-      ],
-      "id": "U07Q05_STAGE_03",
-      "characterName": "Jax",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
-    },
-    {
-      "latitude": 47.3769,
-      "longitude": 8.5417,
-      "locationId": "ZURICH_CHAIN_ANALYSIS",
-      "iconId": "",
-      "id": "U07Q05_STAGE_04",
-      "characterName": "Jax",
-      "stageText": "Add this case location to the threat map so the report links the transaction trail to the affected client.",
-      "stageType": 4
-    },
-    {
-      "skillId": "SKILL_U07Q05_CRYPTO_TRACING",
-      "id": "U07Q05_STAGE_05",
-      "characterName": "Jax",
-      "stageText": "Good work. You followed the public trail and routed it to the right authorities instead of engaging the wallet. Unlock Cryptocurrency Tracing before the next intelligence case.",
-      "stageType": 3
-    },
-    {
-      "characterSpriteId": "npc_f_06",
-      "id": "U07Q06_STAGE_01",
-      "characterName": "Noor",
-      "stageText": "A healthcare client wants advance warning if their systems become a target of discussion on closed forums. You are authorized to observe and report, not to participate or provoke. Stay inside the brief and turn forum signals into a defensive finding.",
-      "stageType": 0
-    },
-    {
+      "incorrectAnswerText": "Use the provider observation field. The quoted claim is attributed to the anonymous author.",
       "moneyReward": 100,
-      "legendReward": 15,
-      "correctAnswerIndex": 0,
-      "answers": [
-        "To detect early signals, such as the client being named or new techniques emerging, so defenses can be prepared.",
-        "To join the conversation directly and try to steer the attackers away from the client toward easier targets.",
-        "To prove the forum members are committing crimes by entrapping them into admitting their plans on the record.",
-        "To collect as many member usernames as possible so that they can be published together in a single list."
-      ],
-      "incorrectAnswerText": "Look for the option that keeps the role passive and defensive: observe early signals, do not participate or entrap.",
-      "id": "U07Q06_STAGE_02",
-      "characterName": "Noor",
-      "stageText": "What is the defensive value of monitoring dark web forums?",
-      "stageType": 2
+      "legendReward": 15
     },
     {
+      "id": "U07_INTAKE_CLAIM_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The capture supports the existence of the advertisement at 16:10 UTC. Its author supplied the access claim. Keep that attribution when you write the handoff. The asset and account are still unidentified.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_STATUS"
+    },
+    {
+      "id": "U07_INTAKE_REFRESH",
+      "stageType": "DIALOGUE",
+      "stageText": "A fresh observation can change source status without resolving the underlying claim. Compare this update with the record you reviewed earlier.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PROVIDER UPDATE | NQ-07-03</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Checked:</noparse></color><noparse> 16:40 UTC</noparse>\n<color=#F2C879><noparse>Source record:</noparse></color><noparse> Same advertisement as NQ-07-02.</noparse>\n<color=#F2C879><noparse>Result:</noparse></color><noparse> Refresh timed out.</noparse>\n<color=#F2C879><noparse>Retained record:</noparse></color><noparse> 16:10 UTC capture remains available in the case file.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_STATUS"
+    },
+    {
+      "id": "U07_INTAKE_AVAILABILITY_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What should you write about source availability and the claim at 16:40 UTC?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_STATUS",
+      "answers": [
+        "Keep the earlier capture, record the timeout and leave the claim unresolved.",
+        "Keep the earlier capture and mark the advertisement as currently reachable.",
+        "Record the timeout as confirmation that the advertisement was removed.",
+        "Record the timeout as a retraction and close the access claim."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "A timeout describes the refresh attempt. The earlier capture still records what was visible at 16:10 UTC.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_INTAKE_AVAILABILITY_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Retain both timestamps. The first records a successful observation and the second records an unsuccessful refresh. The cause of the timeout and the status of the access claim are still unknown.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_STATUS"
+    },
+    {
+      "id": "U07_INTAKE_OWNER_RECORD",
+      "stageType": "DIALOGUE",
+      "stageText": "I own the service inventory. Our customers use dispatch support as a general label, so the label alone cannot identify a service. Written references can be compared within the case before anyone schedules further work.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED OWNER RECORD | NQ-07-04</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Inventory:</noparse></color><noparse> Approved support service inventory, revision 12.</noparse>\n<color=#F2C879><noparse>Case reference:</noparse></color><noparse> NQ-07-02 does not name a service identifier.</noparse>\n<color=#F2C879><noparse>Provider note:</noparse></color><noparse> An unreviewed attachment was advertised. Its contents were not supplied.</noparse></color></line-height>",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_SAFE_CORROBORATION"
+    },
+    {
+      "id": "U07_INTAKE_CORROBORATION_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which follow-up could establish a link to a specific service within your current brief?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SAFE_CORROBORATION",
+      "answers": [
+        "Assign the claim to the first service with a matching display label.",
+        "Ask the provider to forward the advertised attachment for review.",
+        "Ask Sam to compare any documented service identifier with revision 12.",
+        "Have Operations attempt to sign in to each dispatch support service."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Look for an owner-controlled comparison that can establish a match using a service identifier already documented in permitted evidence.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_INTAKE_CORROBORATION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The inventory gives us a way to check a specific identifier if one arrives in an approved record. For now, report the service as unidentified. Record the attachment reference with the provider note and keep the follow-up with the owner.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_SAFE_CORROBORATION"
+    },
+    {
+      "id": "U07_INTAKE_HANDOFF_CONTEXT",
+      "stageType": "DIALOGUE",
+      "stageText": "The duty analyst is available now. Sam can also acknowledge an inventory request before shift change. A preliminary handoff buys the duty analyst time. Waiting for acknowledgement gives the next shift a named contact from the start.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SAFE_CORROBORATION"
+    },
+    {
+      "id": "U07_INTAKE_HANDOFF_DECISION",
+      "stageType": "DECISION",
+      "stageText": "How do you want to hand over the unresolved alert?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SAFE_CORROBORATION",
       "options": [
         {
-          "optionText": "Passively record relevant threads, preserve evidence, and brief the client so they can harden the named systems.",
-          "moneyReward": 120,
-          "honorReward": 25
+          "optionText": "Brief the duty analyst now and record the owner follow-up as pending.",
+          "moneyReward": 100,
+          "honorReward": 5
         },
         {
-          "optionText": "Post active replies in the threads to bait the members into revealing much more detail about their future plans.",
-          "moneyReward": 40,
-          "honorReward": -15
+          "optionText": "Confirm that Sam received the request, then brief the duty analyst before shift change.",
+          "moneyReward": 100,
+          "honorReward": 5
         }
+      ]
+    },
+    {
+      "id": "U07_INTAKE_HANDOFF_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Either handoff needs the same evidence trail. Keep the 16:10 capture, the 16:40 timeout and the unidentified service in the record. Give the duty analyst the owner and the follow-up status so the next shift can pick up the case.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SAFE_CORROBORATION"
+    },
+    {
+      "id": "U07_INTAKE_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Unlock Source Intake Triage to record the process you used to scope, attribute and route the alert.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "skillId": "U07_SKILL_INTAKE_TRIAGE"
+    },
+    {
+      "id": "U07_INTAKE_CLOSE",
+      "stageType": "DIALOGUE",
+      "stageText": "The duty desk has enough to track the alert and knows what would change the assessment. I will preserve the provider records with the intake file. We can close the intake review here.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01"
+    },
+    {
+      "id": "U07_DIRECTORY_HEADER",
+      "stageType": "HEADER",
+      "stageText": "2. Public Identifiers and Entity Matching"
+    },
+    {
+      "id": "U07_DIRECTORY_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Rotterdam sent us the intake record. The original advertisement still has no service identifier. The provider has now released a separate extract containing two public profile hits and a domain result. At the Tallinn directory desk, we'll compare that extract with approved records to see which identifiers we can place.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_LOOKUP_CATEGORIES"
+    },
+    {
+      "id": "U07_DIRECTORY_TALLINN",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Open the Tallinn directory desk on the map to review the provider extract and owner directory.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "latitude": 59.437,
+      "longitude": 24.7536,
+      "locationId": "U07_TALLINN_DIRECTORY_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U07_DIRECTORY_ALIAS_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "A display name can appear on several profiles. Compare the stable record reference and the address with the approved baseline before recording a match.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED DIRECTORY EXTRACT | NQ-07-05</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Owner directory at 16:45 UTC:</noparse></color><noparse> Public profile P-104, display name Dispatch Support, address desk@dispatch.northquay.example.</noparse>\n<color=#F2C879><noparse>Provider hit A:</noparse></color><noparse> Public profile P-201, display name Dispatch Support, address desk@dispatch-help.example.</noparse>\n<color=#F2C879><noparse>Provider hit B:</noparse></color><noparse> Public profile P-104, display name Dispatch Support, address desk@dispatch.northquay.example.</noparse></color></line-height>",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING"
+    },
+    {
+      "id": "U07_DIRECTORY_ALIAS_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which conclusion can you record from NQ-07-05?",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING",
+      "answers": [
+        "Both profiles belong to North Quay because both show the same display name.",
+        "Hit A belongs to North Quay because it is listed first in the provider extract.",
+        "Hit B matches the directory profile. Hit A remains unverified.",
+        "Hit B proves that the anonymous advertiser controls the directory profile."
       ],
-      "id": "U07Q06_STAGE_03",
-      "characterName": "Noor",
-      "stageText": "The client needs a next step. Which response best preserves evidence and reduces risk?",
-      "stageType": 1
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Compare the profile references and addresses with the owner directory. The extract contains no advertiser identity.",
+      "moneyReward": 100,
+      "legendReward": 15
     },
     {
-      "latitude": 43.6532,
-      "longitude": -79.3832,
-      "locationId": "TORONTO_FORUM_WATCH",
+      "id": "U07_DIRECTORY_ALIAS_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "P-104 and its address match the directory at 16:45 UTC. Hit A only shares a display name. Keep the profile match in the directory notes and leave the original advertisement unattributed.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING"
+    },
+    {
+      "id": "U07_DIRECTORY_DOMAIN_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "Profile, email, search, domain and phone results describe different observations. An active domain result can put a name on the review list. Read the record fields before deciding what else it establishes.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED DOMAIN STATUS EXTRACT | NQ-07-06</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Provider observation at 16:50 UTC:</noparse></color><noparse> dispatch-help.example reported active.</noparse>\n<color=#F2C879><noparse>Owner field:</noparse></color><noparse> Unavailable in the supplied record.</noparse>\n<color=#F2C879><noparse>Approved service inventory:</noparse></color><noparse> No entry for dispatch-help.example in the 16:45 UTC snapshot.</noparse></color></line-height>",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_LOOKUP_CATEGORIES"
+    },
+    {
+      "id": "U07_DIRECTORY_DOMAIN_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What does NQ-07-06 establish about dispatch-help.example?",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_LOOKUP_CATEGORIES",
+      "answers": [
+        "The provider reported the domain active. This extract leaves its owner unknown.",
+        "The provider confirmed that North Quay owns the domain because it is active.",
+        "The inventory absence establishes that the provider observed a different domain.",
+        "The active domain establishes that the advertised service access was genuine."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "The status and owner fields answer different questions. Use the supplied record for each field.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_DIRECTORY_DOMAIN_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Record the domain status and its observation time. The extract leaves ownership unknown, and the snapshot only tells us what was listed in the approved inventory at 16:45 UTC. A documented owner reference would resolve a different question.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_LOOKUP_CATEGORIES"
+    },
+    {
+      "id": "U07_DIRECTORY_OWNERSHIP_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "Now compare the service owner's dated records. The same public address appears on both versions of the service entry, so check when each record applies.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED OWNERSHIP RECORDS | NQ-07-07</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Archived directory:</noparse></color><noparse> P-104 linked to service NQ-310, Training, until 16:00 UTC.</noparse>\n<color=#F2C879><noparse>Approved transfer entry:</noparse></color><noparse> P-104 and desk@dispatch.northquay.example moved to service NQ-415, Operations, effective 16:00 UTC.</noparse>\n<color=#F2C879><noparse>Provider profile observation:</noparse></color><noparse> P-104 at 16:48 UTC.</noparse>\n<color=#F2C879><noparse>Original advertisement:</noparse></color><noparse> No profile reference, address or service ID supplied.</noparse></color></line-height>",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING"
+    },
+    {
+      "id": "U07_DIRECTORY_OWNERSHIP_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which service linkage does the approved transfer support at the time of the 16:48 UTC profile observation?",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING",
+      "answers": [
+        "P-104 was still linked to NQ-310 because the archived directory lists it.",
+        "P-104 was linked to both services because its public address stayed the same.",
+        "P-104 linked the anonymous advertisement to NQ-415.",
+        "P-104 was linked to NQ-415. The advertisement's service remains unresolved."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Compare the observation time with the effective transfer time, then check whether the advertisement carries that identifier.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_DIRECTORY_OWNERSHIP_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The transfer was effective before the profile observation, so the approved record links P-104 to NQ-415 at 16:48 UTC. Retain the Training entry as history. The advertisement still lacks a shared reference and stays open as a separate unresolved claim.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING"
+    },
+    {
+      "id": "U07_DIRECTORY_FOLLOWUP_CONTEXT",
+      "stageType": "DIALOGUE",
+      "stageText": "Both owners are available, but only one has time before the next briefing. The directory owner can check whether hit A is reflected in a correction record. The service owner can check whether the original case has gained a documented service reference. Decide which gap should be tackled first.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING"
+    },
+    {
+      "id": "U07_DIRECTORY_FOLLOWUP_DECISION",
+      "stageType": "DECISION",
+      "stageText": "Which owner receives the first follow-up?",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING",
+      "options": [
+        {
+          "optionText": "Ask the directory owner to check for a correction record for hit A. Queue the service-reference check.",
+          "moneyReward": 100,
+          "honorReward": 5
+        },
+        {
+          "optionText": "Ask the service owner for a documented reference for the original claim. Queue the directory check for hit A.",
+          "moneyReward": 100,
+          "honorReward": 5
+        }
+      ]
+    },
+    {
+      "id": "U07_DIRECTORY_FOLLOWUP_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Record both gaps with separate owners and mark which request is queued. The duty desk can use the verified P-104 linkage while keeping hit A and the service behind the advertisement unresolved. Send the case record to the intelligence desk in Montreal so they can trace where the provider findings originated.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "resourceId": "U07_RESOURCE_ENTITY_MATCHING"
+    },
+    {
+      "id": "U07_DIRECTORY_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Unlock Public Identifier Review to record how you compared public observations with the approved owner directory.",
+      "characterName": "Sam Reed",
+      "characterSpriteId": "npc_m_01",
+      "skillId": "U07_SKILL_IDENTIFIER_REVIEW"
+    },
+    {
+      "id": "U07_SOURCES_HEADER",
+      "stageType": "HEADER",
+      "stageText": "3. Corroboration and Source Confidence"
+    },
+    {
+      "id": "U07_SOURCES_BRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Tallinn linked public profile P-104 to service NQ-415. The advertisement still has no identifier. A bulletin has now repeated the claim alongside the provider alert. At the Montreal intelligence desk, we can trace the two reports before deciding whether our confidence should change.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE"
+    },
+    {
+      "id": "U07_SOURCES_MONTREAL",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Open the Montreal intelligence desk on the map to review the alert, bulletin and owner record.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "latitude": 45.5019,
+      "longitude": -73.5674,
+      "locationId": "U07_MONTREAL_INTELLIGENCE_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U07_SOURCES_ORIGIN_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "A feed and a bulletin can reach us through different channels while relying on the same observation. Compare their references to the original capture.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PROVENANCE RECORD | NQ-07-08</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Provider feed F-12:</noparse></color><noparse> Summarizes advertisement capture NQ-07-02.</noparse>\n<color=#F2C879><noparse>Sector bulletin B-6:</noparse></color><noparse> Quotes feed F-12 and cites NQ-07-02.</noparse>\n<color=#F2C879><noparse>Additional observation:</noparse></color><noparse> Neither report cites another capture.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE"
+    },
+    {
+      "id": "U07_SOURCES_ORIGIN_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "How many independent observations of the advertisement do F-12 and B-6 provide together?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE",
+      "answers": [
+        "Zero. Both publications omit an original capture reference.",
+        "One. Both trace back to NQ-07-02.",
+        "Two. The feed and the bulletin are distributed separately.",
+        "Three. The bulletin, feed and capture each count on their own."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Follow the references until you reach the original observation. A new publication can carry the same capture.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_SOURCES_ORIGIN_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Keep both publications in the evidence list so the analyst can retrace the alert. The provider capture NQ-07-02 is their shared origin. The bulletin shows how the claim spread and adds no independent observation.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE"
+    },
+    {
+      "id": "U07_SOURCES_TIME_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "The timeline has two apparent capture times. Check the original record and the bulletin editor note before recording when the advertisement was visible.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED TIMELINE RECONCILIATION | NQ-07-09</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Provider capture NQ-07-02:</noparse></color><noparse> 18 September at 16:10 UTC.</noparse>\n<color=#F2C879><noparse>Bulletin B-6 timeline:</noparse></color><noparse> 17:05 UTC labeled as the capture time on 18 September.</noparse>\n<color=#F2C879><noparse>Bulletin editor note:</noparse></color><noparse> 17:05 UTC is our publication time. The linked capture is the provider record.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_EVIDENCE_TIMESTAMPS"
+    },
+    {
+      "id": "U07_SOURCES_TIME_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which timeline should go in the case record?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_EVIDENCE_TIMESTAMPS",
+      "answers": [
+        "Record 17:05 UTC as a second capture because the bulletin shows that label.",
+        "Use 17:05 UTC as the capture time because it is the most recent entry.",
+        "Treat 16:10 UTC as the publication time and 17:05 UTC as the original observation.",
+        "Record the capture at 16:10 UTC and the bulletin publication at 17:05 UTC."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Compare the primary capture record with the editor note. Both timestamps can be retained under their own event types.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_SOURCES_TIME_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Keep the provider capture at 16:10 UTC and the bulletin publication at 17:05 UTC. Cite the editor note to explain the label correction. The publication time supplies no evidence that the advertisement was still visible then.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_EVIDENCE_TIMESTAMPS"
+    },
+    {
+      "id": "U07_SOURCES_OWNER_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "An approved owner record can corroborate a claim about service identity. First name the claim that its fields actually support.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED OWNER REGISTER EXTRACT | NQ-07-10</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Owner register:</noparse></color><noparse> Operations lists service NQ-415 under public profile P-104.</noparse>\n<color=#F2C879><noparse>Independent check:</noparse></color><noparse> The owner signed the entry using the approved directory and service register.</noparse>\n<color=#F2C879><noparse>Advertisement NQ-07-02:</noparse></color><noparse> No profile or service ID appears in the capture.</noparse>\n<color=#F2C879><noparse>Register coverage:</noparse></color><noparse> Identity and ownership fields only.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE"
+    },
+    {
+      "id": "U07_SOURCES_OWNER_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What does the owner register corroborate?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE",
+      "answers": [
+        "P-104 is listed under NQ-415. The advertisement remains unlinked.",
+        "The service owner directly observed the advertisement.",
+        "The seller had access to NQ-415 because the service is in the register.",
+        "The bulletin now counts as a separate observation of the advertisement."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Read the scope of the owner register. It verifies the directory linkage but supplies no observation of the seller or the advertisement.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_SOURCES_OWNER_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "We can cite the owner record as separate support for the P-104 to NQ-415 linkage. The advertisement has no matching reference and the owner record covers identity. Keep confidence in the profile linkage separate from confidence in the advertised access.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE"
+    },
+    {
+      "id": "U07_SOURCES_DISTRIBUTION_CONTEXT",
+      "stageType": "DIALOGUE",
+      "stageText": "The authorized duty team is ready for a handoff. A short summary with references can reach the whole team immediately. The assigned reviewers can also receive the full approved packet through the restricted case file, which takes longer to assemble but supports a line-by-line review.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE"
+    },
+    {
+      "id": "U07_SOURCES_DISTRIBUTION_DECISION",
+      "stageType": "DECISION",
+      "stageText": "Which version do you send first?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE",
+      "options": [
+        {
+          "optionText": "Send the duty team the short summary and record references now. Keep the full packet in the restricted case file.",
+          "moneyReward": 100,
+          "honorReward": 5
+        },
+        {
+          "optionText": "Send the assigned reviewers the approved packet through the restricted case file first. Queue the short summary for the duty team.",
+          "moneyReward": 100,
+          "honorReward": 5
+        }
+      ]
+    },
+    {
+      "id": "U07_SOURCES_DISTRIBUTION_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Carry the same three findings in either handoff. The reports share one capture, 17:05 UTC is the bulletin publication time, and the owner verified the profile linkage only. Route the operational review to the Singapore desk, where the approved inventory can be checked against the advisory.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE"
+    },
+    {
+      "id": "U07_SOURCES_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Unlock Source Chain Review to record how you traced source independence, reconciled timestamps and limited each conclusion to its evidence.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "skillId": "U07_SKILL_SOURCE_CHAIN_REVIEW"
+    },
+    {
+      "id": "U07_ADVISORY_HEADER",
+      "stageType": "HEADER",
+      "stageText": "4. Advisory Applicability and Incident Evidence"
+    },
+    {
+      "id": "U07_ADVISORY_SINGAPORE",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "Montreal verified the public profile linkage. The advertisement still lacks a service identifier. Open the Singapore operations desk on the map to compare an advisory and the approved incident records.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "locationId": "U07_SINGAPORE_OPERATIONS_DESK",
+      "iconId": ""
+    },
+    {
+      "id": "U07_ADVISORY_APPLICABILITY_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "An advisory describes which installations it covers. Check its conditions against the recorded configuration for each service.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ADVISORY AND INVENTORY EXTRACT | NQ-07-11</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Advisory ADV-17:</noparse></color><noparse> Dispatch Desk release 4.8 with Assisted Support enabled.</noparse>\n<color=#F2C879><noparse>Service NQ-415:</noparse></color><noparse> Dispatch Desk 4.8. Assisted Support enabled.</noparse>\n<color=#F2C879><noparse>Service NQ-416:</noparse></color><noparse> Dispatch Desk 4.8. Assisted Support disabled.</noparse>\n<color=#F2C879><noparse>Inventory source:</noparse></color><noparse> Approved service export at 17:20 UTC on 18 September.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_ADVISORY_APPLICABILITY"
+    },
+    {
+      "id": "U07_ADVISORY_APPLICABILITY_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which service meets both conditions in ADV-17 at 17:20 UTC?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_ADVISORY_APPLICABILITY",
+      "answers": [
+        "Both services. The release number matches on both entries.",
+        "Only NQ-416. Its support feature is disabled.",
+        "Only NQ-415. Its release and support setting both match.",
+        "Neither service. Applicability requires an incident report."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Compare the release and the feature setting. ADV-17 specifies both.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_ADVISORY_APPLICABILITY_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "NQ-415 matches both published conditions at the inventory time. NQ-416 shares the release and has a different support setting. Record applicability with the source and time. Determining whether an incident occurred requires separate evidence.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_ADVISORY_APPLICABILITY"
+    },
+    {
+      "id": "U07_ADVISORY_INVENTORY_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "The owner sends a newer snapshot before the duty handoff. Read the approved change record alongside the two inventory entries.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED INVENTORY CHANGE RECORD | NQ-07-12</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Earlier inventory:</noparse></color><noparse> 18 September at 17:20 UTC. NQ-415 had Assisted Support enabled.</noparse>\n<color=#F2C879><noparse>Approved change CH-28:</noparse></color><noparse> Assisted Support disabled on NQ-415 at 17:35 UTC. The owner verified completion.</noparse>\n<color=#F2C879><noparse>Current inventory:</noparse></color><noparse> 18 September at 17:55 UTC. NQ-415 shows Assisted Support disabled.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_ADVISORY_APPLICABILITY"
+    },
+    {
+      "id": "U07_ADVISORY_INVENTORY_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "How should you record the applicability of ADV-17 for NQ-415 at the 17:55 UTC review?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_ADVISORY_APPLICABILITY",
+      "answers": [
+        "It matched at 17:20 UTC. The verified change and newer snapshot show that it falls outside the stated conditions at 17:55 UTC.",
+        "It still matches at 17:55 UTC because the earlier snapshot showed the feature enabled.",
+        "It fell outside the advisory conditions for the entire day because the feature is currently disabled.",
+        "Its status is unresolved because the records differ, even though the approved change identifies when the setting changed."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Treat each snapshot as a record of its own time. Read the change completion time between them.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_ADVISORY_INVENTORY_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Keep the earlier finding and its time. The owner verified the change at 17:35 UTC, and the 17:55 UTC snapshot reflects the disabled setting. The change explains why the advisory matched earlier and falls outside scope at the current review.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_ADVISORY_APPLICABILITY"
+    },
+    {
+      "id": "U07_ADVISORY_TELEMETRY_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "The advertisement gives us a claim to assess. An internal record can support what happened only within its recorded coverage.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED CLAIM AND INCIDENT REVIEW EXTRACT | NQ-07-13</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Advertisement NQ-07-02:</noparse></color><noparse> Claims access to dispatch support. No service identifier appears in the capture.</noparse>\n<color=#F2C879><noparse>Approved event summary:</noparse></color><noparse> NQ-415 shows no completed support sessions from 16:00 through 16:59 UTC on 18 September.</noparse>\n<color=#F2C879><noparse>Coverage:</noparse></color><noparse> Continuous for completed sessions in that hour. Other event types and hours are outside the summary.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_INCIDENT_EVIDENCE"
+    },
+    {
+      "id": "U07_ADVISORY_TELEMETRY_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What does the approved event summary support?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_INCIDENT_EVIDENCE",
+      "answers": [
+        "The seller accessed NQ-415 before 16:00 UTC.",
+        "No completed support sessions were recorded for NQ-415 in the covered hour.",
+        "The seller could not have accessed any dispatch service at any time.",
+        "The absence of completed sessions verifies that the advertisement referred to NQ-415."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Limit the conclusion to the named service, event type and time period.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_ADVISORY_TELEMETRY_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The event summary supports a narrow observation about completed support sessions on NQ-415. The advertisement has no matching identifier. Keep the claimed access unresolved and state the limits of the event record in the handoff.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_INCIDENT_EVIDENCE"
+    },
+    {
+      "id": "U07_ADVISORY_FOLLOWUP_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "An uncovered interval remains relevant to the incident review. Choose an authorized record that could extend coverage of the event under review.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED INCIDENT COVERAGE NOTE | NQ-07-14</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Review interval:</noparse></color><noparse> 18 September, 17:00–17:19 UTC on NQ-415.</noparse>\n<color=#F2C879><noparse>Duty desk summary:</noparse></color><noparse> The scheduled summary ended at 16:59 UTC.</noparse>\n<color=#F2C879><noparse>Service record:</noparse></color><noparse> Incident Response holds the approved completed-session register for NQ-415, including the review interval.</noparse>\n<color=#F2C879><noparse>Scope:</noparse></color><noparse> The duty team can request a filtered extract through the restricted case file.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_INCIDENT_EVIDENCE"
+    },
+    {
+      "id": "U07_ADVISORY_FOLLOWUP_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which request directly addresses the uncovered interval?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_INCIDENT_EVIDENCE",
+      "answers": [
+        "Ask Operations for another configuration snapshot of NQ-415.",
+        "Ask the bulletin editor for the publication timestamp.",
+        "Ask the provider for another copy of the original advertisement.",
+        "Request the approved completed-session extract for NQ-415 from 17:00–17:19 UTC through the case file."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Look for a documented record that covers the service, event type and interval in the review note.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_ADVISORY_FOLLOWUP_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The Incident Response extract would cover completed sessions in that interval. Keep this request separate from the inventory decision. Record its owner and time window, then mark it pending until the approved extract arrives.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_INCIDENT_EVIDENCE"
+    },
+    {
+      "id": "U07_ADVISORY_HANDOFF_DECISION",
+      "stageType": "DECISION",
+      "stageText": "Operations can archive the configuration review, and Incident Response can prepare the event extract. Parallel requests preserve time. A staged handoff sends Incident Response the Operations acknowledgement with its request. Which do you choose?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_INCIDENT_EVIDENCE",
+      "options": [
+        {
+          "optionText": "Send both requests now and reconcile their responses in the restricted case file.",
+          "moneyReward": 100,
+          "honorReward": 5
+        },
+        {
+          "optionText": "Send the configuration review to Operations first, then attach its acknowledgement to the Incident Response request.",
+          "moneyReward": 100,
+          "honorReward": 5
+        }
+      ]
+    },
+    {
+      "id": "U07_ADVISORY_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Keep the configuration finding and the pending event request separate. Record Operations and Incident Response as their respective owners. Unlock Advisory Evidence Review, then open a separate case at the Vancouver duty desk.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "skillId": "U07_SKILL_ADVISORY_EVIDENCE_REVIEW"
+    },
+    {
+      "id": "U07_HANDOFF_HEADER",
+      "stageType": "HEADER",
+      "stageText": "5. Final Case and Handover"
+    },
+    {
+      "id": "U07_HANDOFF_VANCOUVER",
+      "stageType": "MAP_INTERACTION",
+      "stageText": "The Vancouver duty desk has a new Relay Dispatch case with its own evidence. Open the desk on the map, then prepare a handover that the incoming shift can use.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST",
+      "locationId": "U07_MAP_VANCOUVER_DUTY_DESK",
       "iconId": "",
-      "id": "U07Q06_STAGE_04",
-      "characterName": "Noor",
-      "stageText": "Add this case location to the threat map so the report links the forum chatter to the affected systems.",
-      "stageType": 4
+      "latitude": 49.2827,
+      "longitude": -123.1207
     },
     {
-      "skillId": "SKILL_U07Q06_FORUM_MONITORING",
-      "id": "U07Q06_STAGE_05",
-      "characterName": "Noor",
-      "stageText": "Good work. You stayed an observer and converted early chatter into preparation time for the client. Unlock Forum Threat Monitoring to complete the unit.",
-      "stageType": 3
+      "id": "U07_HANDOFF_ORIGIN_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "Use the supplied packet under the same review rules. This alert reached the duty desk through two publications.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED VANCOUVER INTAKE | VAN-01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Provider digest D-42:</noparse></color><noparse> Quotes capture CAP-41 at 19:05 UTC.</noparse>\n<color=#F2C879><noparse>Regional bulletin B-17:</noparse></color><noparse> Cites D-42 and reproduces the same quote.</noparse>\n<color=#F2C879><noparse>Original capture CAP-41:</noparse></color><noparse> An anonymous post claimed access to a service called Relay Desk.</noparse>\n<color=#F2C879><noparse>Packet index:</noparse></color><noparse> No second capture or other direct observation of the post is listed.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST"
+    },
+    {
+      "id": "U07_HANDOFF_ORIGIN_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "What does the packet establish about the number of independent observations of the post?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST",
+      "answers": [
+        "Two observations, because the digest and the bulletin were published separately.",
+        "One observation, recorded in CAP-41 and repeated in D-42 and B-17.",
+        "Three observations, because the packet contains three named records.",
+        "Zero observations, because the original author was anonymous."
+      ],
+      "correctAnswerIndex": 1,
+      "incorrectAnswerText": "Follow B-17 back through D-42. Count the direct observations at the end of those references.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_HANDOFF_ORIGIN_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Keep both publication references and count one direct observation of the post. CAP-41 establishes that the claim appeared. The post supplies the claim about access.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST"
+    },
+    {
+      "id": "U07_HANDOFF_IDENTITY_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "The provider attached a separate profile extract. Read it alongside the owner directory and the quote before deciding what the alias links.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PUBLIC IDENTIFIER COMPARISON | VAN-02</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Approved owner directory:</noparse></color><noparse> Relay Desk is a display name used for profile P-270, support service RD-270.</noparse>\n<color=#F2C879><noparse>Separate profile extract:</noparse></color><noparse> Another Relay Desk appears at profile P-418. The owner field is unavailable.</noparse>\n<color=#F2C879><noparse>Claim in CAP-41:</noparse></color><noparse> Uses the name Relay Desk. No profile reference, service ID or account identifier is given.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST"
+    },
+    {
+      "id": "U07_HANDOFF_IDENTITY_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which identity conclusion belongs in the case file?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST",
+      "answers": [
+        "Attribute the claim to RD-270 because its profile is in the approved directory.",
+        "Attribute the claim to P-418 because the provider supplied that profile separately.",
+        "Attribute the claim to both profiles because they share the same display name.",
+        "Retain the approved P-270 to RD-270 link and leave the advertised service unidentified."
+      ],
+      "correctAnswerIndex": 3,
+      "incorrectAnswerText": "Separate the documented profile-to-service link from the post, then compare which identifiers each record supplies.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_HANDOFF_IDENTITY_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "P-270 is linked to RD-270 in the approved directory. Relay Desk alone cannot identify the service behind CAP-41. Keep that uncertainty when you assess the known asset.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST"
+    },
+    {
+      "id": "U07_HANDOFF_APPLICABILITY_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "Operations sent an advisory and approved snapshots for RD-270. The duty desk needs a time-bound finding for that asset at 19:30 UTC.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ADVISORY AND INVENTORY | VAN-03</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Advisory ADV-V27:</noparse></color><noparse> Applies to Relay Dispatch release 5.2 with Assisted Support enabled.</noparse>\n<color=#F2C879><noparse>Approved inventory at 18:20 UTC:</noparse></color><noparse> RD-270, release 5.2, Assisted Support disabled.</noparse>\n<color=#F2C879><noparse>Owner-verified change at 19:10 UTC:</noparse></color><noparse> Assisted Support enabled for RD-270.</noparse>\n<color=#F2C879><noparse>Approved inventory at 19:25 UTC:</noparse></color><noparse> RD-270, release 5.2, Assisted Support enabled.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST"
+    },
+    {
+      "id": "U07_HANDOFF_APPLICABILITY_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which finding can you document for RD-270 at the 19:30 UTC review?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST",
+      "answers": [
+        "The 19:25 inventory supports applicability. The 19:10 change explains the earlier difference.",
+        "The 18:20 inventory proves that the advisory still falls outside scope.",
+        "The 19:05 post proves the advisory applied to RD-270 at the time of the claim.",
+        "The release number establishes applicability for both snapshots regardless of configuration."
+      ],
+      "correctAnswerIndex": 0,
+      "incorrectAnswerText": "Check both conditions in ADV-V27 against the approved inventory closest to the review and the change between the snapshots.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_HANDOFF_APPLICABILITY_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "Record that ADV-V27 applies to RD-270 at review. Cite the 19:25 inventory and preserve the earlier setting in the timeline. This assessed condition gives Operations a follow-up for the known asset.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST"
+    },
+    {
+      "id": "U07_HANDOFF_SUMMARY_EVIDENCE",
+      "stageType": "DIALOGUE",
+      "stageText": "The incoming shift needs your conclusion and the next owners. The approved coverage note identifies what is available and who can resolve each gap.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED DUTY DESK COVERAGE NOTE | VAN-04</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Available evidence:</noparse></color><noparse> The supplied package has no approved session records for RD-270.</noparse>\n<color=#F2C879><noparse>Operations owner:</noparse></color><noparse> Reviews the advisory condition against the verified configuration.</noparse>\n<color=#F2C879><noparse>Incident Response owner:</noparse></color><noparse> Can obtain approved evidence for the service and relevant time window.</noparse>\n<color=#F2C879><noparse>Handoff requirement:</noparse></color><noparse> State confidence in the applicable condition and disposition of the external claim separately.</noparse></color></line-height>",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST"
+    },
+    {
+      "id": "U07_HANDOFF_SUMMARY_QUESTION",
+      "stageType": "QUESTION",
+      "stageText": "Which handoff best matches the complete case?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST",
+      "answers": [
+        "Confirm service access from the two publications and assign the resulting incident to Operations.",
+        "Resolve the post to RD-270, treat applicability as low confidence and give both questions to the provider.",
+        "Record high confidence in current applicability to RD-270. Keep the access claim unverified. Assign the condition to Operations and the evidence gap to Incident Response.",
+        "Treat applicability as uncertain until access is confirmed and close the case while session evidence is unavailable."
+      ],
+      "correctAnswerIndex": 2,
+      "incorrectAnswerText": "Separate the supported advisory finding from the claim in CAP-41 and use the owners listed in VAN-04.",
+      "moneyReward": 100,
+      "legendReward": 15
+    },
+    {
+      "id": "U07_HANDOFF_SUMMARY_DEBRIEF",
+      "stageType": "DIALOGUE",
+      "stageText": "The inventory supports high confidence in applicability at review. Keep the advertised service unidentified and the access claim unverified. The duty desk can reach both owners now or alert the incoming lead first and confirm receipt from both owners before shift change.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST"
+    },
+    {
+      "id": "U07_HANDOFF_SHIFT_DECISION",
+      "stageType": "DECISION",
+      "stageText": "How will you stage the handover?",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST",
+      "options": [
+        {
+          "optionText": "Send both owners the case together and ask the incoming lead to track their replies.",
+          "moneyReward": 100,
+          "honorReward": 5
+        },
+        {
+          "optionText": "Brief the incoming lead first, then confirm both owners have their follow-ups before the shift changes.",
+          "moneyReward": 100,
+          "honorReward": 5
+        }
+      ]
+    },
+    {
+      "id": "U07_HANDOFF_SKILL",
+      "stageType": "UNLOCK_SKILL",
+      "stageText": "Your review is complete. The case file preserves one observation, the unresolved alias, the time-bound advisory finding and both follow-up owners. The incoming shift can continue the checks from that record. Unlock Intelligence Handoff to record the completed review.",
+      "characterName": "Elena Park",
+      "characterSpriteId": "npc_f_01",
+      "resourceId": "U07_RESOURCE_HANDOFF_CHECKLIST",
+      "skillId": "U07_SKILL_INTELLIGENCE_HANDOFF"
     }
   ],
   "skills": [
     {
-      "id": "SKILL_U07Q01_DARKWEB_FOOTPRINTING",
-      "name": "Exposure Footprinting",
-      "description": "Map an organization's leaked and indexed footprint across hidden sources and translate it into prioritized remediation.",
-      "cost": 0
+      "id": "U07_SKILL_INTAKE_TRIAGE",
+      "name": "Source Intake Triage",
+      "description": "Scope a review, attribute an external claim and assign an authorized follow-up.",
+      "cost": 100
     },
     {
-      "id": "SKILL_U07Q02_CREDENTIAL_MONITORING",
-      "name": "Credential Exposure Monitoring",
-      "description": "Detect leaked credentials in breach data and drive protective resets and MFA without ever reusing them.",
-      "cost": 0
+      "id": "U07_SKILL_IDENTIFIER_REVIEW",
+      "name": "Public Identifier Review",
+      "description": "Match public identifiers against dated, approved owner records.",
+      "cost": 100
     },
     {
-      "id": "SKILL_U07Q03_MARKETPLACE_IDENTIFICATION",
-      "name": "Marketplace Identification",
-      "description": "Recognize and document illicit marketplace activity for takedown and law-enforcement referral instead of participation.",
-      "cost": 0
+      "id": "U07_SKILL_SOURCE_CHAIN_REVIEW",
+      "name": "Source Chain Review",
+      "description": "Trace reported claims to the original observation and state what separate evidence corroborates.",
+      "cost": 100
     },
     {
-      "id": "SKILL_U07Q04_THREAT_INTEL_SOURCING",
-      "name": "Threat Intelligence Sourcing",
-      "description": "Convert raw dark web chatter into sourced, dated, reliability-rated intelligence that can be defended and acted on.",
-      "cost": 0
+      "id": "U07_SKILL_ADVISORY_EVIDENCE_REVIEW",
+      "name": "Advisory Evidence Review",
+      "description": "Establish time-bound applicability and assign unresolved incident questions to the evidence owner.",
+      "cost": 100
     },
     {
-      "id": "SKILL_U07Q05_CRYPTO_TRACING",
-      "name": "Cryptocurrency Tracing",
-      "description": "Analyze public blockchain records to trace and cluster transaction flows for attribution and law-enforcement handoff.",
-      "cost": 0
-    },
-    {
-      "id": "SKILL_U07Q06_FORUM_MONITORING",
-      "name": "Forum Threat Monitoring",
-      "description": "Passively monitor closed forums for early-warning signals and preserve evidence while remaining an observer.",
-      "cost": 0
+      "id": "U07_SKILL_INTELLIGENCE_HANDOFF",
+      "name": "Intelligence Handoff",
+      "description": "Hand over a reviewed claim with confidence, evidence references and follow-up owners.",
+      "cost": 100
     }
   ],
   "pointsOfInterest": [
     {
-      "id": "POI_U07_BREACH_NOTIFICATION_DRILL",
-      "title": "Breach Notification Drill",
-      "description": "A credit union in Warsaw rehearses how it would notify and reset accounts the moment leaked credentials surface, turning monitoring into a fast response.",
-      "latitude": 52.2297,
-      "longitude": 21.0122,
-      "showAtProgressPercent": 18,
-      "moneyReward": 80,
-      "honorReward": 15,
+      "id": "U07_POI_PROVIDER_NOTE",
+      "title": "Provider Archive Note",
+      "description": "The provider archive team shares an example from an unrelated case.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ARCHIVE RECORD | TRAINING-07</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>First capture:</noparse></color><noparse> 09:00 UTC, screenshot stored.</noparse>\n<color=#F2C879><noparse>Later check:</noparse></color><noparse> 12:00 UTC, source unavailable.</noparse>\n<color=#F2C879><noparse>Archive action:</noparse></color><noparse> Retained the original capture and added a timestamped status note.</noparse></color></line-height>\n\nBoth entries stay in the archive. That lets another analyst distinguish the observation from the later availability check.",
+      "latitude": 14.7167,
+      "longitude": -17.4677,
+      "showAtProgressPercent": 9,
+      "moneyReward": 25,
+      "honorReward": 0,
       "legendReward": 5,
-      "decisions": [
-        {
-          "optionText": "Capture the drill as a defensive playbook entry for the client's incident-response plan.",
-          "moneyReward": 60,
-          "honorReward": 15,
-          "legendReward": 5
-        }
-      ]
+      "decisions": []
     },
     {
-      "id": "POI_U07_SOURCE_RELIABILITY_SCALE",
-      "title": "Source Reliability Scale",
-      "description": "A national CERT in Tallinn adopts a simple reliability scale so analysts rate dark web sources consistently instead of trusting the loudest claim.",
-      "latitude": 59.437,
-      "longitude": 24.7536,
-      "showAtProgressPercent": 48,
-      "moneyReward": 80,
-      "honorReward": 15,
+      "id": "U07_POI_NUUK_DIRECTORY_NOTE",
+      "title": "Nuuk Directory Note",
+      "description": "The directory team provides a separate practice record.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PRACTICE EXTRACT | NUUK-02</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Entry P-016:</noparse></color><noparse> Display name Freight Desk. Owner reference OPS-16.</noparse>\n<color=#F2C879><noparse>Entry P-061:</noparse></color><noparse> Display name Freight Desk. Owner field unavailable.</noparse>\n<color=#F2C879><noparse>Approved directory:</noparse></color><noparse> OPS-16 belongs to the Nuuk Operations Desk.</noparse></color></line-height>\n\nThe approved reference supports the P-016 match. Keep P-061 separate until a record supplies a reliable link.",
+      "latitude": 64.1814,
+      "longitude": -51.6941,
+      "showAtProgressPercent": 32,
+      "moneyReward": 25,
+      "honorReward": 0,
       "legendReward": 5,
-      "decisions": [
-        {
-          "optionText": "Capture the scale as a defensive standard for the client's intelligence reports.",
-          "moneyReward": 60,
-          "honorReward": 15,
-          "legendReward": 5
-        }
-      ]
+      "decisions": []
     },
     {
-      "id": "POI_U07_LEGAL_BOUNDARY_BRIEF",
-      "title": "Legal Boundary Brief",
-      "description": "A research team in Singapore writes a rule for investigators: observe and report illicit activity, never transact or entrap, and escalate to law enforcement.",
-      "latitude": 1.3521,
-      "longitude": 103.8198,
-      "showAtProgressPercent": 80,
-      "moneyReward": 80,
-      "honorReward": 15,
+      "id": "U07_POI_MEDELLIN_BULLETIN_REVIEW",
+      "title": "Medellin Bulletin Review",
+      "description": "Review a separate practice record from the bulletin team.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PRACTICE EXTRACT | MED-03</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Morning bulletin:</noparse></color><noparse> Quotes original service notice SN-4.</noparse>\n<color=#F2C879><noparse>Duty digest:</noparse></color><noparse> Summarizes the morning bulletin and cites SN-4.</noparse>\n<color=#F2C879><noparse>Original record:</noparse></color><noparse> SN-4 is the only observation cited.</noparse></color></line-height>\n\nRecord two publications and one supporting observation. Keep both publication references with the original notice so a reviewer can reconstruct the chain.",
+      "latitude": 6.2442,
+      "longitude": -75.5812,
+      "showAtProgressPercent": 51,
+      "moneyReward": 25,
+      "honorReward": 0,
       "legendReward": 5,
-      "decisions": [
-        {
-          "optionText": "Capture the boundary brief as a compliance reminder for the client's engagement rules.",
-          "moneyReward": 60,
-          "honorReward": 15,
-          "legendReward": 5
-        }
-      ]
+      "decisions": []
+    },
+    {
+      "id": "U07_POI_PERTH_SUPPORT_INVENTORY_NOTE",
+      "title": "Perth Support Inventory Note",
+      "description": "Compare two snapshots for a separate service move.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PRACTICE INVENTORY EXTRACT | PER-04</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>09:00 UTC inventory:</noparse></color><noparse> Service PX-28 listed under Regional Support.</noparse>\n<color=#F2C879><noparse>10:15 UTC change record:</noparse></color><noparse> PX-28 moved to Central Support. The owner verified completion.</noparse>\n<color=#F2C879><noparse>11:00 UTC inventory:</noparse></color><noparse> Service PX-28 listed under Central Support.</noparse></color></line-height>\n\nUse Central Support for a request opened after 11:00 UTC. Keep the Regional Support entry with its earlier time so reviewers can reconcile the service history.",
+      "latitude": -31.9505,
+      "longitude": 115.8605,
+      "showAtProgressPercent": 70,
+      "moneyReward": 25,
+      "honorReward": 0,
+      "legendReward": 5,
+      "decisions": []
+    },
+    {
+      "id": "U07_POI_HONOLULU_DUTY_DESK_NOTE",
+      "title": "Honolulu Duty Desk Note",
+      "description": "Review how a different duty desk split its outstanding requests.\n\n<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED PRACTICE HANDOFF | HNL-05</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Inventory follow-up:</noparse></color><noparse> Operations will check the latest approved service record at 20:00 UTC.</noparse>\n<color=#F2C879><noparse>Activity follow-up:</noparse></color><noparse> Incident Response will report the coverage of an approved extract at 20:15 UTC.</noparse>\n<color=#F2C879><noparse>Open item:</noparse></color><noparse> The shift lead will carry both requests forward if either response is pending.</noparse></color></line-height>",
+      "latitude": 21.3099,
+      "longitude": -157.8581,
+      "showAtProgressPercent": 89,
+      "moneyReward": 25,
+      "honorReward": 0,
+      "legendReward": 5,
+      "decisions": []
+    }
+  ],
+  "resources": [
+    {
+      "id": "U07_RESOURCE_REVIEW_BOUNDARIES",
+      "title": "Review Boundaries",
+      "text": "Read the written assignment before taking action. Identify the evidence you may review, the activities excluded and the owner who can approve a change. Record the work order alongside any evidence you cite."
+    },
+    {
+      "id": "U07_RESOURCE_SOURCE_STATUS",
+      "title": "Claims and Source Status",
+      "text": "Keep the original claim, its author, the capture time and the direct observation distinct. Record subsequent availability checks separately. A later status change may limit follow-up while the earlier observation remains useful."
+    },
+    {
+      "id": "U07_RESOURCE_SAFE_CORROBORATION",
+      "title": "Safe Corroboration",
+      "text": "Use the sources authorized in the case, such as an owner-approved inventory or a professional advisory. Record the identifier, the source revision and what the comparison establishes. Assign unresolved questions to an owner and maintain a traceable handoff."
+    },
+    {
+      "id": "U07_RESOURCE_LOOKUP_CATEGORIES",
+      "title": "Public Lookup Categories",
+      "text": "Review only the supplied, approved records. A profile result can show an observed display name or reference. An email or phone result can record a contact identifier. A search result can point to a publication and a domain result can report a status. Each finding is limited to the fields reported by its source. Keep observation times, missing ownership fields and the origin of each extract."
+    },
+    {
+      "id": "U07_RESOURCE_ENTITY_MATCHING",
+      "title": "Matching Public Identifiers",
+      "text": "Compare stable references from the provider record with approved owner entries. A shared display name is weak evidence because different profiles can use it. Check effective dates when a service, address or profile changed hands. Record the supported match, keep unverified matches separate and distinguish a verified directory linkage from attribution of an outside claim."
+    },
+    {
+      "id": "U07_RESOURCE_SOURCE_INDEPENDENCE",
+      "title": "Source Independence",
+      "text": "Trace each report to the original observation it cites. Several publications can describe a single observation. Record both the publication chain and the number of independent observations. When a new record arrives, identify the exact claim it supports, such as service identity, availability or an observed event."
+    },
+    {
+      "id": "U07_RESOURCE_EVIDENCE_TIMESTAMPS",
+      "title": "Evidence Timestamps",
+      "text": "Distinguish an observation time, publication time and later status check. Record the time zone and source for each. When a summary uses an inconsistent label, retain the original record and the clarification that resolves the difference. A later publication can repeat an earlier observation."
+    },
+    {
+      "id": "U07_RESOURCE_ADVISORY_APPLICABILITY",
+      "title": "Advisory Applicability",
+      "text": "Compare every condition in an advisory with an approved asset record. Record the asset identifier, configuration and observation time. When a documented change explains a newer snapshot, retain both the earlier finding and the current disposition."
+    },
+    {
+      "id": "U07_RESOURCE_INCIDENT_EVIDENCE",
+      "title": "Incident Evidence and Coverage",
+      "text": "Attribute external claims to their sources. Use approved records to describe observed activity within their service, event type and time coverage. For an unresolved interval, record the gap and assign a specific authorized follow-up to the evidence owner."
+    },
+    {
+      "id": "U07_RESOURCE_HANDOFF_CHECKLIST",
+      "title": "Intelligence Handoff Checklist",
+      "text": "Identify the case and cite the original observation, its time and any copies. Record the strongest supported identity and any unresolved alias. Name the approved asset record and observation time for an advisory finding. State which claim remains unverified and why. Give each open action an owner and a follow-up time or check-in."
     }
   ]
 }

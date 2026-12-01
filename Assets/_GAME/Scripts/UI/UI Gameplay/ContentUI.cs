@@ -18,10 +18,14 @@ public class ContentUI : UIScreen
     [SerializeField] private ButtonImproved buttonPrefab;
 
     private List<ButtonImproved> buttons = new List<ButtonImproved>();
+    private UnityAction backAction;
 
-    public static void SetupContentUI(string header, string content)
+    public override void Back() => backAction?.Invoke();
+
+    public static void SetupContentUI(string header, string content, UnityAction onBack = null)
     {
         Instance.ClearContentUI();
+        Instance.backAction = onBack;
         UIManager.Instance.ShowScreen("ContentUI");
 
         if (string.IsNullOrEmpty(header) == false)
@@ -40,6 +44,8 @@ public class ContentUI : UIScreen
     public static ButtonImproved AddButton(string buttonText)
     {
         ButtonImproved newButton = Instantiate(Instance.buttonPrefab, Instance.buttonsParent.transform);
+        if (newButton.ContentSizeFitter != null)
+            newButton.ContentSizeFitter.horizontalFit = ContentSizeFitter.FitMode.Unconstrained;
         newButton.ButtonText = buttonText;
         Instance.buttons.Add(newButton);
         Instance.buttonsParent.ForceRebuild();

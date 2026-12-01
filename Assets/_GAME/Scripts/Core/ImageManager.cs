@@ -9,7 +9,7 @@ public class ImageManager : MonoBehaviour
 
     public static Sprite GetNpcImage(string imageId)
     {
-        return Instance.npcSprites.Find(x => x.name == imageId);
+        return Instance == null ? null : Instance.npcSprites.Find(x => x != null && x.name == imageId);
     }
 
     private void Awake()

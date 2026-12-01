@@ -10,6 +10,8 @@ public class ContentSelectionUI : UIScreen
     [SerializeField] private ButtonImproved buttonPrefab;
     [SerializeField] private Transform contentListContainer;
 
+    public override void Back() => Exit();
+
     public void Exit()
     {
         SceneManager.LoadScene("MainMenu");

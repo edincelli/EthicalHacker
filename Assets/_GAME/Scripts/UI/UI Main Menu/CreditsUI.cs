@@ -18,7 +18,7 @@ public class CreditsUI : UIScreen
     [SerializeField] private List<CreditsReplacements> creditsReplacements = new List<CreditsReplacements>();
 
 
-    public void Back()
+    public override void Back()
     {
         UIManager.Instance.ShowScreen("MainMenuUI");
     }

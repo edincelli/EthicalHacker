@@ -1,6 +1,6 @@
 # EthicalHacker
 
-EthicalHacker is an educational cybersecurity game built with Unity. Players follow scenario stages through dialogue, decisions, questions, skill unlocks, and interactions on a globe. The project includes progress tracking, three save slots, and a desktop content editor.
+EthicalHacker is an educational cybersecurity game built with Unity. Players follow scenario stages through dialogue, decisions, questions, skill unlocks, and interactions on a globe. The project includes topic progress, gameplay history, an in-game encyclopedia, five save slots, and a desktop content editor.
 
 **Additional local resources are required before opening or running this project.** The globe integration, world map textures, and sphere mesh are included, but some globe package assets must be supplied separately. See [Local resource setup](#local-resource-setup). Unity import, compilation, builds, and gameplay have not been validated for this distribution.
 
@@ -58,9 +58,9 @@ The tool performs no downloads and never overwrites existing files. It checks al
 3. Open `Assets/_GAME/Scenes/MainMenu.unity` and enter Play Mode.
 4. Choose Play, select an empty save slot, and select a scenario. Existing slots resume saved progress.
 
-Drag with the left mouse button over the globe to rotate it. Use the on-screen buttons to advance dialogue, answer questions, make decisions, and interact with available markers. Progress is stored in Unity `PlayerPrefs` on the current device/browser. Local saves record their content location; moving content may prevent those saves from loading.
+Drag with the left mouse button over the globe to rotate it. Use the on-screen buttons to advance dialogue, answer questions, make decisions, and interact with available markers. Save slots use local JSON files on desktop and browser storage in WebGL. Saves record their content source and retain a scenario snapshot for resuming play.
 
-The base pack contains eight scenarios: reconnaissance, social engineering, IoT, network scanning, vulnerability analysis, password cracking, dark web threat intelligence, and insider threats. `ExtraContent` contains a cloud security scenario.
+The base pack covers eight topics: reconnaissance, social engineering, IoT, network scanning, vulnerability analysis, password cracking, dark web threat intelligence, and insider threats. It includes three versions of Vulnerability Analysis. `ExtraContent` contains a cloud security scenario.
 
 ## Content and editing
 

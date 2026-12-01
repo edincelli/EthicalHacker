@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Honor: 50'
+  m_text: 'Money: <b>$0</b>'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -202,7 +202,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 25%
+  m_text: 'Progress: <b>0%</b>'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -235,7 +235,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -397,22 +397,7 @@ MonoBehaviour:
   honorLabel: {fileID: 3377173110668464998}
   legendLabel: {fileID: 3206051798605106712}
   progressLabel: {fileID: 1199275023242375900}
-  honorDescriptors:
-  - minInclusive: -2147483648
-    maxInclusive: -50
-    label: Outlaw
-  - minInclusive: -49
-    maxInclusive: -10
-    label: Rogue
-  - minInclusive: -9
-    maxInclusive: 9
-    label: Drifter
-  - minInclusive: 10
-    maxInclusive: 49
-    label: Citizen
-  - minInclusive: 50
-    maxInclusive: 2147483647
-    label: Paragon
+  stackLabelsAndValues: 0
 --- !u!1 &5469858974868725448
 GameObject:
   m_ObjectHideFlags: 0
@@ -478,7 +463,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Experience: 254'
+  m_text: 'Alignment: <b>Neutral</b>'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -615,7 +600,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Experience: 254'
+  m_text: 'Score: <b>0</b>'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

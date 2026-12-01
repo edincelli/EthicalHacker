@@ -51,6 +51,10 @@ public class SkillsUI_Skill : MonoBehaviour
 
     public void ClickUnlock()
     {
+        if (skillData == null || SaveLoad.CurrentSaveInfo == null || SkillManager.Instance == null
+            || GetSkillStatus(skillData.id) != SkillStatus.Available)
+            return;
+
         SetupSkillButton(skillData, SkillStatus.Active);
         SkillManager.Instance.ActivatedSkills.Add(skillData.id);
         ApplySkillCost();
@@ -61,7 +65,11 @@ public class SkillsUI_Skill : MonoBehaviour
         if (skillData == null || SaveLoad.CurrentSaveInfo == null)
             return;
 
-        SaveLoad.CurrentSaveInfo.statMoney -= skillData.cost;
+        SaveLoad.ChangeMoney(-skillData.cost, "Skill purchase", skillData.name);
+        SaveLoad.CurrentSaveInfo.currentStageResolved = true;
+        GameHistory.Record(SaveLoad.CurrentSaveInfo, GameHistoryKind.SkillUnlocked,
+            ScenarioManager.CurrentStage.id, money: -skillData.cost);
+        SaveLoad.SaveCurrentGame();
         SaveLoad.NotifyStatsChanged();
     }
 }

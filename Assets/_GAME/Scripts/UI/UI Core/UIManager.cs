@@ -7,6 +7,7 @@ public class UIManager : MonoBehaviour
     public static UIManager Instance { get; private set; }
 
     public static Dictionary<string, UIScreen> Screens;
+    private readonly List<UIScreen> screenOrder = new List<UIScreen>();
 
     public void ShowScreen(string screenName)
     {
@@ -19,6 +20,8 @@ public class UIManager : MonoBehaviour
             return;
         }
 
+        screenOrder.Remove(screen);
+        screenOrder.Add(screen);
         screen.gameObject.SetActive(true);
 
         if(screen.DontHideOtherUIs)
@@ -40,6 +43,20 @@ public class UIManager : MonoBehaviour
         return screen;
     }
 
+    private void Update()
+    {
+        if (!Input.GetKeyDown(KeyCode.Escape)) return;
+
+        // Only the most recently opened visible screen handles this key press.
+        for (int i = screenOrder.Count - 1; i >= 0; i--)
+        {
+            var screen = screenOrder[i];
+            if (screen == null || !screen.isActiveAndEnabled) continue;
+            screen.Back();
+            break;
+        }
+    }
+
     private void Awake()
     {
         Instance = this;
@@ -59,7 +76,7 @@ public class UIManager : MonoBehaviour
         foreach (KeyValuePair<string, UIScreen> uIScreen in Screens)
         {
             if(uIScreen.Value.IsDefaultScreen)
-                uIScreen.Value.gameObject.SetActive(true);
+                ShowScreen(uIScreen.Key);
         }
     }
 }

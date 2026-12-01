@@ -5,6 +5,8 @@ public class SkillsUI : UIScreen
     [SerializeField] private Transform skillsParent;
     [SerializeField] private SkillsUI_Skill skillButtonPrefab;
 
+    public override void Back() => ShowGameUI();
+
     public void ShowGameUI()
     {
         UIManager.Instance.ShowScreen("GameUI");

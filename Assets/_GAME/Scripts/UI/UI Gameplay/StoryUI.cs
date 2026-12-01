@@ -8,6 +8,8 @@ public class StoryUI : UIScreen
 
     private List<SaveInfo.DecisionInfo> Decisions => SaveLoad.CurrentSaveInfo?.decisions;
 
+    public override void Back() => ShowGameUI();
+
     public void ShowGameUI()
     {
         UIManager.Instance.ShowScreen("GameUI");

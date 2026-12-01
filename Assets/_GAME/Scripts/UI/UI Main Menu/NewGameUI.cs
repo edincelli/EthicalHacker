@@ -52,14 +52,13 @@ public class NewGameUI : UIScreen
             button.OnClick.AddListener(() =>
             {
                 UIManager.Instance.ShowScreen("LoadingUI");
-                SaveLoad.CreateNewSave(SaveLoad.CurrentSaveSlotKey, contentPack, scenario);
-                ScenarioManager.SetCurrentScenario(scenario);
+                if (!SaveLoad.CreateNewSave(SaveLoad.CurrentSaveSlotKey, contentPack, scenario)) return;
                 SceneManager.LoadScene("GameGlobe");
             });
         }
     }
 
-    public void Back()
+    public override void Back()
     {
         UIManager.Instance.ShowScreen("SavesUI");
     }

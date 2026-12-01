@@ -8,4 +8,6 @@ public class UIScreen : MonoBehaviour
     public string ScreenName => gameObject.name;
     public bool IsDefaultScreen => isDefaultScreen;
     public bool DontHideOtherUIs => dontHideOtherUIs;
+
+    public virtual void Back() { }
 }

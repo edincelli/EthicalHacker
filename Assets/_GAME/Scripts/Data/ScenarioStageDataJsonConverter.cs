@@ -66,6 +66,7 @@ public sealed class ScenarioStageDataJsonConverter : JsonConverter<ScenarioStage
             ScenarioStageData.STAGE_TYPE.QUESTION => new ScenarioStageQuestionData(),
             ScenarioStageData.STAGE_TYPE.UNLOCK_SKILL => new ScenarioStageUnlockSkillData(),
             ScenarioStageData.STAGE_TYPE.MAP_INTERACTION => new ScenarioStageMapInteractionData(),
+            ScenarioStageData.STAGE_TYPE.HEADER => new ScenarioStageHeaderData(),
             _ => throw new JsonSerializationException($"Unsupported stage type: {stageType}")
         };
     }

@@ -10,7 +10,7 @@ public class ContentPackUI : UIScreen
     [SerializeField] private ButtonImproved buttonPrefab;
     [SerializeField] private Transform scenarioListContainer;
 
-    public void Back()
+    public override void Back()
     {
         UIManager.Instance.ShowScreen("ContentSelectionUI");
     }

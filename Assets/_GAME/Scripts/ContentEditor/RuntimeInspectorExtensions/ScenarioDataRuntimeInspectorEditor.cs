@@ -6,7 +6,7 @@ using UnityEngine;
 using UnityEngine.UI;
 
 [RuntimeInspectorCustomEditor(typeof(ScenarioData))]
-public class ScenarioDataRuntimeInspectorEditor : IRuntimeInspectorCustomEditor
+public partial class ScenarioDataRuntimeInspectorEditor : IRuntimeInspectorCustomEditor
 {
     private const string StageButtonsRootName = "__stage_move_buttons";
     private const string StageAddButtonsRootName = "__stage_add_buttons";
@@ -27,6 +27,7 @@ public class ScenarioDataRuntimeInspectorEditor : IRuntimeInspectorCustomEditor
         _parent = parent;
         parent.CreateDrawersForVariables();
         ApplyLocks();
+        ApplyResourceControls();
         ApplySkillsControls();
         ApplyStageControls();
     }
@@ -34,6 +35,7 @@ public class ScenarioDataRuntimeInspectorEditor : IRuntimeInspectorCustomEditor
     public void Refresh()
     {
         ApplyLocks();
+        ApplyResourceControls();
         ApplySkillsControls();
         ApplyStageControls();
     }
@@ -145,6 +147,7 @@ public class ScenarioDataRuntimeInspectorEditor : IRuntimeInspectorCustomEditor
                 rowExpandable.IsExpanded = true;
 
             ApplyUnlockSkillValidation(rowExpandable, scenario, stageIndex);
+            ApplyResourcePicker(rowExpandable, scenario, stageIndex);
 
             var buttonsRoot = GetOrCreateButtonsRoot(row);
 
@@ -207,6 +210,9 @@ public class ScenarioDataRuntimeInspectorEditor : IRuntimeInspectorCustomEditor
     private void ApplyStageAddButtons(RectTransform stagesDrawArea)
     {
         var row = GetOrCreateAddButtonsRow(stagesDrawArea, StageAddButtonsRootName);
+
+        var headerButton = GetOrCreateRowButton(row, "add_header", "Add Header", 100f);
+        ConfigureAddButton(headerButton, () => AddStage(new ScenarioStageHeaderData()));
 
         var dialogueButton = GetOrCreateRowButton(row, "add_dialogue", "Add Dialogue", 110f);
         ConfigureAddButton(dialogueButton, () => AddStage(new ScenarioStageDialogueData()));
@@ -385,6 +391,7 @@ public class ScenarioDataRuntimeInspectorEditor : IRuntimeInspectorCustomEditor
             ScenarioStageData.STAGE_TYPE.QUESTION => "Question",
             ScenarioStageData.STAGE_TYPE.UNLOCK_SKILL => "Skill Unlock",
             ScenarioStageData.STAGE_TYPE.MAP_INTERACTION => "Map Interaction",
+            ScenarioStageData.STAGE_TYPE.HEADER => "Header",
             _ => "Unknown"
         };
 

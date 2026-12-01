@@ -5,6 +5,7 @@ using UnityEngine;
 public class ScenarioManager : MonoBehaviour
 {
     private int currentStageIndex;
+    private readonly Dictionary<ScenarioStageMapInteractionData, MapInteractionMarker> storyMarkers = new Dictionary<ScenarioStageMapInteractionData, MapInteractionMarker>();
     private readonly Dictionary<MapInteractionMarker, ScenarioPointOfInterestData> pointOfInterestMarkers = new Dictionary<MapInteractionMarker, ScenarioPointOfInterestData>();
     private readonly List<ScenarioPointOfInterestData> pendingPointsOfInterest = new List<ScenarioPointOfInterestData>();
     private MapInteractionMarker activePointOfInterestMarker;
@@ -13,6 +14,7 @@ public class ScenarioManager : MonoBehaviour
     public static ScenarioData CurrentScenario { get; private set; }
     public static ScenarioStageData CurrentStage { get; private set; }
     public static SaveInfo SaveInfo => SaveLoad.CurrentSaveInfo;
+    public int CurrentStageIndex => currentStageIndex;
 
     public static void SetCurrentScenario(ScenarioData scenario)
     {
@@ -32,9 +34,12 @@ public class ScenarioManager : MonoBehaviour
 
     private void OnDestroy()
     {
+        ClearStoryMarkers();
         if(Instance == this)
         {
             Instance = null;
+            CurrentStage = null;
+            CurrentScenario = null;
         }
     }
 
@@ -46,30 +51,6 @@ public class ScenarioManager : MonoBehaviour
             StartCoroutine(AutoLoadBaseScenario());
     }
 
-#if UNITY_EDITOR
-    private void Update()
-    {
-        // Editor-only shortcut: press Escape to instantly finish the current stage
-        // and jump to the next one, for faster scenario testing.
-        if (Input.GetKeyDown(KeyCode.Escape))
-            SkipCurrentStage();
-    }
-
-    private void SkipCurrentStage()
-    {
-        if (CurrentScenario == null || CurrentScenario.stages.Count == 0)
-            return;
-
-        if (currentStageIndex + 1 >= CurrentScenario.stages.Count)
-        {
-            Debug.Log("Cannot skip: already at the last stage of the scenario.");
-            return;
-        }
-
-        SetupNextStage();
-    }
-#endif
-
     private void SetupScenario()
     {
         if(CurrentScenario.stages.Count == 0)
@@ -78,28 +59,120 @@ public class ScenarioManager : MonoBehaviour
             return;
         }
 
-        SetupPointsOfInterest();
+        CurrentScenario = SaveInfo.scenarioSnapshot;
         currentStageIndex = SaveInfo.stageIndex;
-        SetupNextStage();
+        if (currentStageIndex < 0)
+        {
+            currentStageIndex = 0;
+            EnterStage();
+            SaveLoad.SaveCurrentGame();
+        }
+        else CurrentStage = SaveInfo.scenarioCompleted ? null : CurrentScenario.stages[currentStageIndex];
+        SetupStoryMarkers();
+        GameUI.Instance.RestoreHistory();
+        SetupPointsOfInterest();
+        if (SaveLoad.CurrentSaveRecovered)
+            SaveLoad.ShowError("Save recovered", "The last valid backup was restored. Your latest actions may be missing.");
+    }
+
+    private void EnterStage()
+    {
+        CurrentStage = CurrentScenario.stages[currentStageIndex];
+        SaveInfo.stageIndex = currentStageIndex;
+        SaveInfo.stageId = CurrentStage.id;
+        SaveInfo.currentStageResolved = false;
+        if (CurrentStage is ScenarioStageUnlockSkillData unlock && SaveInfo.unlockedSkills.Contains(unlock.skillId))
+            SaveInfo.currentStageResolved = true;
+        GameHistory.Record(SaveInfo, GameHistoryKind.StageEntered, CurrentStage.id);
     }
 
     public void SetupNextStage()
     {
-        SaveInfo.stageIndex = currentStageIndex;
-        SaveInfo.stageId = CurrentStage?.id ?? "";
-        SaveLoad.SaveCurrentGame();
+        AdvanceStage(false);
+    }
 
-        currentStageIndex++;
-        if (currentStageIndex >= CurrentScenario.stages.Count)
+    private void AdvanceStage(bool skipRequirements)
+    {
+        if (SaveInfo.scenarioCompleted || CurrentStage == null) return;
+        bool requiresOutcome = CurrentStage.stageType == ScenarioStageData.STAGE_TYPE.QUESTION ||
+            CurrentStage.stageType == ScenarioStageData.STAGE_TYPE.DECISION ||
+            CurrentStage.stageType == ScenarioStageData.STAGE_TYPE.UNLOCK_SKILL ||
+            CurrentStage.stageType == ScenarioStageData.STAGE_TYPE.MAP_INTERACTION;
+        if (!skipRequirements && requiresOutcome && !SaveInfo.currentStageResolved) return;
+        GameHistory.Record(SaveInfo, GameHistoryKind.StageCompleted, CurrentStage.id);
+        SaveInfo.currentStageResolved = true;
+        if (currentStageIndex + 1 >= CurrentScenario.stages.Count)
         {
-            Debug.LogError("No more stages available in the scenario");
+            SaveInfo.scenarioCompleted = true;
+            CurrentStage = null;
+        }
+        else
+        {
+            currentStageIndex++;
+            EnterStage();
+        }
+        SaveLoad.SaveCurrentGame();
+        RefreshStoryMarkers();
+        GameUI.Instance.RefreshHistory();
+        TryShowPointsOfInterest();
+    }
+
+    public MapInteractionMarker GetStoryMarker(ScenarioStageMapInteractionData stage)
+    {
+        return storyMarkers.TryGetValue(stage, out MapInteractionMarker marker) ? marker : null;
+    }
+
+    private void SetupStoryMarkers()
+    {
+        ClearStoryMarkers();
+        if (PlaceOnGlobe.Instance == null)
+        {
+            Debug.LogWarning("Story markers cannot be placed without PlaceOnGlobe.");
             return;
         }
 
-        CurrentStage = CurrentScenario.stages[currentStageIndex];
-        Debug.Log($"Stage {currentStageIndex + 1}/{CurrentScenario.stages.Count}: {CurrentStage.id}");
-        GameUI.Instance.ShowStage(CurrentStage);
-        TryShowPointsOfInterest();
+        foreach (ScenarioStageData stage in CurrentScenario.stages)
+        {
+            if (stage is not ScenarioStageMapInteractionData mapStage)
+                continue;
+
+            GameObject markerObject = PlaceOnGlobe.Instance.PlaceAndReturn(null, mapStage.latitude, mapStage.longitude);
+            if (markerObject == null)
+                continue;
+
+            MapInteractionMarker marker = markerObject.GetComponent<MapInteractionMarker>();
+            if (marker == null)
+                marker = markerObject.AddComponent<MapInteractionMarker>();
+            marker.ApplyMarkerType(true);
+            storyMarkers.Add(mapStage, marker);
+        }
+        RefreshStoryMarkers();
+    }
+
+    private void RefreshStoryMarkers()
+    {
+        for (int i = 0; i < CurrentScenario.stages.Count; i++)
+        {
+            if (CurrentScenario.stages[i] is not ScenarioStageMapInteractionData stage)
+                continue;
+            MapInteractionMarker marker = GetStoryMarker(stage);
+            if (marker == null)
+                continue;
+
+            bool completed = SaveInfo.scenarioCompleted || i < currentStageIndex
+                || (i == currentStageIndex && SaveInfo.currentStageResolved);
+            marker.SetStoryState(i == currentStageIndex && !completed, completed);
+        }
+    }
+
+    private void ClearStoryMarkers()
+    {
+        foreach (MapInteractionMarker marker in storyMarkers.Values)
+        {
+            if (marker != null)
+                Destroy(marker.gameObject);
+        }
+        storyMarkers.Clear();
     }
 
     private IEnumerator AutoLoadBaseScenario()
@@ -115,8 +188,7 @@ public class ScenarioManager : MonoBehaviour
             if (contentPack.ScenarioDatas.Count > 0)
             {
                 CurrentScenario = contentPack.ScenarioDatas[0];
-                SaveLoad.CreateNewSave("AutoSave", contentPack, CurrentScenario);
-                SetupScenario();
+                if (SaveLoad.CreateNewSave("AutoSave", contentPack, CurrentScenario)) SetupScenario();
             }
             else
             {
@@ -178,13 +250,15 @@ public class ScenarioManager : MonoBehaviour
                 int optionIndex = i;
                 ScenarioPointOfInterestData.DecisionOption option = poiData.decisions[i];
                 string optionText = option.optionText;
-                ButtonImproved optionButton = ContentUI.AddButton(optionText);
+                ButtonImproved optionButton = ContentUI.AddButton(StatisticsPresentation.WithImpact(
+                    optionText, option.moneyReward, option.honorReward, option.legendReward));
                 optionButton.OnClick.AddListener(() => HandlePointOfInterestDecision(poiData, optionIndex, optionText));
             }
         }
         else
         {
-            ButtonImproved continueButton = ContentUI.AddButton("Continue");
+            ButtonImproved continueButton = ContentUI.AddButton(StatisticsPresentation.WithImpact(
+                "Continue", poiData.moneyReward, poiData.honorReward, poiData.legendReward));
             continueButton.OnClick.AddListener(() => HandlePointOfInterestClosed(poiData));
         }
     }
@@ -197,10 +271,15 @@ public class ScenarioManager : MonoBehaviour
         if (optionIndex < 0 || optionIndex >= poiData.decisions.Count)
             return;
 
+        if (GetPointOfInterestDecision(poiData.id) != null)
+            return;
+
         SavePointOfInterestDecision(poiData, optionIndex, optionText);
 
         ScenarioPointOfInterestData.DecisionOption option = poiData.decisions[optionIndex];
-        AddStats(option.moneyReward, option.honorReward, option.legendReward);
+        AddStats(option.moneyReward, option.honorReward, option.legendReward, "Point of interest decision", $"{poiData.title}: {option.optionText}");
+        GameHistory.Record(SaveInfo, GameHistoryKind.PointOfInterestCompleted, poiData.id, optionIndex,
+            option.moneyReward, option.honorReward, option.legendReward);
 
         SaveLoad.SaveCurrentGame();
         ClosePointOfInterest(poiData);
@@ -211,14 +290,20 @@ public class ScenarioManager : MonoBehaviour
         if (poiData == null)
             return;
 
+        if (GetPointOfInterestDecision(poiData.id) != null)
+            return;
+
         SavePointOfInterestCompletion(poiData);
-        AddStats(poiData.moneyReward, poiData.honorReward, poiData.legendReward);
+        AddStats(poiData.moneyReward, poiData.honorReward, poiData.legendReward, "Point of interest", poiData.title);
+        GameHistory.Record(SaveInfo, GameHistoryKind.PointOfInterestCompleted, poiData.id, -1,
+            poiData.moneyReward, poiData.honorReward, poiData.legendReward);
         SaveLoad.SaveCurrentGame();
         ClosePointOfInterest(poiData);
     }
 
     private void ClosePointOfInterest(ScenarioPointOfInterestData poiData)
     {
+        GameUI.Instance.RefreshHistory();
         if (activePointOfInterestMarker != null)
         {
             activePointOfInterestMarker.SetPulseEnabled(false);
@@ -432,12 +517,12 @@ public class ScenarioManager : MonoBehaviour
         okButton.OnClick.AddListener(ClosePointOfInterestInfo);
     }
 
-    private void AddStats(int moneyDelta, int honorDelta, int legendDelta)
+    private void AddStats(int moneyDelta, int honorDelta, int legendDelta, string activity, string description)
     {
         if (SaveInfo == null)
             return;
 
-        SaveInfo.statMoney += moneyDelta;
+        SaveLoad.ChangeMoney(moneyDelta, activity, description);
         SaveInfo.statHonor += honorDelta;
         SaveInfo.statLegend += legendDelta;
         SaveLoad.NotifyStatsChanged();
