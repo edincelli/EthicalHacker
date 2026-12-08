@@ -12,19 +12,19 @@
     {
       "id": "SOCIAL_C01_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Farline's public exposure report identified the exhibit guide and its publishing team. Now Volunteer Services has flagged a request that cites the guide and asks for an internal roster. Priya needs a status update before the opening shift. We'll review the intake records and check who can authorize each action.",
+      "stageText": "Farline's public exposure report identified the exhibit guide and its publishing team. Now Volunteer Services has flagged a request that cites the guide and asks for an internal roster. Priya needs a status update before the opening shift. We'll review the intake records and check who can authorize each action. The partner desks will join remotely. Each venue's staff will handle local checks under its own rules.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01"
     },
     {
       "id": "SOCIAL_C01_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Omaha intake desk on the map to open the review.",
+      "stageText": "Select the San Francisco intake desk on the map to open the review.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01",
-      "latitude": 41.2565,
-      "longitude": -95.9345,
-      "locationId": "SOCIAL_OMAHA_INTAKE",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "locationId": "SOCIAL_SAN_FRANCISCO_INTAKE",
       "iconId": ""
     },
     {
@@ -246,18 +246,18 @@
     {
       "id": "SOCIAL_C02_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "The 15:00 review found no roster transfer in the two desk records. Chicago still has a callback report that refers to a ticket different from the one in its queue. Let's check the claim without interrupting legitimate support.",
+      "stageText": "The 15:00 review found no roster transfer in the two desk records. Auckland still has a callback report that refers to a ticket different from the one in its queue. Let's check the claim without interrupting legitimate support.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01"
     },
     {
       "id": "SOCIAL_C02_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Chicago service desk on the map to open the case records.",
+      "stageText": "Select the Auckland service desk on the map to open the case records.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01",
-      "latitude": 41.8781,
-      "longitude": -87.6298,
+      "latitude": -36.8509,
+      "longitude": 174.7645,
       "locationId": "SOCIAL_C02_MAP_DESK",
       "iconId": ""
     },
@@ -406,7 +406,7 @@
     {
       "id": "SOCIAL_C02_PEERS_QUESTION",
       "stageType": "QUESTION",
-      "stageText": "Which note should Chicago send to Volunteer Systems?",
+      "stageText": "Which note should Auckland send to Volunteer Systems?",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01",
       "resourceId": "social-c02-peers",
@@ -432,7 +432,7 @@
     {
       "id": "SOCIAL_C02_DECISION",
       "stageType": "DECISION",
-      "stageText": "Chicago can pause new account access requests for twenty minutes or route them to a staffed verification queue. Kiosk support can continue either way. Which approach should we use?",
+      "stageText": "Auckland can pause new account access requests for twenty minutes or route them to a staffed verification queue. Kiosk support can continue either way. Which approach should we use?",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01",
       "resourceId": "social-c02-peers",
@@ -468,7 +468,7 @@
     {
       "id": "SOCIAL_C02_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "Chicago has reconciled the two ticket numbers. Site Operations has a separate escort discrepancy from rehearsal, so Elias will open the reception register next.",
+      "stageText": "Auckland has reconciled the two ticket numbers. Site Operations has a separate escort discrepancy from rehearsal, so Elias will open the reception register next.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01"
     },
@@ -480,18 +480,18 @@
     {
       "id": "SOCIAL_C03_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Chicago sent the ticket discrepancy to its duty reviewer. Here in Minneapolis, the rehearsal supervisor found two visitor entries that do not match the escort register. Our job is to establish what the records support and keep reception open safely.",
+      "stageText": "Auckland sent the ticket discrepancy to its duty reviewer. The rehearsal supervisor sent our Lisbon reviewers two visitor entries that do not match the escort register. Our job is to establish what the records support and keep reception open safely.",
       "characterName": "Elias Boone",
       "characterSpriteId": "npc_m_02"
     },
     {
       "id": "SOCIAL_C03_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Minneapolis reception desk on the map to open the case records.",
+      "stageText": "Select the Lisbon reception desk on the map to open the case records.",
       "characterName": "Elias Boone",
       "characterSpriteId": "npc_m_02",
-      "latitude": 44.9778,
-      "longitude": -93.265,
+      "latitude": 38.7223,
+      "longitude": -9.1393,
       "locationId": "SOCIAL_C03_MAP_DESK",
       "iconId": ""
     },
@@ -702,7 +702,7 @@
     {
       "id": "SOCIAL_C03_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "The escort issue is with Site Operations. One visitor note also references an exhibit message with a destination that differs from the published directory. Messaging can check the saved copy in Cleveland.",
+      "stageText": "The escort issue is with Site Operations. One visitor note also references an exhibit message with a destination that differs from the published directory. Messaging can check the saved copy in Tashkent.",
       "characterName": "Elias Boone",
       "characterSpriteId": "npc_m_02"
     },
@@ -714,18 +714,18 @@
     {
       "id": "SOCIAL_C04_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Minneapolis sent us a saved exhibit notice and a reference to the published directory. Cleveland also has related chat, browser, and portal reports. We'll compare what each recipient observed with the service owner's records.",
+      "stageText": "Lisbon sent us a saved exhibit notice and a reference to the published directory. Tashkent also has related chat, browser, and portal reports. We'll compare what each recipient observed with the service owner's records.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01"
     },
     {
       "id": "SOCIAL_C04_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Cleveland messaging desk on the map to open the case records.",
+      "stageText": "Select the Tashkent messaging desk on the map to open the case records.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01",
-      "latitude": 41.4993,
-      "longitude": -81.6944,
+      "latitude": 41.2995,
+      "longitude": 69.2401,
       "locationId": "SOCIAL_C04_MAP_DESK",
       "iconId": ""
     },
@@ -936,7 +936,7 @@
     {
       "id": "SOCIAL_C04_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "Cleveland has the originals. Buffalo is opening a separate mobile support case because two reports describe a phone notification and an app listing rather than an email.",
+      "stageText": "Tashkent has the originals. Bangkok is opening a separate mobile support case because two reports describe a phone notification and an app listing rather than an email.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01"
     },
@@ -948,18 +948,18 @@
     {
       "id": "SOCIAL_C05_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Cleveland kept the email and redirect cases separate. Buffalo has an SMS report, a mobile app listing, and a venue network note. We'll check which records describe requests and which show action on a managed device.",
+      "stageText": "Tashkent kept the email and redirect cases separate. Bangkok has an SMS report, a mobile app listing, and a venue network note. We'll check which records describe requests and which show action on a managed device.",
       "characterName": "Mara Ellis",
       "characterSpriteId": "npc_f_02"
     },
     {
       "id": "SOCIAL_C05_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Buffalo device support desk on the map to open the case records.",
+      "stageText": "Select the Bangkok device support desk on the map to open the case records.",
       "characterName": "Mara Ellis",
       "characterSpriteId": "npc_f_02",
-      "latitude": 42.8864,
-      "longitude": -78.8784,
+      "latitude": 13.7563,
+      "longitude": 100.5018,
       "locationId": "SOCIAL_C05_MAP_DESK",
       "iconId": ""
     },
@@ -1170,7 +1170,7 @@
     {
       "id": "SOCIAL_C05_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "Buffalo has transferred the device case to Endpoint Support. Pittsburgh received two account reports and a question about personal data. Dana will compare the privacy evidence.",
+      "stageText": "Bangkok has transferred the device case to Endpoint Support. Punta Arenas received two account reports and a question about personal data. Dana will compare the privacy evidence.",
       "characterName": "Mara Ellis",
       "characterSpriteId": "npc_f_02"
     },
@@ -1182,18 +1182,18 @@
     {
       "id": "SOCIAL_C06_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Buffalo referred the device case and left the account outcome open. Pittsburgh has two separate profile reports and a confirmed data-handling error. We'll check the record IDs before deciding which owners need each case.",
+      "stageText": "Bangkok referred the device case and left the account outcome open. Punta Arenas has two separate profile reports and a confirmed data-handling error. We'll check the record IDs before deciding which owners need each case.",
       "characterName": "Dana Ives",
       "characterSpriteId": "npc_f_04"
     },
     {
       "id": "SOCIAL_C06_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Pittsburgh privacy desk on the map to open the case records.",
+      "stageText": "Select the Punta Arenas privacy desk on the map to open the case records.",
       "characterName": "Dana Ives",
       "characterSpriteId": "npc_f_04",
-      "latitude": 40.4406,
-      "longitude": -79.9959,
+      "latitude": -53.1638,
+      "longitude": -70.9171,
       "locationId": "SOCIAL_C06_MAP_DESK",
       "iconId": ""
     },
@@ -1404,7 +1404,7 @@
     {
       "id": "SOCIAL_C06_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "Pittsburgh has assigned separate account and privacy investigations. Detroit needs the case references and owners to decide which controls are ready ahead of opening.",
+      "stageText": "Punta Arenas has assigned separate account and privacy investigations. Luanda needs the case references and owners to decide which controls are ready ahead of opening.",
       "characterName": "Dana Ives",
       "characterSpriteId": "npc_f_04"
     },
@@ -1416,18 +1416,18 @@
     {
       "id": "SOCIAL_C07_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Detroit owns the opening decision. We have separate service, access, device, and privacy cases, along with copies of earlier desk reports. Let's turn those records into actions the duty team can verify.",
+      "stageText": "Farline assigned the opening decision to the Luanda coordination desk. We have separate service, access, device, and privacy cases, along with copies of earlier desk reports. Let's turn those records into actions the duty team can verify.",
       "characterName": "Priya Bell",
       "characterSpriteId": "npc_f_03"
     },
     {
       "id": "SOCIAL_C07_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Detroit coordination desk on the map to open the case records.",
+      "stageText": "Select the Luanda coordination desk on the map to open the case records.",
       "characterName": "Priya Bell",
       "characterSpriteId": "npc_f_03",
-      "latitude": 42.3314,
-      "longitude": -83.0458,
+      "latitude": -8.839,
+      "longitude": 13.2894,
       "locationId": "SOCIAL_C07_MAP_DESK",
       "iconId": ""
     },
@@ -1975,8 +1975,8 @@
       "id": "social-c01-branch-review",
       "title": "Branch Printing Request",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH INTAKE | SOC-POI-01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Branch desk:</noparse></color><noparse> The facilities lead is listed in the staff directory.</noparse>\n<color=#F2C879><noparse>Request record:</noparse></color><noparse> The lead requested an internal roster reprint at the branch.</noparse>\n<color=#F2C879><noparse>Print register:</noparse></color><noparse> The device owner has paused the branch printer for maintenance.</noparse>\n<color=#F2C879><noparse>Approved route:</noparse></color><noparse> Central Printing can release the job to named desk staff once the receiving desk confirms pickup capacity.</noparse></color></line-height>\nThe branch can ask Central Printing to confirm capacity now or hold the job for the branch printer’s scheduled maintenance review.",
-      "latitude": 47.6062,
-      "longitude": -122.3321,
+      "latitude": -31.9505,
+      "longitude": 115.8605,
       "showAtProgressPercent": 8,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2000,8 +2000,8 @@
       "id": "social-c02-poi",
       "title": "Volunteer Hotline Review",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REVIEW | SOC-POI-02</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Desk:</noparse></color><noparse> Volunteer hotline</noparse>\n<color=#F2C879><noparse>Unverified reference:</noparse></color><noparse> Callback summary names a ticket absent from the volunteer queue.</noparse>\n<color=#F2C879><noparse>Available contacts:</noparse></color><noparse> The published service desk can check the reference now. The morning duty lead can check the full case next shift.</noparse></color></line-height>",
-      "latitude": 39.7392,
-      "longitude": -104.9903,
+      "latitude": -13.8333,
+      "longitude": -171.75,
       "showAtProgressPercent": 21,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2075,8 +2075,8 @@
       "id": "social-c05-poi",
       "title": "Managed Listing Review",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REVIEW | SOC-POI-05</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Branch inventory:</noparse></color><noparse> A listing was reported. The supplied device batch has no install record for it.</noparse>\n<color=#F2C879><noparse>Catalog:</noparse></color><noparse> An approved replacement is available.</noparse>\n<color=#F2C879><noparse>Support coverage:</noparse></color><noparse> A catalog reviewer is available now. Device review runs in the afternoon.</noparse></color></line-height>",
-      "latitude": 32.7157,
-      "longitude": -117.1611,
+      "latitude": 13.4443,
+      "longitude": 144.7937,
       "showAtProgressPercent": 57,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2100,8 +2100,8 @@
       "id": "social-c06-poi",
       "title": "Volunteer Profile Comparison",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REVIEW | SOC-POI-06</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Public report:</noparse></color><noparse> A volunteer received an invitation from a second account with a familiar name.</noparse>\n<color=#F2C879><noparse>Saved reference:</noparse></color><noparse> Two distinct profile IDs.</noparse>\n<color=#F2C879><noparse>Owner contact:</noparse></color><noparse> An existing directory contact can check the report this afternoon.</noparse></color></line-height>",
-      "latitude": 49.8951,
-      "longitude": -97.1384,
+      "latitude": -3.7319,
+      "longitude": -38.5267,
       "showAtProgressPercent": 70,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2125,8 +2125,8 @@
       "id": "social-c07-poi",
       "title": "Opening Control Walkthrough",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REVIEW | SOC-POI-07</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Desk:</noparse></color><noparse> Branch opening desk</noparse>\n<color=#F2C879><noparse>Verified control:</noparse></color><noparse> Public check-in is staffed.</noparse>\n<color=#F2C879><noparse>Outstanding item:</noparse></color><noparse> Temporary volunteer access list needs supervisor sign-off.</noparse>\n<color=#F2C879><noparse>Available routes:</noparse></color><noparse> A supervised desk can receive volunteer requests during review.</noparse></color></line-height>",
-      "latitude": 46.0878,
-      "longitude": -64.7782,
+      "latitude": -20.1609,
+      "longitude": 57.5012,
       "showAtProgressPercent": 82,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2150,8 +2150,8 @@
       "id": "social-c08-poi",
       "title": "Partner Desk Release Review",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REVIEW | SOC-POI-08</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Public desk:</noparse></color><noparse> A staffed route and accessible waiting area are both available.</noparse>\n<color=#F2C879><noparse>Restricted room:</noparse></color><noparse> A pending escort approval keeps the room closed.</noparse>\n<color=#F2C879><noparse>Review owner:</noparse></color><noparse> Venue Security can review the register at the next scheduled check.</noparse></color></line-height>",
-      "latitude": 32.7767,
-      "longitude": -96.797,
+      "latitude": -12.0464,
+      "longitude": -77.0428,
       "showAtProgressPercent": 94,
       "moneyReward": 0,
       "honorReward": 0,

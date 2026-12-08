@@ -60,7 +60,7 @@ The tool performs no downloads and never overwrites existing files. It checks al
 
 Drag with the left mouse button over the globe to rotate it. Use the on-screen buttons to advance dialogue, answer questions, make decisions, and interact with available markers. Save slots use local JSON files on desktop and browser storage in WebGL. Saves record their content source and retain a scenario snapshot for resuming play.
 
-The base pack covers eight topics: reconnaissance, social engineering, IoT, network scanning, vulnerability analysis, password cracking, dark web threat intelligence, and insider threats. It includes three versions of Vulnerability Analysis. `ExtraContent` contains a cloud security scenario.
+The base pack covers eight topics: reconnaissance, social engineering, IoT, network scanning, vulnerability analysis, password cracking, dark web threat intelligence, and insider threats. `ExtraContent` contains a cloud security scenario.
 
 ## Content and editing
 

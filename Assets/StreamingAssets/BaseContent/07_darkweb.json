@@ -223,7 +223,7 @@
     {
       "id": "U07_DIRECTORY_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Rotterdam sent us the intake record. The original advertisement still has no service identifier. The provider has now released a separate extract containing two public profile hits and a domain result. At the Tallinn directory desk, we'll compare that extract with approved records to see which identifiers we can place.",
+      "stageText": "Rotterdam sent us the intake record. The original advertisement still has no service identifier. The provider has now released a separate extract containing two public profile hits and a domain result. At the Maputo directory desk, we'll compare that extract with approved records to see which identifiers we can place.",
       "characterName": "Sam Reed",
       "characterSpriteId": "npc_m_01",
       "resourceId": "U07_RESOURCE_LOOKUP_CATEGORIES"
@@ -231,12 +231,12 @@
     {
       "id": "U07_DIRECTORY_TALLINN",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Open the Tallinn directory desk on the map to review the provider extract and owner directory.",
+      "stageText": "Open the Maputo directory desk on the map to review the provider extract and owner directory.",
       "characterName": "Sam Reed",
       "characterSpriteId": "npc_m_01",
-      "latitude": 59.437,
-      "longitude": 24.7536,
-      "locationId": "U07_TALLINN_DIRECTORY_DESK",
+      "latitude": -25.9692,
+      "longitude": 32.5732,
+      "locationId": "U07_MAPUTO_DIRECTORY_DESK",
       "iconId": ""
     },
     {
@@ -393,7 +393,7 @@
     {
       "id": "U07_SOURCES_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Tallinn linked public profile P-104 to service NQ-415. The advertisement still has no identifier. A bulletin has now repeated the claim alongside the provider alert. At the Montreal intelligence desk, we can trace the two reports before deciding whether our confidence should change.",
+      "stageText": "Maputo linked public profile P-104 to service NQ-415. The advertisement still has no identifier. A bulletin has now repeated the claim alongside the provider alert. At the Montreal intelligence desk, we can trace the two reports before deciding whether our confidence should change.",
       "characterName": "Elena Park",
       "characterSpriteId": "npc_f_01",
       "resourceId": "U07_RESOURCE_SOURCE_INDEPENDENCE"

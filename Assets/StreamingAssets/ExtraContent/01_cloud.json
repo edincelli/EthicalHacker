@@ -278,9 +278,9 @@
       "stageType": 1
     },
     {
-      "latitude": 48.2082,
-      "longitude": 16.3738,
-      "locationId": "VIENNA_CONSENT_ABUSE",
+      "latitude": 5.6037,
+      "longitude": -0.187,
+      "locationId": "ACCRA_CONSENT_ABUSE",
       "iconId": "",
       "id": "U01Q05_STAGE_04",
       "characterName": "Jax",
@@ -336,9 +336,9 @@
       "stageType": 1
     },
     {
-      "latitude": 55.6761,
-      "longitude": 12.5683,
-      "locationId": "COPENHAGEN_IAM_WILDCARD",
+      "latitude": 47.8864,
+      "longitude": 106.9057,
+      "locationId": "ULAANBAATAR_IAM_WILDCARD",
       "iconId": "",
       "id": "U01Q06_STAGE_04",
       "characterName": "Noor",
@@ -394,9 +394,9 @@
       "stageType": 1
     },
     {
-      "latitude": 52.2297,
-      "longitude": 21.0122,
-      "locationId": "WARSAW_ADMIN_MFA",
+      "latitude": 53.037,
+      "longitude": 158.6559,
+      "locationId": "PETROPAVLOVSK_KAMCHATSKY_ADMIN_MFA",
       "iconId": "",
       "id": "U01Q07_STAGE_04",
       "characterName": "Mira",
@@ -452,9 +452,9 @@
       "stageType": 1
     },
     {
-      "latitude": 59.9139,
-      "longitude": 10.7522,
-      "locationId": "OSLO_LEAST_PRIVILEGE",
+      "latitude": 64.8378,
+      "longitude": -147.7164,
+      "locationId": "FAIRBANKS_LEAST_PRIVILEGE",
       "iconId": "",
       "id": "U01Q08_STAGE_04",
       "characterName": "Jax",
@@ -568,9 +568,9 @@
       "stageType": 1
     },
     {
-      "latitude": 50.0755,
-      "longitude": 14.4378,
-      "locationId": "PRAGUE_ROLE_DELEGATION",
+      "latitude": 7.0897,
+      "longitude": 171.3803,
+      "locationId": "MAJURO_ROLE_DELEGATION",
       "iconId": "",
       "id": "U01Q10_STAGE_04",
       "characterName": "Mira",
@@ -626,9 +626,9 @@
       "stageType": 1
     },
     {
-      "latitude": 50.8503,
-      "longitude": 4.3517,
-      "locationId": "BRUSSELS_SNAPSHOT_EXPOSURE",
+      "latitude": -20.1609,
+      "longitude": 57.5012,
+      "locationId": "PORT_LOUIS_SNAPSHOT_EXPOSURE",
       "iconId": "",
       "id": "U01Q11_STAGE_04",
       "characterName": "Jax",
@@ -684,9 +684,9 @@
       "stageType": 1
     },
     {
-      "latitude": -34.6037,
-      "longitude": -58.3816,
-      "locationId": "BUENOS_AIRES_VENDOR_FEED",
+      "latitude": -33.4489,
+      "longitude": -70.6693,
+      "locationId": "SANTIAGO_VENDOR_FEED",
       "iconId": "",
       "id": "U01Q12_STAGE_04",
       "characterName": "Noor",
@@ -742,9 +742,9 @@
       "stageType": 1
     },
     {
-      "latitude": 37.9838,
-      "longitude": 23.7275,
-      "locationId": "ATHENS_RETENTION_ARCHIVE",
+      "latitude": 28.1235,
+      "longitude": -15.4363,
+      "locationId": "LAS_PALMAS_RETENTION_ARCHIVE",
       "iconId": "",
       "id": "U01Q13_STAGE_04",
       "characterName": "Mira",
@@ -974,9 +974,9 @@
       "stageType": 1
     },
     {
-      "latitude": 55.9533,
-      "longitude": -3.1883,
-      "locationId": "EDINBURGH_MASTER_TOKEN",
+      "latitude": -9.4438,
+      "longitude": 147.1803,
+      "locationId": "PORT_MORESBY_MASTER_TOKEN",
       "iconId": "",
       "id": "U01Q17_STAGE_04",
       "characterName": "Jax",
@@ -1090,9 +1090,9 @@
       "stageType": 1
     },
     {
-      "latitude": 3.139,
-      "longitude": 101.6869,
-      "locationId": "KUALA_LUMPUR_INPUT_FLAW",
+      "latitude": -31.9505,
+      "longitude": 115.8605,
+      "locationId": "PERTH_INPUT_FLAW",
       "iconId": "",
       "id": "U01Q19_STAGE_04",
       "characterName": "Mira",
@@ -1329,9 +1329,9 @@
     {
       "id": "POI_U01_KEY_ROTATION_DRILL",
       "title": "Key Rotation Drill",
-      "description": "A logistics firm in Hamburg rehearses quarterly secret rotation so that revoking a leaked API key takes minutes instead of a crisis meeting.",
-      "latitude": 53.5511,
-      "longitude": 9.9937,
+      "description": "A logistics firm in Honolulu rehearses quarterly secret rotation so that revoking a leaked API key takes minutes instead of a crisis meeting.",
+      "latitude": 21.3099,
+      "longitude": -157.8581,
       "showAtProgressPercent": 38,
       "moneyReward": 80,
       "honorReward": 15,
@@ -1348,9 +1348,9 @@
     {
       "id": "POI_U01_SHARED_RESPONSIBILITY",
       "title": "Shared Responsibility Wake-Up",
-      "description": "A startup in Denver learns its provider secures the infrastructure but not their configurations, and finally writes down who owns which control.",
-      "latitude": 39.7392,
-      "longitude": -104.9903,
+      "description": "A startup in Paramaribo learns its provider secures the infrastructure but not their configurations, and finally writes down who owns which control.",
+      "latitude": 5.852,
+      "longitude": -55.2038,
       "showAtProgressPercent": 52,
       "moneyReward": 80,
       "honorReward": 15,
@@ -1386,9 +1386,9 @@
     {
       "id": "POI_U01_GATEWAY_WIN",
       "title": "API Gateway Win",
-      "description": "A bank in Geneva blocks a large scraping attempt because every API route sits behind a gateway enforcing authentication, scopes, and rate limits.",
-      "latitude": 46.2044,
-      "longitude": 6.1432,
+      "description": "A bank in Papeete blocks a large scraping attempt because every API route sits behind a gateway enforcing authentication, scopes, and rate limits.",
+      "latitude": -17.5516,
+      "longitude": -149.5585,
       "showAtProgressPercent": 90,
       "moneyReward": 80,
       "honorReward": 15,

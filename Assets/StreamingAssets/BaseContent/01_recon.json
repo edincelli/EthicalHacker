@@ -12,19 +12,19 @@
     {
       "id": "RECON_C01_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Farline Transit Archive opens its railway exhibit next week. During rehearsal, the curator found an unexpected listing for one of the guides. I've assembled a fictional evidence packet for our review. The board needs to know what the records show, what remains uncertain, and who can check it.",
+      "stageText": "Farline Transit Archive opens its railway exhibit next week. During rehearsal, the curator found an unexpected listing for one of the guides. I've assembled a fictional evidence packet for our review. Farline's partner desks will review authorized copies remotely and pass their findings back to the archive. The board needs to know what the records show, what remains uncertain, and who can check it.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01"
     },
     {
       "id": "RECON_C01_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Omaha review desk on the map to open the work order.",
+      "stageText": "Select the San Francisco review desk on the map to open the work order.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01",
-      "latitude": 41.2565,
-      "longitude": -95.9345,
-      "locationId": "RECON_OMAHA_REVIEW_DESK",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "locationId": "RECON_SAN_FRANCISCO_REVIEW_DESK",
       "iconId": ""
     },
     {
@@ -248,19 +248,19 @@
     {
       "id": "RECON_C02_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "The Omaha handoff records a listing for the Opening Week Guide on 5 May. Our public records desk has three dated records for that lead and two saved search sets. Let's work out which edition they describe and what Publications still needs to check.",
+      "stageText": "The San Francisco handoff records a listing for the Opening Week Guide on 5 May. Our public records desk has three dated records for that lead and two saved search sets. Let's work out which edition they describe and what Publications still needs to check.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01"
     },
     {
       "id": "RECON_C02_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Des Moines public records desk to open the supplied search and archive packet.",
+      "stageText": "Select the Papeete public records desk to open the supplied search and archive packet.",
       "characterName": "June Park",
       "characterSpriteId": "npc_n_01",
-      "latitude": 41.5868,
-      "longitude": -93.625,
-      "locationId": "RECON_DES_MOINES_PUBLIC_RECORDS",
+      "latitude": -17.5516,
+      "longitude": -149.5585,
+      "locationId": "RECON_PAPEETE_PUBLIC_RECORDS",
       "iconId": ""
     },
     {
@@ -484,19 +484,19 @@
     {
       "id": "RECON_C03_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Des Moines confirmed R2 as the approved edition. I need a source for the entrance announcement, a check on what the public records actually reveal about our infrastructure, and a short referral the site team can act on.",
+      "stageText": "Papeete confirmed R2 as the approved edition. I need a source for the entrance announcement, a check on what the public records actually reveal about our infrastructure, and a short referral the site team can act on.",
       "characterName": "Priya Bell",
       "characterSpriteId": "npc_f_03"
     },
     {
       "id": "RECON_C03_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Milwaukee communications office to open the supplied records.",
+      "stageText": "Select the Lagos communications office to open the supplied records.",
       "characterName": "Priya Bell",
       "characterSpriteId": "npc_f_03",
-      "latitude": 43.0389,
-      "longitude": -87.9065,
-      "locationId": "RECON_MILWAUKEE_COMMUNICATIONS",
+      "latitude": 6.5244,
+      "longitude": 3.3792,
+      "locationId": "RECON_LAGOS_COMMUNICATIONS",
       "iconId": ""
     },
     {
@@ -727,12 +727,12 @@
     {
       "id": "RECON_C04_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Chicago site operations desk to open the publication evidence packet.",
+      "stageText": "Select the Auckland site operations desk to open the publication evidence packet.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
-      "latitude": 41.8781,
-      "longitude": -87.6298,
-      "locationId": "RECON_CHICAGO_SITE_OPERATIONS",
+      "latitude": -36.8509,
+      "longitude": 174.7645,
+      "locationId": "RECON_AUCKLAND_SITE_OPERATIONS",
       "iconId": ""
     },
     {
@@ -943,7 +943,7 @@
     {
       "id": "RECON_C04_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "I've given the service center the approved R3 proof reference and the public ticket desk contact. A staff member has reported a message about distributing the updated guide. The Detroit service center has the saved message and the official publication instructions for review.",
+      "stageText": "I've given the service center the approved R3 proof reference and the public ticket desk contact. A staff member has reported a message about distributing the updated guide. The Guam service center has the saved message and the official publication instructions for review.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
       "resourceId": "recon-c04-metadata"
@@ -956,19 +956,19 @@
     {
       "id": "RECON_C05_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Detroit has the R3 proof reference and a staff report about its distribution. The public release confirmation is still pending. The service center has prepared a saved mail extract and the official publication record for our review.",
+      "stageText": "Guam has the R3 proof reference and a staff report about its distribution. The public release confirmation is still pending. The service center has prepared a saved mail extract and the official publication record for our review.",
       "characterName": "Priya Bell",
       "characterSpriteId": "npc_f_03"
     },
     {
       "id": "RECON_C05_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Detroit service center marker to open the mail triage packet.",
+      "stageText": "Select the Guam service center marker to open the mail triage packet.",
       "characterName": "Priya Bell",
       "characterSpriteId": "npc_f_03",
-      "latitude": 42.3314,
-      "longitude": -83.0458,
-      "locationId": "RECON_DETROIT_SERVICE_CENTER",
+      "latitude": 13.4443,
+      "longitude": 144.7937,
+      "locationId": "RECON_GUAM_SERVICE_CENTER",
       "iconId": ""
     },
     {
@@ -1179,7 +1179,7 @@
     {
       "id": "RECON_C05_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "Detroit's service directory authorizes an ownership review for handoff.farline-mail.example, delivery service FL-MAIL-07. The gateway logged it as the immediate peer. Use the identifier at the Cleveland provider liaison desk to check which team owns the service.",
+      "stageText": "Guam's service directory authorizes an ownership review for handoff.farline-mail.example, delivery service FL-MAIL-07. The gateway logged it as the immediate peer. Use the identifier at the Beira provider liaison desk to check which team owns the service.",
       "characterName": "Priya Bell",
       "characterSpriteId": "npc_f_03",
       "resourceId": "recon-c05-relay"
@@ -1192,19 +1192,19 @@
     {
       "id": "RECON_C06_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Detroit verified handoff.farline-mail.example as its immediate mail peer and authorized a review of delivery service FL-MAIL-07. We have a saved registration packet and a service directory. Let's find who can answer the referral.",
+      "stageText": "Guam verified handoff.farline-mail.example as the Farline gateway's immediate mail peer and authorized a review of delivery service FL-MAIL-07. We have a saved registration packet and a service directory. Let's find who can answer the referral.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02"
     },
     {
       "id": "RECON_C06_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Cleveland provider liaison desk to open the approved ownership packet.",
+      "stageText": "Select the Beira provider liaison desk to open the approved ownership packet.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
-      "latitude": 41.4993,
-      "longitude": -81.6944,
-      "locationId": "RECON_CLEVELAND_PROVIDER_LIAISON",
+      "latitude": -19.8436,
+      "longitude": 34.8389,
+      "locationId": "RECON_BEIRA_PROVIDER_LIAISON",
       "iconId": ""
     },
     {
@@ -1415,7 +1415,7 @@
     {
       "id": "RECON_C06_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "Messaging Operations is our internal contact. The Pittsburgh DNS desk has authorized a Farline owner snapshot for farline.example. The review packet includes guide and mail names plus a proposed publication change. Compare the supplied records with the approved zone boundary before recommending a change.",
+      "stageText": "Messaging Operations is our internal contact. The Kathmandu DNS desk has authorized a Farline owner snapshot for farline.example. The review packet includes guide and mail names plus a proposed publication change. Compare the supplied records with the approved zone boundary before recommending a change.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
       "resourceId": "recon-c06-ownership"
@@ -1428,19 +1428,19 @@
     {
       "id": "RECON_C07_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Cleveland matched FL-MAIL-07 to Farline Messaging. Pittsburgh sent us a saved snapshot for farline.example and a draft publication change. Before we advise the desk, let's separate the zone boundary, the records it publishes, and the teams responsible for each change.",
+      "stageText": "Beira matched FL-MAIL-07 to Farline Messaging. Kathmandu sent us a saved snapshot for farline.example and a draft publication change. Before we advise the desk, let's separate the zone boundary, the records it publishes, and the teams responsible for each change.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02"
     },
     {
       "id": "RECON_C07_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Pittsburgh DNS desk to open the owner-supplied zone packet.",
+      "stageText": "Select the Kathmandu DNS desk to open the owner-supplied zone packet.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
-      "latitude": 40.4406,
-      "longitude": -79.9959,
-      "locationId": "RECON_PITTSBURGH_DNS_DESK",
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "locationId": "RECON_KATHMANDU_DNS_DESK",
       "iconId": ""
     },
     {
@@ -1454,7 +1454,7 @@
     {
       "id": "RECON_C07_HIERARCHY_RECORD",
       "stageType": "DIALOGUE",
-      "stageText": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED SCOPE AND NAME CARD | RECON-25</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Review permission:</noparse></color><noparse> farline.example and its child names in the supplied packet</noparse>\n<color=#F2C879><noparse>Name A:</noparse></color><noparse> guides.farline.example</noparse>\n<color=#F2C879><noparse>Name B:</noparse></color><noparse> farline.example.notice.example</noparse>\n<color=#F2C879><noparse>Linked case record:</noparse></color><noparse> handoff.farline-mail.example belongs to the separate Cleveland ownership review</noparse></color></line-height>",
+      "stageText": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED SCOPE AND NAME CARD | RECON-25</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Review permission:</noparse></color><noparse> farline.example and its child names in the supplied packet</noparse>\n<color=#F2C879><noparse>Name A:</noparse></color><noparse> guides.farline.example</noparse>\n<color=#F2C879><noparse>Name B:</noparse></color><noparse> farline.example.notice.example</noparse>\n<color=#F2C879><noparse>Linked case record:</noparse></color><noparse> handoff.farline-mail.example belongs to the separate Beira ownership review</noparse></color></line-height>",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
       "resourceId": "recon-c07-hierarchy"
@@ -1480,7 +1480,7 @@
     {
       "id": "RECON_C07_HIERARCHY_DEBRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Keep guides.farline.example in the DNS review. Leave the lookalike outside this packet. The Cleveland owner record remains available as a separate reference.",
+      "stageText": "Keep guides.farline.example in the DNS review. Leave the lookalike outside this packet. The Beira owner record remains available as a separate reference.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
       "resourceId": "recon-c07-hierarchy"
@@ -1651,7 +1651,7 @@
     {
       "id": "RECON_C07_HANDOFF",
       "stageType": "DIALOGUE",
-      "stageText": "Buffalo service operations has two saved route snapshots, a dated service observation, and the owner's inventory for the guide destination. Take our published record and its timestamp with you. The Buffalo packet will tell us what each observation can support.",
+      "stageText": "Tel Aviv service operations has two saved route snapshots, a dated service observation, and the owner's inventory for the guide destination. Take our published record and its timestamp with you. The Tel Aviv packet will tell us what each observation can support.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
       "resourceId": "recon-c07-controls"
@@ -1664,19 +1664,19 @@
     {
       "id": "RECON_C08_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Pittsburgh confirmed the guide's published address at 10:00 UTC. Before Farline files the exhibit report, Buffalo wants us to compare that record with two saved route snapshots, an older index entry, and today's owner inventory.",
+      "stageText": "Kathmandu confirmed the guide's published address at 10:00 UTC. Before Farline files the exhibit report, Tel Aviv wants us to compare that record with two saved route snapshots, an older index entry, and today's owner inventory.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02"
     },
     {
       "id": "RECON_C08_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Buffalo service operations desk to open the review packet.",
+      "stageText": "Select the Tel Aviv service operations desk to open the review packet.",
       "characterName": "Tomas Reed",
       "characterSpriteId": "npc_m_02",
-      "latitude": 42.8864,
-      "longitude": -78.8784,
-      "locationId": "RECON_BUFFALO_SERVICE_OPERATIONS",
+      "latitude": 32.0853,
+      "longitude": 34.7818,
+      "locationId": "RECON_TEL_AVIV_SERVICE_OPERATIONS",
       "iconId": ""
     },
     {
@@ -2241,9 +2241,9 @@
     {
       "id": "RECON_POI_BRANCH_REQUEST",
       "title": "Branch request review",
-      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REQUEST | RECON-B01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Location:</noparse></color><noparse> Seattle branch office</noparse>\n<color=#F2C879><noparse>Request:</noparse></color><noparse> The branch asks to add a partner bulletin to the archive review.</noparse>\n<color=#F2C879><noparse>Record status:</noparse></color><noparse> The bulletin is outside the current work order.</noparse>\n<color=#F2C879><noparse>Coordinator:</noparse></color><noparse> Can review a scope change tomorrow.</noparse></color></line-height>\n\nHow will you record the request?",
-      "latitude": 47.6062,
-      "longitude": -122.3321,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REQUEST | RECON-B01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Location:</noparse></color><noparse> Perth branch office</noparse>\n<color=#F2C879><noparse>Request:</noparse></color><noparse> The branch asks to add a partner bulletin to the archive review.</noparse>\n<color=#F2C879><noparse>Record status:</noparse></color><noparse> The bulletin is outside the current work order.</noparse>\n<color=#F2C879><noparse>Coordinator:</noparse></color><noparse> Can review a scope change tomorrow.</noparse></color></line-height>\n\nHow will you record the request?",
+      "latitude": -31.9505,
+      "longitude": 115.8605,
       "showAtProgressPercent": 8,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2316,9 +2316,9 @@
     {
       "id": "RECON_C04_POI_ARCHIVED_GUIDE",
       "title": "Partner guide archive",
-      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ARCHIVED GUIDE REVIEW | RECON-B04</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Location:</noparse></color><noparse> Mexico City exchange desk</noparse>\n<color=#F2C879><noparse>Catalog:</noparse></color><noparse> Independent collection lists R2 with a capture date of 12 May.</noparse>\n<color=#F2C879><noparse>Correction register:</noparse></color><noparse> R3 proof approved. Its public release confirmation is pending.</noparse>\n<color=#F2C879><noparse>Archive contact:</noparse></color><noparse> Partner staff accept review requests through their collection queue.</noparse></color></line-height>\n\nWhat should go in the archive case?",
-      "latitude": 19.4326,
-      "longitude": -99.1332,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED ARCHIVED GUIDE REVIEW | RECON-B04</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Location:</noparse></color><noparse> Punta Arenas exchange desk</noparse>\n<color=#F2C879><noparse>Catalog:</noparse></color><noparse> Independent collection lists R2 with a capture date of 12 May.</noparse>\n<color=#F2C879><noparse>Correction register:</noparse></color><noparse> R3 proof approved. Its public release confirmation is pending.</noparse>\n<color=#F2C879><noparse>Archive contact:</noparse></color><noparse> Partner staff accept review requests through their collection queue.</noparse></color></line-height>\n\nWhat should go in the archive case?",
+      "latitude": -53.1638,
+      "longitude": -70.9171,
       "showAtProgressPercent": 40,
       "moneyReward": 0,
       "honorReward": 0,

@@ -12,7 +12,7 @@
     {
       "id": "NET_C01_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Harborline Public Archive opens its reading room tomorrow. At rehearsal, the catalog loaded at the staff desk but failed at the public desk. I need a review the day shift can act on. We have the records from rehearsal and one hour before staff training begins.",
+      "stageText": "Harborline Public Archive opens its reading room tomorrow. At rehearsal, the catalog loaded at the staff desk but failed at the public desk. I need a review the day shift can act on. We have the records from rehearsal and one hour before staff training begins. Our partner desks are joining remotely from their own offices.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04"
     },
@@ -244,19 +244,19 @@
     {
       "id": "NET_C02_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "The intake file records a catalog load at the staff desk and a timeout at the public desk. Owen shared the rehearsal diagram with the Buffalo network office. Harborline's partner desks review the same case file as it moves between teams. Work out where the two paths differ and which part of the public path the team can account for.",
+      "stageText": "The intake file records a catalog load at the staff desk and a timeout at the public desk. Owen shared the rehearsal diagram with the San Diego network office. Harborline's partner desks review the same case file as it moves between teams. Work out where the two paths differ and which part of the public path the team can account for.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04"
     },
     {
       "id": "NET_C02_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Buffalo network office to open the public catalog boundary records.",
+      "stageText": "Select the San Diego network office to open the public catalog boundary records.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04",
-      "latitude": 42.8864,
-      "longitude": -78.8784,
-      "locationId": "NET_BUFFALO_CATALOG_BOUNDARY",
+      "latitude": 32.7157,
+      "longitude": -117.1611,
+      "locationId": "NET_SAN_DIEGO_CATALOG_BOUNDARY",
       "iconId": ""
     },
     {
@@ -491,12 +491,12 @@
     {
       "id": "NET_C03_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Pittsburgh network desk to review the saved exchanges.",
+      "stageText": "Select the Tromso network desk to review the saved exchanges.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04",
-      "latitude": 40.4406,
-      "longitude": -79.9959,
-      "locationId": "NET_PITTSBURGH_NETWORK_DESK",
+      "latitude": 69.6492,
+      "longitude": 18.9553,
+      "locationId": "NET_TROMSO_NETWORK_DESK",
       "iconId": ""
     },
     {
@@ -724,19 +724,19 @@
     {
       "id": "NET_C04_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "The reachability review tells us which observations we can rely on. Operations still needs to know which service owns each response and who should see its data. The Portland register has the service owners' signed records and the latest access review.",
+      "stageText": "The reachability review tells us which observations we can rely on. Operations still needs to know which service owns each response and who should see its data. The Jakarta register has the service owners' signed records and the latest access review.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04"
     },
     {
       "id": "NET_C04_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Portland service register to compare saved observations with the owner records.",
+      "stageText": "Select the Jakarta service register to compare saved observations with the owner records.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04",
-      "latitude": 43.6591,
-      "longitude": -70.2568,
-      "locationId": "NET_PORTLAND_SERVICE_REGISTER",
+      "latitude": -6.2088,
+      "longitude": 106.8456,
+      "locationId": "NET_JAKARTA_SERVICE_REGISTER",
       "iconId": ""
     },
     {
@@ -956,19 +956,19 @@
     {
       "id": "NET_C05_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "The service register has identified the catalog endpoint and the approved audience for the review. The Richmond monitoring desk has saved summaries from the rehearsal and an owner-approved follow-up. Establish what each observation covers before sending evidence to site support.",
+      "stageText": "The service register has identified the catalog endpoint and the approved audience for the review. The Cairo monitoring desk has saved summaries from the rehearsal and an owner-approved follow-up. Establish what each observation covers before sending evidence to site support.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04"
     },
     {
       "id": "NET_C05_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Richmond monitoring desk to open the saved capture summaries.",
+      "stageText": "Select the Cairo monitoring desk to open the saved capture summaries.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04",
-      "latitude": 37.5407,
-      "longitude": -77.436,
-      "locationId": "NET_RICHMOND_MONITORING_DESK",
+      "latitude": 30.0444,
+      "longitude": 31.2357,
+      "locationId": "NET_CAIRO_MONITORING_DESK",
       "iconId": ""
     },
     {
@@ -1024,7 +1024,7 @@
     {
       "id": "NET_C05_TIMESTAMP_RECORD",
       "stageType": "DIALOGUE",
-      "stageText": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED CAPTURE CLOCK DETAILS | HA-18</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Capture reference:</noparse></color><noparse> M-22</noparse>\n<color=#F2C879><noparse>Capture start:</noparse></color><noparse> 10:04:58.000 local time</noparse>\n<color=#F2C879><noparse>Recorder offset:</noparse></color><noparse> Local time is UTC minus 04:00</noparse>\n<color=#F2C879><noparse>Flow F-17 first recorded return:</noparse></color><noparse> 7.250 seconds after capture start</noparse></color></line-height>",
+      "stageText": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED CAPTURE CLOCK DETAILS | HA-18</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Capture reference:</noparse></color><noparse> M-22</noparse>\n<color=#F2C879><noparse>Capture start:</noparse></color><noparse> 10:04:58.000 local time</noparse>\n<color=#F2C879><noparse>Recorder offset:</noparse></color><noparse> Providence recorder time is UTC minus 04:00</noparse>\n<color=#F2C879><noparse>Flow F-17 first recorded return:</noparse></color><noparse> 7.250 seconds after capture start</noparse></color></line-height>",
       "characterName": "Owen Park",
       "characterSpriteId": "npc_m_02",
       "resourceId": "net-c05-timestamps-flows"
@@ -1196,19 +1196,19 @@
     {
       "id": "NET_C06_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "The monitoring desk marked which traffic its capture could see. At Cleveland, the support team has a switch snapshot from Providence, a lease record and a maintenance ticket from the same morning. Let's check which changes the ticket explains and which records still need an owner.",
+      "stageText": "The monitoring desk marked which traffic its capture could see. At Beijing, the support team has a switch snapshot from Providence, a lease record and a maintenance ticket from the same morning. Let's check which changes the ticket explains and which records still need an owner.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04"
     },
     {
       "id": "NET_C06_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select Cleveland site support to open the device and network records.",
+      "stageText": "Select Beijing site support to open the device and network records.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04",
-      "latitude": 41.4993,
-      "longitude": -81.6944,
-      "locationId": "NET_CLEVELAND_SITE_SUPPORT",
+      "latitude": 39.9042,
+      "longitude": 116.4074,
+      "locationId": "NET_BEIJING_SITE_SUPPORT",
       "iconId": ""
     },
     {
@@ -1435,12 +1435,12 @@
     {
       "id": "NET_C07_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Syracuse operations desk to open the incident and recovery records.",
+      "stageText": "Select the Adelaide operations desk to open the incident and recovery records.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04",
-      "latitude": 43.0481,
-      "longitude": -76.1474,
-      "locationId": "NET_SYRACUSE_OPERATIONS",
+      "latitude": -34.9285,
+      "longitude": 138.6007,
+      "locationId": "NET_ADELAIDE_OPERATIONS",
       "iconId": ""
     },
     {
@@ -1668,19 +1668,19 @@
     {
       "id": "NET_C08_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Operations sent the rehearsal limits and the open owner actions to Assurance. At the Columbus review desk, compare the latest reports with the earlier records and show what changed, what was missed, and which candidate Catalog Operations needs to verify.",
+      "stageText": "Operations sent the rehearsal limits and the open owner actions to Assurance. At the Cape Town review desk, compare the latest reports with the earlier records and show what changed, what was missed, and which candidate Catalog Operations needs to verify.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04"
     },
     {
       "id": "NET_C08_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select the Columbus assurance desk to compare the saved network review reports.",
+      "stageText": "Select the Cape Town assurance desk to compare the saved network review reports.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04",
-      "latitude": 39.9612,
-      "longitude": -82.9988,
-      "locationId": "NET_COLUMBUS_ASSURANCE",
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "locationId": "NET_CAPE_TOWN_ASSURANCE",
       "iconId": ""
     },
     {
@@ -1900,19 +1900,19 @@
     {
       "id": "NET_C09_BRIEF",
       "stageType": "DIALOGUE",
-      "stageText": "Burlington Annex has its own catalog and opening checklist. Its manager wants a recommendation before the afternoon shift. Use the annex records in this case file to decide which work can proceed and what must be verified before the public desks open.",
+      "stageText": "Buenos Aires Annex has its own catalog and opening checklist. Its manager wants a recommendation before the afternoon shift. Use the annex records in this case file to decide which work can proceed and what must be verified before the public desks open.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04"
     },
     {
       "id": "NET_C09_MAP",
       "stageType": "MAP_INTERACTION",
-      "stageText": "Select Burlington Annex to open its independent reopening case file.",
+      "stageText": "Select Buenos Aires Annex to open its independent reopening case file.",
       "characterName": "Elena Torres",
       "characterSpriteId": "npc_f_04",
-      "latitude": 44.4759,
-      "longitude": -73.2121,
-      "locationId": "NET_BURLINGTON_ANNEX",
+      "latitude": -34.6037,
+      "longitude": -58.3816,
+      "locationId": "NET_BUENOS_AIRES_ANNEX",
       "iconId": ""
     },
     {
@@ -2277,9 +2277,9 @@
     {
       "id": "net-c01-records-desk",
       "title": "Branch Records Desk",
-      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED EVIDENCE INTAKE | HA-POI-01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Hartford branch:</noparse></color><noparse> Rehearsal observations cleared for the archive reviewers</noparse>\n<color=#F2C879><noparse>Contractor call notes:</noparse></color><noparse> Held for owner review</noparse>\n<color=#F2C879><noparse>Shift contact:</noparse></color><noparse> Can release cleared observations today</noparse></color></line-height>\nThe branch has offered a second example for the central review. Choose where to start.",
-      "latitude": 41.7658,
-      "longitude": -72.6734,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED EVIDENCE INTAKE | HA-POI-01</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Praia branch:</noparse></color><noparse> Rehearsal observations cleared for the archive reviewers</noparse>\n<color=#F2C879><noparse>Contractor call notes:</noparse></color><noparse> Held for owner review</noparse>\n<color=#F2C879><noparse>Shift contact:</noparse></color><noparse> Can release cleared observations today</noparse></color></line-height>\nThe branch has offered a second example for the central review. Choose where to start.",
+      "latitude": 14.933,
+      "longitude": -23.5133,
       "showAtProgressPercent": 7,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2302,9 +2302,9 @@
     {
       "id": "net-c02-branch-diagram",
       "title": "Branch Diagram Discrepancy",
-      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH DIAGRAM REVIEW | HA-POI-02</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Halifax branch floor plan:</noparse></color><noparse> Welcome Desk on the east side of the lobby</noparse>\n<color=#F2C879><noparse>Network drawing:</noparse></color><noparse> Welcome Desk workstation on Guest Services</noparse>\n<color=#F2C879><noparse>Refresh ticket:</noparse></color><noparse> Welcome Desk workstation relocated yesterday</noparse>\n<color=#F2C879><noparse>Today’s zone assignment:</noparse></color><noparse> Owner confirmation pending</noparse></color></line-height>\nThe branch asks you to log the discrepancy while its owner validates the assignment.",
-      "latitude": 44.6488,
-      "longitude": -63.5752,
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH DIAGRAM REVIEW | HA-POI-02</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Guam branch floor plan:</noparse></color><noparse> Welcome Desk on the east side of the lobby</noparse>\n<color=#F2C879><noparse>Network drawing:</noparse></color><noparse> Welcome Desk workstation on Guest Services</noparse>\n<color=#F2C879><noparse>Refresh ticket:</noparse></color><noparse> Welcome Desk workstation relocated yesterday</noparse>\n<color=#F2C879><noparse>Today’s zone assignment:</noparse></color><noparse> Owner confirmation pending</noparse></color></line-height>\nThe branch asks you to log the discrepancy while its owner validates the assignment.",
+      "latitude": 13.4443,
+      "longitude": 144.7937,
       "showAtProgressPercent": 18,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2326,10 +2326,10 @@
     },
     {
       "id": "net-c03-cincinnati-health-desk",
-      "title": "Cincinnati Health Check",
-      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH HEALTH CHECK | HA-POI-03</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Observer:</noparse></color><noparse> Cincinnati staff desk</noparse>\n<color=#F2C879><noparse>09:15 transport check:</noparse></color><noparse> TCP connection to the receipt gateway established</noparse>\n<color=#F2C879><noparse>09:15 application result:</noparse></color><noparse> Receipt summary returned a maintenance notice</noparse>\n<color=#F2C879><noparse>Visitor desk observation:</noparse></color><noparse> No approved record</noparse></color></line-height>\nThe branch asked what central support can include in its handover.",
-      "latitude": 39.1031,
-      "longitude": -84.512,
+      "title": "Suva Health Check",
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH HEALTH CHECK | HA-POI-03</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Observer:</noparse></color><noparse> Suva staff desk</noparse>\n<color=#F2C879><noparse>09:15 transport check:</noparse></color><noparse> TCP connection to the receipt gateway established</noparse>\n<color=#F2C879><noparse>09:15 application result:</noparse></color><noparse> Receipt summary returned a maintenance notice</noparse>\n<color=#F2C879><noparse>Visitor desk observation:</noparse></color><noparse> No approved record</noparse></color></line-height>\nThe branch asked what central support can include in its handover.",
+      "latitude": -18.1416,
+      "longitude": 178.4419,
       "showAtProgressPercent": 28,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2351,10 +2351,10 @@
     },
     {
       "id": "net-c04-time-inventory",
-      "title": "Fredericton Time Service Inventory",
+      "title": "Quito Time Service Inventory",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED TIME SERVICE REVIEW | HA-POI-04</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Approved function:</noparse></color><noparse> Branch devices synchronize with the branch time service</noparse>\n<color=#F2C879><noparse>Owner inventory:</noparse></color><noparse> Operations needs synchronization. Diagnostic audience still under review</noparse>\n<color=#F2C879><noparse>Current report:</noparse></color><noparse> Time matches the approved branch reference</noparse></color></line-height>\nThe branch owner is comparing service roles and audience approvals. Choose what to add to the review.",
-      "latitude": 45.9636,
-      "longitude": -66.6431,
+      "latitude": -0.1807,
+      "longitude": -78.4678,
       "showAtProgressPercent": 39,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2376,10 +2376,10 @@
     },
     {
       "id": "net-c05-partial-capture",
-      "title": "Raleigh Partial Capture Review",
+      "title": "Honolulu Partial Capture Review",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH CAPTURE WINDOW | HA-POI-05</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Catalog alert:</noparse></color><noparse> 14:40 UTC</noparse>\n<color=#F2C879><noparse>Saved branch summary:</noparse></color><noparse> Catalog-facing link, 14:36–14:38 UTC</noparse>\n<color=#F2C879><noparse>Next source:</noparse></color><noparse> Service outcome log held by the branch owner</noparse></color></line-height>\nThe branch owner wants a review note on the capture's coverage.",
-      "latitude": 35.7796,
-      "longitude": -78.6382,
+      "latitude": 21.3099,
+      "longitude": -157.8581,
       "showAtProgressPercent": 50,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2401,10 +2401,10 @@
     },
     {
       "id": "net-c06-grand-rapids-replacement-ticket",
-      "title": "Grand Rapids Replacement Ticket",
-      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REPLACEMENT RECORD | HA-POI-06</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>09:45 active reader:</noparse></color><noparse> NR-02, MAC ending 02</noparse>\n<color=#F2C879><noparse>10:05 active reader:</noparse></color><noparse> NR-03, MAC ending 03</noparse>\n<color=#F2C879><noparse>Ticket GR-14:</noparse></color><noparse> NR-03 replaces NR-02 on the same desk at 10:00</noparse>\n<color=#F2C879><noparse>Current asset register:</noparse></color><noparse> Still lists NR-02 at the desk</noparse></color></line-height>\nHow should the Grand Rapids shift handle the disagreement between the register and the replacement record?",
-      "latitude": 42.9634,
-      "longitude": -85.6681,
+      "title": "Delhi Replacement Ticket",
+      "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH REPLACEMENT RECORD | HA-POI-06</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>09:45 active reader:</noparse></color><noparse> NR-02, MAC ending 02</noparse>\n<color=#F2C879><noparse>10:05 active reader:</noparse></color><noparse> NR-03, MAC ending 03</noparse>\n<color=#F2C879><noparse>Ticket GR-14:</noparse></color><noparse> NR-03 replaces NR-02 on the same desk at 10:00</noparse>\n<color=#F2C879><noparse>Current asset register:</noparse></color><noparse> Still lists NR-02 at the desk</noparse></color></line-height>\nHow should the Delhi shift handle the disagreement between the register and the replacement record?",
+      "latitude": 28.6139,
+      "longitude": 77.209,
       "showAtProgressPercent": 61,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2426,10 +2426,10 @@
     },
     {
       "id": "net-c07-satellite-review",
-      "title": "Philadelphia Satellite Review",
+      "title": "Petropavlovsk-Kamchatsky Satellite Review",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED SATELLITE STATUS REVIEW | HA-POI-07</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Satellite public kiosk:</noparse></color><noparse> Catalog request failed during a five-minute sample</noparse>\n<color=#F2C879><noparse>Branch staff journey:</noparse></color><noparse> Successful during the same sample</noparse>\n<color=#F2C879><noparse>Branch opening review:</noparse></color><noparse> Requires a complete observation window for both journeys</noparse></color></line-height>\nThe duty manager needs an accurate interim status while the branch completes its observation period.",
-      "latitude": 39.9526,
-      "longitude": -75.1652,
+      "latitude": 53.037,
+      "longitude": 158.6559,
       "showAtProgressPercent": 71,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2451,10 +2451,10 @@
     },
     {
       "id": "net-c08-approved-exception",
-      "title": "Indianapolis Approved Exception Review",
+      "title": "Port Louis Approved Exception Review",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED BRANCH EXCEPTION RECORD | HA-POI-08</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Branch equipment:</noparse></color><noparse> Legacy returns terminal is limited to an approved staffed desk</noparse>\n<color=#F2C879><noparse>Documented exception:</noparse></color><noparse> Branch manager approval valid through Friday at 17:00</noparse>\n<color=#F2C879><noparse>Coverage note:</noparse></color><noparse> Most recent review checked the staffed desk only</noparse>\n<color=#F2C879><noparse>Open question:</noparse></color><noparse> Replacement timeline pending from the branch owner</noparse></color></line-height>\nThe branch wants the next shift to know what the exception covers and when it expires.",
-      "latitude": 39.7684,
-      "longitude": -86.1581,
+      "latitude": -20.1609,
+      "longitude": 57.5012,
       "showAtProgressPercent": 82,
       "moneyReward": 0,
       "honorReward": 0,
@@ -2476,10 +2476,10 @@
     },
     {
       "id": "net-c09-satellite-opening",
-      "title": "Quebec City Reading Room",
+      "title": "Libreville Reading Room",
       "description": "<line-height=125%><color=#7CC7FF><b><noparse>SIMULATED SATELLITE OPENING STATUS | HA-POI-09</noparse></b></color>\n<color=#DCE6F0><color=#F2C879><noparse>Printed service desk:</noparse></color><noparse> Approved for public requests while the networked desk is held</noparse>\n<color=#F2C879><noparse>Networked desk:</noparse></color><noparse> Updated access evidence due at the branch review</noparse>\n<color=#F2C879><noparse>Notice owner:</noparse></color><noparse> Reading room supervisor</noparse></color></line-height>\nThe supervisor wants an interim service notice for visitors. Choose which part of the communication to handle first.",
-      "latitude": 46.8139,
-      "longitude": -71.208,
+      "latitude": 0.4162,
+      "longitude": 9.4673,
       "showAtProgressPercent": 92,
       "moneyReward": 0,
       "honorReward": 0,
